@@ -49,5 +49,17 @@ silently sets body copy in Fraunces.
     bundle install
     bundle exec jekyll serve
 
-GitHub Pages ignores the `Gemfile` and builds with its own pinned gems, so
-the `openssl` pin there affects local preview only.
+**Keep the `Gemfile` exactly as the `github-pages` gem expects.** Pages reads
+it during the build and warns ("the github-pages gem can't satisfy your
+Gemfile's dependencies") if anything conflicts — the build still succeeds, but
+don't add pins here to work around a local problem.
+
+On Windows, Bundler may try to resolve `openssl` 4.1.0, which needs a C
+toolchain. Ruby 3.3 already ships openssl 3.2.4, so let the (gitignored)
+`Gemfile.lock` hold it:
+
+    bundle lock --add-platform x64-mingw-ucrt
+    bundle install
+
+If a fresh clone fails to build `openssl`, pin it in the **lock**, never in the
+`Gemfile`.

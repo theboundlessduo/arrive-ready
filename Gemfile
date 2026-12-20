@@ -11,9 +11,3 @@ end
 
 # Needed on Ruby 3.x
 gem "webrick"
-
-# Local preview only. Ruby 3.3 ships openssl 3.2.4 as a default gem; without
-# this pin Bundler resolves openssl 4.1.0, which needs a C toolchain on
-# Windows. GitHub Pages ignores this file when it builds, so this cannot
-# change the deployed output.
-gem "openssl", "3.2.4"
