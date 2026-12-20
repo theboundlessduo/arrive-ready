@@ -1,0 +1,45 @@
+title: ArriveReady
+tagline: Plan less, see more
+publisher: TravelStories by TheBoundlessDuo
+description: >-
+  City guides that cut the planning without cutting the trip. What is free, what
+  is worth booking, what works with kids, and what to skip — written only about
+  places we have actually been.
+
+# Served as a PROJECT site so the travel brand can take its own custom domain
+# later without dragging some-assembly-required onto it.
+#   theboundlessduo.github.io/arrive-ready/
+# The repo slug is hyphenated to match some-assembly-required; the domain is not
+# (hyphens get misheard and mistyped when said aloud).
+# When arriveready.com is bought: add a CNAME file to this repo, set url below
+# to https://arriveready.com and clear baseurl to "".
+url: "https://theboundlessduo.github.io"
+baseurl: "/arrive-ready"
+
+collections:
+  cities:
+    output: true
+    permalink: /:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: cities
+    values:
+      layout: city
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+
+sass:
+  style: compressed
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+  - scripts
+  - HANDOFF.md

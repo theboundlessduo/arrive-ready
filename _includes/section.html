@@ -1,0 +1,19 @@
+{% comment %} Renders one section of places. Expects `include.section`. {% endcomment %}
+{% assign s = include.section %}
+<section class="section" id="{{ s.id }}">
+  <h2 class="section-title">{{ s.title }}</h2>
+  <p class="section-intro">{{ s.intro }}</p>
+
+  <ol class="places" data-metric="{{ s.metric }}">
+    <li class="places-head" aria-hidden="true">
+      <span>Place</span>
+      <span>Entry</span>
+      <span>Best for</span>
+      <span>{{ s.metric_label }}</span>
+    </li>
+    {% for place in s.places %}
+      {% include place.html place=place metric=s.metric %}
+    {% endfor %}
+  </ol>
+  <p class="no-matches" hidden>Nothing in this section matches those filters.</p>
+</section>

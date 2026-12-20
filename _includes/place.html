@@ -1,0 +1,24 @@
+{% comment %}
+  Renders one place row. Expects `include.place` and `include.metric`
+  ("time" or "nights").
+{% endcomment %}
+{% assign p = include.place %}
+{% capture tags %}{{ p.entry_kind }}{% for t in p.best_for %} {{ t | downcase | replace: ' ', '-' }}{% endfor %}{% endcapture %}
+<li class="place" data-tags="{{ tags | strip }}">
+  <h3 class="place-name">
+    {% if p.url %}<a href="{{ p.url }}" rel="noopener">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}
+    {% if p.pick %}<span class="pick" title="One of our five">our five</span>{% endif %}
+  </h3>
+  <p class="cell cell-entry{% if p.entry_kind == 'free' %} is-free{% endif %}">
+    <span class="cell-label">Entry</span>{{ p.entry | default: "—" }}
+  </p>
+  <p class="cell cell-for">
+    <span class="cell-label">Best for</span>{{ p.best_for | join: ", " }}
+  </p>
+  <p class="cell cell-metric">
+    <span class="cell-label">{% if include.metric == 'nights' %}Nights{% else %}Time{% endif %}</span>{% if include.metric == 'nights' %}{{ p.nights }}{% else %}{{ p.time }}{% endif %}
+  </p>
+  <p class="place-what">{{ p.what }}</p>
+  {% if p.tip %}<p class="place-tip">{{ p.tip }}</p>{% endif %}
+  {% if p.status %}<p class="place-status">{{ p.status }}</p>{% endif %}
+</li>

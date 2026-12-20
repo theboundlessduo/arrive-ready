@@ -1,0 +1,11 @@
+<header class="masthead">
+  <a class="wordmark" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <nav class="cities" aria-label="Guides">
+    {% assign guides = site.cities | sort: "city" %}
+    {% for guide in guides %}
+      {% assign data = site.data.cities[guide.city] %}
+      <a href="{{ guide.url | relative_url }}"{% if page.url == guide.url %} aria-current="page"{% endif %}>{{ data.title }}</a>
+    {% endfor %}
+  </nav>
+  <button class="theme-toggle" type="button">Dark</button>
+</header>

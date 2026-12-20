@@ -1,0 +1,561 @@
+# Barcelona guide content.
+# To add a city: copy this file to _data/cities/<slug>.yml, edit it, then add a
+# matching stub in _cities/<slug>.md. No HTML or CSS changes needed.
+
+title: Barcelona
+country: Spain
+tagline: What we actually send friends and family before they land
+updated: 2026-12-20
+# Set to true once you have lived in / know the place first-hand.
+we_live_here: true
+
+lede: >
+  We live here. This is the list we actually send friends and family before they
+  land, sorted so you can scan it by how much time you have.
+
+how_to_read: >
+  Three sections: what is inside Barcelona, what needs a day out of the city, and
+  what is worth a night away. Entry is free, ticketed, or a meal. Best for flags
+  who it suits, kids included.
+
+# Which "best_for" tags get a chip in the filter bar. Keep this short — the bar
+# should be one line, not three. Leave it out and every tag gets a chip.
+filters: [Kids, Beach, Architecture, History, Views, Rainy day]
+
+top_five:
+  intro: If you only do five things, make them these.
+  items:
+    - La Sagrada Família
+    - Palau de la Música Catalana
+    - Tibidabo viewpoint, for the view over the whole city
+    - Platja de Bogatell, for beach time away from the tourists
+    - The Gothic Quarter, on a walking tour
+
+sections:
+  - id: in-city
+    title: In Barcelona
+    intro: >
+      Three or four days here fill up without buying a single ticket. The free
+      places are not the consolation prize — the best view in the city, the best
+      beach and the best evening show all cost nothing. Everything below sits
+      inside the city or a short metro ride from it.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Tibidabo viewpoint and Temple of the Sacred Heart
+        url: https://templotibidabo.es
+        what: Hilltop church with the city's finest panorama
+        entry: Free
+        entry_kind: free
+        best_for: [Views, Kids]
+        time: 2–3 h
+        pick: true
+        tip: >
+          The best view in Barcelona — skip every other viewpoint. Go before
+          sunset and take the funicular.
+
+      - name: Gothic Quarter walking tour
+        what: Roman walls and medieval lanes in the city's oldest district
+        entry: Free
+        entry_kind: free
+        best_for: [First-timers, History]
+        time: 3 h
+        pick: true
+        tip: >
+          Do this on day one; it orients everything else. The lanes come alive in
+          the evening with small bars and street musicians.
+
+      - name: Montjuïc park and castle
+        url: https://barcelona.cat/montjuic
+        what: Hilltop castle, gardens and museums
+        entry: Free
+        entry_kind: free
+        best_for: [History, Gardens]
+        time: Half day
+        tip: >
+          Cable car or funicular up. Late afternoon, then stay for sunset from
+          the castle.
+
+      - name: Magic Fountain at Plaça Espanya
+        url: https://www.barcelona.cat/en/what-to-do-in-bcn/magic-fountain/choreographies-magic-fountain
+        what: Evening light-and-water show
+        entry: Free
+        entry_kind: free
+        best_for: [Kids, Evening]
+        time: 1 h
+        tip: >
+          No ticket, no queue, and children can move around. Check the schedule —
+          it is seasonal and not nightly.
+
+      - name: Basilica of Santa Maria del Mar
+        what: 14th-century Catalan Gothic in El Born, built in just 54 years
+        entry: Free
+        entry_kind: free
+        best_for: [Architecture]
+        time: 45 min – 1 h
+        tip: >
+          Smaller, calmer and better proportioned than the Cathedral. Free
+          outside the paid cultural-visit hours; the €8 ticket adds the crypt,
+          galleries and rooftops.
+
+      - name: Parc de la Ciutadella
+        what: The big central park, with a monumental fountain and a lake
+        entry: Free
+        entry_kind: free
+        best_for: [Kids, Picnics]
+        time: 1–2 h
+        tip: >
+          The Zoo sits inside it, so pair the two. The easiest green space in the
+          city with a pram, and there is sometimes an informal bird-feeding spot.
+
+      - name: Park Güell free zone
+        what: Open parkland around the ticketed core
+        entry: Free
+        entry_kind: free
+        best_for: [Kids, Views]
+        time: 1 h
+        tip: >
+          Only the monumental zone needs a ticket. The rest is open and good for
+          running about.
+
+      - name: Platja de Bogatell
+        url: https://maps.app.goo.gl/oHGCnh4JvRcLNrVy7
+        what: Our pick of the city beaches
+        entry: Free
+        entry_kind: free
+        best_for: [Kids, Beach]
+        time: Half day
+        pick: true
+        tip: >
+          Locals' beach, calmer, best food nearby. One person watches the bags at
+          all times.
+
+      - name: Badalona beach
+        what: Locals' beach further up the coast
+        entry: Free
+        entry_kind: free
+        best_for: [Beach]
+        time: Half day
+        tip: Quieter than anything central.
+
+      - name: Barceloneta beach
+        what: The famous one
+        entry: Free
+        entry_kind: free
+        best_for: [Beach]
+        time: 1–2 h
+        tip: Very, very touristy. Go once, for the look of it.
+
+      - name: La Rambla
+        what: The 1.2 km boulevard of markets and street life
+        entry: Free
+        entry_kind: free
+        best_for: [First-timers]
+        time: 1–2 h
+        tip: >
+          Go early. The real finds are the side streets into the Gothic Quarter
+          and La Boquería.
+
+      - name: Mercat de Santa Caterina
+        what: Neighbourhood food market under a wave of coloured tiles
+        entry: Free
+        entry_kind: free
+        best_for: [Food, Browsing]
+        time: 1 h
+        tip: >
+          Where to go instead of La Boquería. Locals shop here, prices are
+          normal, and the roof is the photograph.
+
+      - name: Plaça Catalunya
+        what: Central square and main transport hub
+        entry: Free
+        entry_kind: free
+        best_for: [First-timers]
+        time: 30 min
+        tip: Best starting point for day one. Watch your bag on the terraces.
+
+      - name: Plaça Espanya
+        what: Venetian towers, the gateway to Montjuïc
+        entry: Free
+        entry_kind: free
+        best_for: [Shopping, Evening]
+        time: 1 h
+        tip: >
+          Take the metro exit for the Arenas Mall rooftop terrace, then walk to
+          the fountain after dark.
+
+      - name: Glòries flea market
+        what: Open-air market
+        entry: Free
+        entry_kind: free
+        best_for: [Browsing]
+        time: 1–2 h
+        tip: Go for the browse rather than the bargain.
+
+      - name: La Sagrada Família
+        url: https://sagradafamilia.org
+        what: Gaudí's unfinished basilica
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Architecture]
+        time: 2 h
+        pick: true
+        tip: >
+          Take the 9 AM slot, which includes the towers. The tower descent is
+          narrow stairs, so skip it with small children.
+
+      - name: Park Güell monumental zone
+        url: https://parkguell.barcelona
+        what: Gaudí's mosaic park and terrace
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Architecture, Views]
+        time: 2 h
+        tip: >
+          Timed entry, so reserve. Enter at the top of the hill for an easier
+          downhill stroll.
+
+      - name: Palau de la Música Catalana
+        url: https://palaumusica.cat
+        what: Modernisme concert hall in stained glass
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Architecture, Music]
+        time: 1–2 h
+        pick: true
+        tip: >
+          Guided tour, or better a daytime concert so you hear the acoustics in
+          the room.
+
+      - name: Barcelona Cathedral
+        url: https://catedralbcn.org
+        what: 13th-century Gothic, cloister and rooftop
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Architecture]
+        time: 1–1.5 h
+        tip: >
+          Early morning mass avoids the crowds. Rooftop is a separate ticket.
+          Look in at the cloister geese.
+
+      - name: Camp Nou museum and tour
+        url: https://fcbarcelona.com
+        what: FC Barcelona's stadium, trophies and VR
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Football]
+        time: 2–3 h
+        tip: A must for all football fans. Book ahead for match-day access.
+
+      - name: CaixaForum
+        url: https://caixaforum.es
+        what: Art in a converted textile factory
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Art, Rainy day]
+        time: 1–2 h
+        tip: >
+          Free on Wednesdays. Stop at the terrace café for the Montjuïc view.
+
+      - name: Casa Batlló
+        url: https://casabatllo.es
+        what: Modernisme house with the dragon-back roof
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Architecture]
+        time: 1.5 h
+        status: Still on our own list
+        tip: >
+          Pre-book before 10 AM and take the smart audio guide. We have not been
+          inside yet, so treat this as research rather than first-hand.
+
+      - name: La Pedrera (Casa Milà)
+        url: https://lapedrera.com
+        what: Wave-fronted Gaudí building with rooftop chimneys
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Architecture]
+        time: 1.5 h
+        status: Still on our own list
+        tip: >
+          The evening Night Experience pairs the rooftop with a concert. We have
+          not been inside yet.
+
+      - name: Parc del Laberint d'Horta
+        url: https://barcelona.cat/en/what-to-do-in-bcn/parks-and-gardens/horta-labyrinth-park-92086011952
+        what: >
+          Barcelona's oldest garden: a cypress hedge maze, neoclassical pavilion
+          and water features across three terraces
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Kids, Gardens]
+        time: 1.5–2 h
+        tip: >
+          Around €2.23, and free on Wednesdays and Sundays. Mundet (L3) then 11
+          minutes uphill. Check the maze has reopened after its cypress
+          replanting. There are picnic tables outside the gate.
+
+      - name: Tibidabo amusement park
+        url: https://www.tibidabo.cat/en
+        what: Rides with the whole city laid out below
+        entry: Ticket, per ride and full day
+        entry_kind: ticket
+        best_for: [Kids]
+        time: Half day
+        tip: >
+          Weekends only — check the season's calendar. Rides have height limits,
+          so check what your child clears before you buy.
+
+      - name: Barcelona Zoo
+        url: https://www.zoobarcelona.cat/en
+        what: Big, shaded, easy at a toddler's pace
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Kids]
+        time: Half day
+        tip: >
+          Go on a weekday when it is quieter. Works perfectly well without a
+          local along.
+
+      - name: L'Aquàrium
+        url: https://www.aquariumbcn.com/en
+        what: The walk-through shark tunnel
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Kids, Rainy day]
+        time: 1.5–2 h
+        tip: >
+          Sits in Port Vell, so pair it with the harbour rather than a museum.
+
+      - name: IDEAL Centre d'Arts Digitals
+        what: Immersive digital-art shows in a converted cinema
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Kids, Rainy day]
+        time: 1–1.5 h
+        tip: Exhibitions rotate, so check what is on before you book.
+
+      - name: Chocolate museum
+        what: Small, indoors, sweet and quick
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Kids]
+        time: 1 h
+        tip: Best as a filler between two bigger things.
+
+      - name: One-hour harbour cruise
+        what: The city from the water
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Kids]
+        time: 1 h
+        tip: >
+          No walking and everyone sits down. A good reset mid-way through a
+          walking day.
+
+      - name: Desoriente
+        url: https://maps.app.goo.gl/WvL8a7ttoGeVCEcH6
+        what: Asian vegan, near Bogatell
+        entry: Meal
+        entry_kind: meal
+        best_for: [Vegan]
+        time: 1–2 h
+        tip: A menu that takes a few risks.
+
+      - name: Da Nanni
+        url: https://maps.app.goo.gl/qvu6teE49pMRShF99
+        what: Pizza, near Bogatell
+        entry: Meal
+        entry_kind: meal
+        best_for: [Vegetarian]
+        time: 1–2 h
+        tip: Genuinely good pizza, with several solid vegetarian options.
+
+      - name: Blu Bar
+        url: https://maps.app.goo.gl/d4mbSSjKE3Ec78Vc8
+        what: Mexican-inspired vegan, near Bogatell
+        entry: Meal
+        entry_kind: meal
+        best_for: [Vegan, Evening]
+        time: 1–2 h
+        tip: Also a good rooftop spot for an evening drink.
+
+      - name: Gelateria Luigi
+        url: https://maps.app.goo.gl/gdbCGqz6Cnwhxzsh9
+        what: Gelato, near Bogatell
+        entry: Meal
+        entry_kind: meal
+        best_for: [Kids]
+        time: 30 min
+        tip: Where the day ends.
+
+  - id: day-trips
+    title: Day trips
+    intro: >
+      Catalonia is small and the trains are good, so none of these is much more
+      than an hour each way. One day trip inside a four-day visit is about right;
+      two starts to make Barcelona itself feel rushed. Leave early — the last
+      train back is earlier than you think.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Montserrat
+        what: Mountain monastery, basilica and museum
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Views, Culture]
+        time: Full day
+        tip: >
+          40 minutes by car, then the cable car. Our hour-by-hour plan is at the
+          bottom of this page.
+
+      - name: Sitges
+        what: Beach town with an old centre worth the walk
+        entry: Free
+        entry_kind: free
+        best_for: [Beach]
+        time: Full day
+        tip: Take a train.
+
+      - name: Castelldefels
+        what: The closer, quieter beach town
+        entry: Free
+        entry_kind: free
+        best_for: [Beach, Kids]
+        time: Half day
+        tip: Take a train. The easiest beach day with children.
+
+      - name: Girona
+        what: Medieval walls, old Jewish quarter, river-front houses
+        entry: Free
+        entry_kind: free
+        best_for: [History]
+        time: Full day
+        tip: >
+          Take a train. The Cathedral and the Saturday market in Parc de la
+          Devesa are the two fixtures, with ice cream at Rocambolesc. Also works
+          as an overnight.
+
+      - name: Tossa de Mar
+        what: Walled medieval old town above a Costa Brava cove
+        entry: Free
+        entry_kind: free
+        best_for: [Beach, History]
+        time: Full day
+        tip: >
+          Pairs with Girona on the same day if you drive. The walk up inside the
+          walls is the point.
+
+      - name: Tarragona
+        what: Roman ruins on the coast
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [History]
+        time: Full day
+        tip: Take a train.
+
+  - id: overnight
+    title: Two days, one night
+    intro: >
+      These need a night away, so they suit a visit of a week or more. Each one
+      is a different appetite rather than a different distance — art, mountains,
+      food, beach, or crossing a border for the sake of it. Pick one and do it
+      properly instead of two in a rush.
+    metric: nights
+    metric_label: Nights
+    places:
+      - name: Figueres
+        what: The Dalí museum and Dalí's own house
+        best_for: [Art]
+        nights: "1"
+        tip: Train or car, and it pairs naturally with Girona.
+
+      - name: Andorra
+        what: Another country, the Caldea spa and the hikes
+        best_for: [Spa, Shopping, Hikes]
+        nights: 1–2
+        tip: Needs a car.
+
+      - name: Valencia
+        what: The market, and the Holy Grail in the cathedral
+        best_for: [Food, History]
+        nights: "1"
+        tip: Train or a short flight.
+
+      - name: Ibiza
+        what: Island and beaches
+        best_for: [Beach]
+        nights: 1–2
+        tip: Short flight.
+
+      - name: Nice and Monaco
+        what: France, then a very small country built on luxury
+        best_for: [Coast, Luxury]
+        nights: "2"
+        tip: Easiest by car along the coast.
+
+practical:
+  title: Practical notes
+  notes:
+    - title: Pickpockets are the one real risk
+      body: >
+        La Rambla, Plaça Catalunya, the metro and the beach are where it happens.
+        Bags closed and in front of you, nothing in a back pocket, and on the sand
+        one person watches the things while the rest swim.
+    - title: Book the big ones before you fly
+      body: >
+        Sagrada Família, Park Güell, Casa Batlló and Camp Nou all use timed entry.
+        Deciding on the morning rarely works in season.
+    - title: Take the funiculars
+      body: >
+        Tibidabo, Montjuïc and Montserrat are all hills. The funicular or cable
+        car is part of the fun and saves the legs for the walking city.
+    - title: Summer means shade and water
+      body: >
+        Umbrella at the beach, water in the bag, and keep the indoor places —
+        aquarium, Palau, CaixaForum — for the middle of the day.
+    - title: Eat late, like everyone else
+      body: >
+        Lunch runs well past 2 PM and dinner rarely starts before 8:30 PM.
+        Kitchens close in between.
+    - title: Hours and prices move with the season
+      body: >
+        Check the official site before you build a day around anything on this
+        page.
+
+itinerary:
+  title: The Montserrat day, hour by hour
+  intro: >
+    This is the run we have actually driven. Book the cable car and the Montserrat
+    visit ticket online before you leave.
+  rows:
+    - time: 8:00 – 9:00
+      what: Breakfast, then out
+    - time: "9:00"
+      what: >
+        Drive to <a href="https://tickets.aeridemontserrat.com/">Aeri de
+        Montserrat</a>, about 40 minutes and 50 km
+    - time: "10:00"
+      what: >
+        <a href="https://tickets.aeridemontserrat.com/">Cable car</a> up to the
+        monastery
+    - time: "10:30"
+      what: >
+        Museum of Montserrat, open 10:00 – 17:45 daily. English audio guide is a
+        small supplement
+    - time: "13:00"
+      what: >
+        <a href="https://tickets.montserratvisita.com/en/357-entrades/3830-visita-montserrat/info">Basilica
+        and the Chapel of the Virgin</a>. Mass is daily at 11:00 with no visitors
+        admitted, so hold the 12:30 reservation
+    - time: "16:00"
+      what: >
+        Santa Cova funicular, then the Sant Joan funicular. Tickets at the
+        station, top or bottom
+    - time: "17:30"
+      what: Drive back
+  note: >
+    The Montserrat visit ticket covers the Throne of the Virgin, the open-air
+    museum with audio guide, the <em>Montserrat Portes Endins</em> audiovisual
+    room, and the Museum of Montserrat. When we last ran this day it was €18 a
+    person with the cable car at €12 — check current prices when you book.
