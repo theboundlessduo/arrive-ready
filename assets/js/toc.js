@@ -1,0 +1,90 @@
+/* Section rail: scrollspy, and keeping anchor jumps clear of the sticky bars.
+   Progressive enhancement — without JS the rail is still a working list of
+   anchor links, and the foldable sections are still open. */
+(function () {
+  var toc = document.querySelector('.toc');
+  if (!toc) return;
+
+  var links = [].slice.call(toc.querySelectorAll('a[href^="#"]'));
+  if (!links.length) return;
+
+  var sections = links
+    .map(function (a) {
+      var el = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));
+      return el ? { el: el, link: a } : null;
+    })
+    .filter(Boolean);
+
+  /* --- publish the strip's height so the filter bar can sit below it --- */
+
+  var root = document.documentElement;
+
+  function publishHeight() {
+    // Only matters in the narrow layout, where the strip is sticky at top:0.
+    var sticky = getComputedStyle(toc).position === 'sticky'
+      && parseInt(getComputedStyle(toc).top, 10) === 0;
+    root.style.setProperty('--toc-h', sticky ? toc.offsetHeight + 'px' : '0px');
+  }
+
+  publishHeight();
+  if (window.ResizeObserver) new ResizeObserver(publishHeight).observe(toc);
+  window.addEventListener('resize', publishHeight);
+
+  /* --- scrollspy --- */
+
+  var current = null;
+
+  function mark(entry) {
+    if (entry === current) return;
+    if (current) current.link.removeAttribute('aria-current');
+    if (entry) entry.link.setAttribute('aria-current', 'true');
+    current = entry;
+
+    // Keep the active item in view in the narrow scrolling strip.
+    if (entry && toc.scrollWidth > toc.clientWidth) {
+      entry.link.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    }
+  }
+
+  function update() {
+    // The section whose top is nearest above the reading line wins.
+    var line = (parseFloat(getComputedStyle(root).getPropertyValue('--toc-h')) || 0) + 120;
+    var best = null;
+    sections.forEach(function (s) {
+      if (s.el.getBoundingClientRect().top <= line) best = s;
+    });
+    // Before the first heading, highlight nothing rather than lying.
+    mark(best);
+  }
+
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(function () { update(); ticking = false; });
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+
+  /* --- a closed <details> cannot be scrolled to; open it first --- */
+
+  function openTarget(hash) {
+    if (!hash) return;
+    var el = document.getElementById(decodeURIComponent(hash.slice(1)));
+    if (!el) return;
+    var d = el.closest('details');
+    if (d && !d.open) d.open = true;
+    if (el.tagName === 'DETAILS' && !el.open) el.open = true;
+  }
+
+  links.forEach(function (a) {
+    a.addEventListener('click', function () {
+      openTarget(a.getAttribute('href'));
+    });
+  });
+
+  window.addEventListener('hashchange', function () { openTarget(location.hash); });
+  openTarget(location.hash);
+})();

@@ -1,0 +1,194 @@
+/* ArriveReady — site-only additions that are NOT part of the BoundlessDuo
+   design system: the section rail and the foldable reference sections.
+   tokens.css and main.css are synced from the brand repo and must not be
+   hand-edited; everything here layers on top of them.
+
+   Loaded from _layouts/default.html, not _includes/head.html, because that
+   include is synced from the brand repo and would lose the link.
+
+   Colour, type and spacing come from tokens. Hairline borders are in px,
+   matching main.css. */
+
+/* ---------- layout: guide + section rail ---------- */
+
+.guide-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+/* ---------- the rail ---------- */
+
+.toc {
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.toc-title {
+  margin: 0 0 var(--space-2);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.toc ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.toc a {
+  display: block;
+  padding: var(--space-2) 0;
+  color: var(--ink-muted);
+  text-decoration: none;
+  border-left: 2px solid transparent;
+}
+
+.toc a:hover {
+  color: var(--ink);
+}
+
+/* Scrollspy. aria-current is set by toc.js, so the styling and the
+   accessibility signal can never drift apart. */
+.toc a[aria-current="true"] {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.toc-count {
+  color: var(--ink-faint);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- narrow: a horizontally scrollable strip ---------- */
+
+@media (max-width: 87.5rem) {
+  .toc {
+    position: sticky;
+    top: 0;
+    z-index: 6;
+    margin: 0 calc(-1 * var(--gutter)) var(--space-5);
+    padding: var(--space-2) var(--gutter);
+    background: var(--surface-000);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .toc-title { display: none; }
+
+  .toc ol {
+    display: flex;
+    gap: var(--space-4);
+    overflow-x: auto;
+    scrollbar-width: none;
+    /* Let the strip bleed to the screen edge as it scrolls. */
+    scroll-padding-inline: var(--gutter);
+  }
+
+  .toc ol::-webkit-scrollbar { display: none; }
+
+  .toc li { flex: 0 0 auto; }
+
+  .toc a {
+    padding: var(--space-1) 0;
+    border-left: 0;
+    border-bottom: 2px solid transparent;
+    white-space: nowrap;
+  }
+
+  .toc a[aria-current="true"] {
+    border-bottom-color: var(--brand);
+  }
+
+  /* The filter bar is sticky at top:0 in main.css. Drop it below the strip
+     so the two stack instead of overlapping. --toc-h is set by toc.js. */
+  .filters {
+    top: var(--toc-h, 0px);
+    z-index: 5;
+  }
+}
+
+/* ---------- wide: the rail sits beside the guide ---------- */
+
+/* 68rem guide + 12rem rail + gap + gutters needs ~87.5rem before the rail
+   can appear without squeezing the timetable below its 56rem breakpoint. */
+@media (min-width: 87.5rem) {
+  .guide-layout {
+    grid-template-columns: 12rem minmax(0, 68rem);
+    gap: var(--space-7);
+    justify-content: center;
+  }
+
+  .toc {
+    position: sticky;
+    top: var(--space-6);
+    align-self: start;
+    max-height: calc(100vh - var(--space-8));
+    overflow-y: auto;
+  }
+
+  .toc a {
+    padding-left: var(--space-3);
+  }
+
+  .toc a[aria-current="true"] {
+    border-left-color: var(--brand);
+  }
+}
+
+/* ---------- foldable reference sections ---------- */
+
+/* Only the reference sections fold: Practical notes and the hour-by-hour.
+   The place sections never fold — the filter bar is the single mechanism
+   that hides places, and a second one would make "why did this vanish?"
+   ambiguous. */
+
+.fold > summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+}
+
+.fold > summary::-webkit-details-marker { display: none; }
+
+.fold > summary:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.fold > summary > .section-title {
+  margin-top: 0;
+}
+
+.fold-mark {
+  margin-left: auto;
+  flex: 0 0 auto;
+  font-size: 1.25rem;
+  line-height: 1;
+  color: var(--ink-muted);
+  transition: transform 150ms ease;
+}
+
+.fold > summary:hover .fold-mark,
+.fold > summary:hover > .section-title {
+  color: var(--brand);
+}
+
+.fold[open] > summary .fold-mark {
+  transform: rotate(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fold-mark { transition: none; }
+}
+
+/* main.css sets scroll-margin-top: 5rem. In the narrow layout the rail strip
+   sits above the filter bar, so an anchor needs to clear both. --toc-h is 0
+   in the wide layout, which leaves main.css's value untouched. */
+.section {
+  scroll-margin-top: calc(var(--toc-h, 0px) + 5rem);
+}

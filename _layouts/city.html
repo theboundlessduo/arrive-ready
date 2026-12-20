@@ -18,7 +18,20 @@ layout: default
   {% assign tags = all_tags | uniq | sort %}
 {% endif %}
 
-<article class="guide">
+<div class="guide-layout">
+
+  <nav class="toc" aria-label="Sections">
+    <p class="toc-title">On this page</p>
+    <ol>
+      {% for s in city.sections %}
+        <li><a href="#{{ s.id }}">{{ s.title }} <span class="toc-count">{{ s.places.size }}</span></a></li>
+      {% endfor %}
+      {% if city.practical %}<li><a href="#practical">{{ city.practical.title }}</a></li>{% endif %}
+      {% if city.itinerary %}<li><a href="#itinerary">{{ city.itinerary.title }}</a></li>{% endif %}
+    </ol>
+  </nav>
+
+  <article class="guide">
 
   <header class="hero">
     <p class="hero-where">{{ city.country }}</p>
@@ -68,8 +81,11 @@ layout: default
   {% endfor %}
 
   {% if city.practical %}
-  <section class="section notes" id="practical">
-    <h2 class="section-title">{{ city.practical.title }}</h2>
+  <details class="section notes fold" id="practical" open>
+    <summary>
+      <h2 class="section-title">{{ city.practical.title }}</h2>
+      <span class="fold-mark" aria-hidden="true">&#9662;</span>
+    </summary>
     <dl class="note-list">
       {% for note in city.practical.notes %}
         <div class="note">
@@ -78,12 +94,15 @@ layout: default
         </div>
       {% endfor %}
     </dl>
-  </section>
+  </details>
   {% endif %}
 
   {% if city.itinerary %}
-  <section class="section" id="itinerary">
-    <h2 class="section-title">{{ city.itinerary.title }}</h2>
+  <details class="section fold" id="itinerary" open>
+    <summary>
+      <h2 class="section-title">{{ city.itinerary.title }}</h2>
+      <span class="fold-mark" aria-hidden="true">&#9662;</span>
+    </summary>
     <p class="section-intro">{{ city.itinerary.intro }}</p>
     <ol class="schedule">
       {% for row in city.itinerary.rows %}
@@ -94,9 +113,11 @@ layout: default
       {% endfor %}
     </ol>
     {% if city.itinerary.note %}<p class="schedule-note">{{ city.itinerary.note }}</p>{% endif %}
-  </section>
+  </details>
   {% endif %}
 
-</article>
+  </article>
+</div>
 
 <script src="{{ '/assets/js/filter.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/toc.js' | relative_url }}" defer></script>
