@@ -1,0 +1,43 @@
+---
+layout: default
+title: Page not found
+permalink: /404.html
+sitemap: false
+---
+
+{%comment%}
+  GitHub Pages serves this for any unmatched path under the project site. The
+  permalink is explicit because Pages looks for /404.html exactly; a pretty
+  permalink would put it at /404/ and never be found. sitemap: false keeps
+  jekyll-sitemap from advertising it.
+
+  Every link is run through relative_url: this page is served from paths at any
+  depth, so a root-relative href would break the moment someone mistypes a
+  deeper URL.
+{%endcomment%}
+
+<div class="guide">
+  <header class="index-hero">
+    <h1>That page isn't here.</h1>
+    <p>The address may be mistyped, or the guide may have moved since you saved
+    the link. Nothing is lost — here is everything we have.</p>
+  </header>
+
+  <ul class="guide-list">
+    {% assign guides = site.cities | sort: "city" %}
+    {% for guide in guides %}
+      {% assign data = site.data.cities[guide.city] %}
+      {% assign total = 0 %}
+      {% for s in data.sections %}{% assign total = total | plus: s.places.size %}{% endfor %}
+      <li>
+        <a href="{{ guide.url | relative_url }}">
+          <span class="guide-list-name">{{ data.title }}</span>
+          <span class="guide-list-meta">{{ data.country }} · {{ total }} places · updated {{ data.updated | date: "%B %Y" }}</span>
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+
+  <p class="hero-note">Still stuck? <a href="mailto:theboundlessduo@gmail.com">Tell us what you were looking for</a>
+  and we will point you at it.</p>
+</div>

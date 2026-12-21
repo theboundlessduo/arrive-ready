@@ -11,5 +11,12 @@
       <a href="{{ guide.url | relative_url }}"{% if page.url == guide.url %} aria-current="page"{% endif %}>{{ data.title }}</a>
     {% endfor %}
   </nav>
-  <button class="theme-toggle" type="button">Dark</button>
+  {%comment%} Both labels ship; main.css shows the one matching data-theme,
+     which head.html sets before paint. See site/APPLYING.md in the brand repo.
+     aria-label is the accessible name and overrides the text, so theme.js
+     keeps it in step - a frame of staleness there is invisible, because
+     assistive tech reads the name on focus, long after the script runs. {%endcomment%}
+  <button class="theme-toggle" type="button" aria-label="Switch to the dark theme">
+    <span class="on-light">Dark</span><span class="on-dark">Light</span>
+  </button>
 </header>

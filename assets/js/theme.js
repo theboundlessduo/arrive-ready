@@ -6,9 +6,10 @@
 
   var root = document.documentElement;
 
+  // The visible word is CSS now (.on-light / .on-dark in main.css), so it is
+  // already correct on the first frame. Only the accessible name is left.
   function label() {
     var dark = root.getAttribute('data-theme') === 'dark';
-    btn.textContent = dark ? 'Light' : 'Dark';
     btn.setAttribute('aria-label', dark ? 'Switch to the light theme' : 'Switch to the dark theme');
   }
 

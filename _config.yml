@@ -1,6 +1,10 @@
 title: ArriveReady
 tagline: Plan less, see more
-publisher: TravelStories by TheBoundlessDuo
+# jekyll-seo-tag reads `author` for the byline and, together with `logo`,
+# builds the JSON-LD publisher block. A bare `publisher:` key used to sit here
+# and was read by nothing at all - the gem has no such option.
+author: TravelStories by TheBoundlessDuo
+logo: /assets/img/boundlessduo-avatar-night-256.jpg
 description: >-
   City guides that cut the planning without cutting the trip. What is free, what
   is worth booking, what works with kids, and what to skip — written only about
@@ -54,6 +58,7 @@ exclude:
   - Gemfile.lock
   - README.md
   - CLAUDE.md
+  - TODO.md
   - vendor
   - scripts
   - HANDOFF.md

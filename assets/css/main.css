@@ -132,19 +132,38 @@ main { padding: 0 var(--gutter); }
 .tally {
   display: flex;
   flex-wrap: wrap;
+  column-gap: var(--space-5);
   margin: 0 0 var(--space-5);
   border-top: 2px solid var(--rule-strong);
   border-bottom: 1px solid var(--rule);
+  /* Clips the leading divider of every row: see .tally > div::before. */
+  overflow: hidden;
 }
 .tally > div {
-  padding: var(--space-3) var(--space-5) var(--space-3) 0;
-  margin-right: var(--space-5);
-  border-right: 1px solid var(--rule);
+  position: relative;
+  padding: var(--space-3) 0;
   display: flex;
   align-items: baseline;
   gap: var(--space-2);
 }
-.tally > div:last-child { border-right: 0; margin-right: 0; }
+
+/* The divider hangs in the gap to the items LEFT rather than sitting on its
+   right edge. A right-hand border needs :last-child to clear it, which only
+   knows about the last item in the list, not the last in each row - so every
+   wrapped row trailed a divider into empty space. Drawn on the left, the stray
+   one is always the first of a row, always at x=0, so a negative offset parks
+   it outside the padding box where the parent overflow clips it. One rule
+   covers every row at every width.
+   Absolute, not a border, so the first items text still starts at x=0 and
+   stays aligned with the h1 above it. */
+.tally > div::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(-0.5 * var(--space-5));
+  border-left: 1px solid var(--rule);
+}
 .tally dt { font-size: 0.875rem; color: var(--muted); }
 .tally dd {
   margin: 0;
@@ -401,6 +420,16 @@ main { padding: 0 var(--gutter); }
   cursor: pointer;
 }
 .theme-toggle:hover { color: var(--ink); border-color: var(--ink-muted); }
+
+/* The button carries BOTH labels and CSS shows the one that matches the
+   current theme. head.html sets data-theme before paint, so the right word is
+   painted first time. Setting the text from JS instead meant the markup had to
+   ship one of the two as a guess, and a reader in the dark theme saw "Dark"
+   until the deferred script ran and corrected it. */
+.theme-toggle .on-light { display: inline; }
+.theme-toggle .on-dark  { display: none; }
+[data-theme="dark"] .theme-toggle .on-light { display: none; }
+[data-theme="dark"] .theme-toggle .on-dark  { display: inline; }
 
 /* ---------- narrow ---------- */
 
