@@ -50,9 +50,27 @@
   function update() {
     // The section whose top is nearest above the reading line wins.
     var line = (parseFloat(getComputedStyle(root).getPropertyValue('--toc-h')) || 0) + 120;
+    // How much scroll is left. A heading sitting at `top` only reaches the
+    // reading line after another (top - line) pixels of scrolling.
+    var remaining = Math.max(
+      0,
+      document.documentElement.scrollHeight - window.innerHeight - window.scrollY
+    );
+
+    // Within a screenful-ish of the end there is no more scrolling to do, so
+    // headings that never reached the line are still what is in front of the
+    // reader. Bounded, so it cannot hijack the rail in the middle of the page.
+    var atEnd = remaining < line;
+
     var best = null;
     sections.forEach(function (s) {
-      if (s.el.getBoundingClientRect().top <= line) best = s;
+      var top = s.el.getBoundingClientRect().top;
+      if (top <= line) { best = s; return; }
+      // Collapsed sections are only a heading tall, so the last few on the
+      // page can never be scrolled up to the line: the page runs out first,
+      // and the rail would sit stuck on an earlier section. Once one of those
+      // unreachable headings is on screen, it is what the reader is looking at.
+      if (atEnd && top < window.innerHeight) best = s;
     });
     // Before the first heading, highlight nothing rather than lying.
     mark(best);

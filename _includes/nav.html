@@ -1,5 +1,9 @@
 <header class="masthead">
-  <a class="wordmark" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <a class="wordmark" href="{{ '/' | relative_url }}">
+    <img class="mark" src="{{ '/assets/img/boundlessduo-avatar-night-256.jpg' | relative_url }}"
+         alt="" width="256" height="256" aria-hidden="true">
+    {{ site.title }}
+  </a>
   <nav class="cities" aria-label="Guides">
     {% assign guides = site.cities | sort: "city" %}
     {% for guide in guides %}

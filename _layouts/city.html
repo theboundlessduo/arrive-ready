@@ -18,17 +18,37 @@ layout: default
   {% assign tags = all_tags | uniq | sort %}
 {% endif %}
 
+{% comment %}
+  The guide is two parts, and every city gets the same two without saying so:
+  "Visiting" holds the places, the filter bar and the itinerary; "Before you go"
+  holds the reference material. Titles are overridable per city via `parts:`.
+{% endcomment %}
+{% if city.parts.visiting %}
+  {% assign visiting_title = city.parts.visiting %}
+{% else %}
+  {% assign visiting_title = "Visiting " | append: city.title | append: " and around" %}
+{% endif %}
+{% assign reference_title = city.parts.reference | default: "Before you go" %}
+
 <div class="guide-layout">
 
   <nav class="toc" aria-label="Sections">
-    <p class="toc-title">On this page</p>
+    <p class="toc-title">Jump to</p>
     <ol>
+      <li class="toc-part">{{ visiting_title }}</li>
+      {% if city.top_five %}
+        <li class="toc-five"><a href="#five">The five</a></li>
+      {% endif %}
       {% for s in city.sections %}
         <li><a href="#{{ s.id }}">{{ s.title }} <span class="toc-count">{{ s.places.size }}</span></a></li>
       {% endfor %}
-      {% if city.practical %}<li><a href="#practical">{{ city.practical.title }}</a></li>{% endif %}
-      {% if city.itinerary %}<li><a href="#itinerary">{{ city.itinerary.title }}</a></li>{% endif %}
-      {% if city.links %}<li><a href="#links">{{ city.links.title }}</a></li>{% endif %}
+      {% if city.itinerary %}<li class="toc-itin"><a href="#itinerary">{{ city.itinerary.title }}</a></li>{% endif %}
+
+      {% if city.practical or city.links %}
+        <li class="toc-part toc-ref">{{ reference_title }}</li>
+        {% if city.practical %}<li class="toc-ref"><a href="#practical">{{ city.practical.title }}</a></li>{% endif %}
+        {% if city.links %}<li class="toc-ref"><a href="#links">{{ city.links.title }}</a></li>{% endif %}
+      {% endif %}
     </ol>
   </nav>
 
@@ -47,110 +67,134 @@ layout: default
       {% endfor %}
     </dl>
     <p class="hero-note">
-      {{ city.how_to_read }}
-      <br>Updated {{ city.updated | date: "%-d %B %Y" }}.{% unless city.we_live_here %} Written from our own trips, not from living there.{% endunless %}
+      {% if city.how_to_read %}{{ city.how_to_read }}<br>{% endif %}
+      Updated {{ city.updated | date: "%-d %B %Y" }}.{% unless city.we_live_here %} Written from our own trips, not from living there.{% endunless %}
     </p>
   </header>
 
-  {% if city.top_five %}
-  <aside class="five">
-    <h2>{{ city.top_five.intro }}</h2>
-    <ol>
-      {% for item in city.top_five.items %}<li>{{ item }}</li>{% endfor %}
-    </ol>
-  </aside>
-  {% endif %}
+  {% comment %} ---------- part one: the places ---------- {% endcomment %}
 
-  <div class="filters" id="filters" data-total="{{ total }}">
-    <div class="filters-inner">
-      <p class="filters-label">Show me</p>
-      <div class="chips" role="group" aria-label="Filter places">
-        <button type="button" class="chip" data-filter="free">Free</button>
-        <button type="button" class="chip" data-filter="ticket">Ticketed</button>
-        <button type="button" class="chip" data-filter="meal">Food</button>
-        <span class="chip-rule" aria-hidden="true"></span>
-        {% for tag in tags %}
-          <button type="button" class="chip" data-filter="{{ tag | downcase | replace: ' ', '-' }}">{{ tag }}</button>
-        {% endfor %}
-      </div>
-      <p class="filters-count" aria-live="polite"></p>
-    </div>
-  </div>
+  <section class="part" id="visiting" aria-labelledby="visiting-title">
+    <h2 class="part-title" id="visiting-title">{{ visiting_title }}</h2>
 
-  {% for section in city.sections %}
-    {% include section.html section=section %}
-  {% endfor %}
-
-  {% if city.practical %}
-  <details class="section notes fold" id="practical">
-    <summary>
-      <h2 class="section-title">{{ city.practical.title }}</h2>
-      <span class="fold-count">{{ city.practical.notes.size }}</span>
-      <span class="fold-mark" aria-hidden="true">&#9662;</span>
-    </summary>
-    <dl class="note-list">
-      {% for note in city.practical.notes %}
-        <div class="note">
-          <dt>{{ note.title }}</dt>
-          <dd>{{ note.body }}</dd>
-        </div>
-      {% endfor %}
-    </dl>
-  </details>
-  {% endif %}
-
-  {% if city.itinerary %}
-  <details class="section fold" id="itinerary">
-    <summary>
-      <h2 class="section-title">{{ city.itinerary.title }}</h2>
-      <span class="fold-count">{{ city.itinerary.rows.size }}</span>
-      <span class="fold-mark" aria-hidden="true">&#9662;</span>
-    </summary>
-    <p class="section-intro">{{ city.itinerary.intro }}</p>
-    <ol class="schedule">
-      {% for row in city.itinerary.rows %}
-        <li>
-          <span class="schedule-time">{{ row.time }}</span>
-          <span class="schedule-what">{{ row.what }}</span>
-        </li>
-      {% endfor %}
-    </ol>
-    {% if city.itinerary.note %}<p class="schedule-note">{{ city.itinerary.note }}</p>{% endif %}
-  </details>
-  {% endif %}
-
-  {% if city.links %}
-  <details class="section notes fold" id="links">
-    <summary>
-      <h2 class="section-title">{{ city.links.title }}</h2>
-      <span class="fold-count">{{ city.links.groups.size }}</span>
-      <span class="fold-mark" aria-hidden="true">&#9662;</span>
-    </summary>
-    {% if city.links.intro %}<p class="section-intro">{{ city.links.intro }}</p>{% endif %}
-    {% for group in city.links.groups %}
-      <details class="fold fold-sub" id="{{ group.id }}">
-        <summary>
-          <h3 class="group-title">{{ group.title }}</h3>
-          <span class="fold-count">{{ group.options.size }}</span>
-          <span class="fold-mark" aria-hidden="true">&#9662;</span>
-        </summary>
-        {% if group.intro %}<p class="group-intro">{{ group.intro }}</p>{% endif %}
-        <dl class="note-list">
-          {% for opt in group.options %}
-            <div class="note">
-              <dt>
-                {% if opt.url %}<a href="{{ opt.url }}" rel="noopener">{{ opt.name }}</a>
-                {% else %}{{ opt.name }}{% endif %}
-                {% if opt.rank %}<span class="rank">{{ opt.rank }}</span>{% endif %}
-              </dt>
-              <dd>{{ opt.what }}</dd>
-              {% if opt.note %}<dd class="t-body-sm">{{ opt.note }}</dd>{% endif %}
-            </div>
+    {% comment %}
+      The filter bar lives inside this part on purpose. It only ever filters
+      places, and a sticky element stops at its containing block, so it unsticks
+      by itself at the end of the part instead of hovering over the reference
+      material it cannot filter.
+    {% endcomment %}
+    <div class="filters" id="filters" data-total="{{ total }}">
+      <div class="filters-inner">
+        <p class="filters-label">Show me</p>
+        <div class="chips" role="group" aria-label="Filter places">
+          <button type="button" class="chip" data-filter="free">Free</button>
+          <button type="button" class="chip" data-filter="ticket">Ticketed</button>
+          <button type="button" class="chip" data-filter="meal">Food</button>
+          <span class="chip-rule" aria-hidden="true"></span>
+          {% for tag in tags %}
+            <button type="button" class="chip" data-filter="{{ tag | downcase | replace: ' ', '-' }}">{{ tag }}</button>
           {% endfor %}
-        </dl>
-      </details>
+        </div>
+        <p class="filters-count" aria-live="polite"></p>
+      </div>
+    </div>
+
+    {% if city.top_five %}
+    <details class="section five fold" id="five" open>
+      <summary>
+        <h3 class="section-title">{{ city.top_five.intro }}</h3>
+        <span class="fold-count">{{ city.top_five.items.size }}</span>
+        <span class="fold-mark" aria-hidden="true">&#9662;</span>
+      </summary>
+      <ol>
+        {% for item in city.top_five.items %}<li>{{ item }}</li>{% endfor %}
+      </ol>
+    </details>
+    {% endif %}
+
+    {% for section in city.sections %}
+      {% include section.html section=section %}
     {% endfor %}
-  </details>
+
+    {% if city.itinerary %}
+    <details class="section fold" id="itinerary">
+      <summary>
+        <h3 class="section-title">{{ city.itinerary.title }}</h3>
+        <span class="fold-count">{{ city.itinerary.rows.size }}</span>
+        <span class="fold-mark" aria-hidden="true">&#9662;</span>
+      </summary>
+      <p class="section-intro">{{ city.itinerary.intro }}</p>
+      <ol class="schedule">
+        {% for row in city.itinerary.rows %}
+          <li>
+            <span class="schedule-time">{{ row.time }}</span>
+            <span class="schedule-what">{{ row.what }}</span>
+          </li>
+        {% endfor %}
+      </ol>
+      {% if city.itinerary.note %}<p class="schedule-note">{{ city.itinerary.note }}</p>{% endif %}
+    </details>
+    {% endif %}
+  </section>
+
+  {% comment %} ---------- part two: the reference ---------- {% endcomment %}
+
+  {% if city.practical or city.links %}
+  <section class="part" id="before-you-go" aria-labelledby="reference-title">
+    <h2 class="part-title" id="reference-title">{{ reference_title }}</h2>
+
+    {% if city.practical %}
+    <details class="section notes fold" id="practical">
+      <summary>
+        <h3 class="section-title">{{ city.practical.title }}</h3>
+        <span class="fold-count">{{ city.practical.notes.size }}</span>
+        <span class="fold-mark" aria-hidden="true">&#9662;</span>
+      </summary>
+      <dl class="note-list">
+        {% for note in city.practical.notes %}
+          <div class="note">
+            <dt>{{ note.title }}</dt>
+            <dd>{{ note.body }}</dd>
+          </div>
+        {% endfor %}
+      </dl>
+    </details>
+    {% endif %}
+
+    {% if city.links %}
+    <details class="section notes fold" id="links">
+      <summary>
+        <h3 class="section-title">{{ city.links.title }}</h3>
+        <span class="fold-count">{{ city.links.groups.size }}</span>
+        <span class="fold-mark" aria-hidden="true">&#9662;</span>
+      </summary>
+      {% if city.links.intro %}<p class="section-intro">{{ city.links.intro }}</p>{% endif %}
+      {% for group in city.links.groups %}
+        <details class="fold fold-sub" id="{{ group.id }}">
+          <summary>
+            <h4 class="group-title">{{ group.title }}</h4>
+            <span class="fold-count">{{ group.options.size }}</span>
+            <span class="fold-mark" aria-hidden="true">&#9662;</span>
+          </summary>
+          {% if group.intro %}<p class="group-intro">{{ group.intro }}</p>{% endif %}
+          <dl class="note-list">
+            {% for opt in group.options %}
+              <div class="note">
+                <dt>
+                  {% if opt.url %}<a href="{{ opt.url }}" rel="noopener">{{ opt.name }}</a>
+                  {% else %}{{ opt.name }}{% endif %}
+                  {% if opt.rank %}<span class="rank">{{ opt.rank }}</span>{% endif %}
+                </dt>
+                <dd>{{ opt.what }}</dd>
+                {% if opt.note %}<dd class="t-body-sm">{{ opt.note }}</dd>{% endif %}
+              </div>
+            {% endfor %}
+          </dl>
+        </details>
+      {% endfor %}
+    </details>
+    {% endif %}
+  </section>
   {% endif %}
 
   </article>

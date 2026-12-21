@@ -6,20 +6,21 @@ title: Barcelona
 country: Spain
 tagline: What we actually send friends and family before they land
 updated: 2026-12-20
-# Set to true once you have lived in / know the place first-hand.
+# Set to true when the guide is written from living there, not from visiting.
 we_live_here: true
 
 lede: >
-  We live here. This is the list we actually send friends and family before they
+  We have lived here. This is the list we actually send friends and family before they
   land, sorted so you can scan it by how much time you have.
-
-how_to_read: >
-  Three sections: what is inside Barcelona, what needs a day out of the city, and
-  what is worth a night away. Entry is free, ticketed, or a meal. Best for flags
-  who it suits, kids included.
 
 # Which "best_for" tags get a chip in the filter bar. Keep this short — the bar
 # should be one line, not three. Leave it out and every tag gets a chip.
+# Section headings for the two halves of the page. Leave them out and you get
+# "Visiting <title> and around" and "Before you go".
+parts:
+  visiting: Visiting Barcelona and around
+  reference: Before you go
+
 filters: [Kids, Beach, Architecture, History, Views, Rainy day]
 
 top_five:
@@ -648,6 +649,26 @@ links:
             Fares, maps and the journey planner from the operator itself. The
             T-casual card is the one most visitors want — ten journeys, shareable
             across the group on the same trip.
+    - id: weather
+      title: Weather
+      intro: >
+        Worth a look the night before, not the week before — the coast turns a
+        forecast over fast, and summer rain here tends to arrive as one loud
+        hour rather than a wet day.
+      options:
+        - name: Meteocat
+          rank: First choice
+          url: https://www.meteo.cat/prediccio/municipal/080193
+          what: >
+            The Catalan met service, and the one local forecasts are built on.
+            This is the municipal page for Barcelona itself; it also carries the
+            storm and heat warnings that actually close things.
+        - name: AEMET
+          rank: Second
+          url: https://www.aemet.es/en/portada
+          what: >
+            The Spanish national service, in English, and the one to use once you
+            leave Catalonia.
     - id: taxis
       title: Taxis and ride-hailing
       intro: >
@@ -711,3 +732,52 @@ links:
           what: >
             Sampling results for the whole coast, north and south, plus the inland
             swimming spots. Catalan only, but the tables read easily enough.
+    - id: reading-up
+      title: Reading up
+      intro: >
+        The two worth an hour before you fly. Both are written by travellers
+        rather than by anyone selling a ticket, which is the point — read them
+        for the shape of the city, then come back here for what to do with it.
+      options:
+        - name: Wikivoyage
+          rank: First choice
+          url: https://en.wikivoyage.org/wiki/Barcelona
+          what: >
+            The district-by-district guide, free and still actively edited. Its
+            breakdown of the Eixample, Gràcia and the Gothic Quarter is the
+            clearest short explanation of how the city is laid out.
+        - name: Wikitravel
+          rank: Older, still useful
+          url: https://wikitravel.org/en/Barcelona
+          what: >
+            The earlier project most of Wikivoyage was forked from. Much of the
+            background still reads well, but opening hours and prices on it have
+            not been kept up — check anything time-sensitive elsewhere.
+        - name: Things to do, Tripadvisor
+          rank: For the ranking
+          url: https://www.tripadvisor.com/Attractions-g187497-Activities-Barcelona_Catalonia.html
+          what: >
+            Useful for one thing: seeing what the crowd rates highest, and
+            therefore what will have a queue. Read it as a crowd forecast rather
+            than as a recommendation.
+    - id: walking-tours
+      title: Walking tours
+      intro: >
+        A good walking tour on the first morning pays for itself — you stop
+        being lost, and the rest of the trip reads differently. Book the earliest
+        slot you can stand; by midday the Gothic Quarter is shoulder to shoulder.
+      options:
+        - name: GuruWalk
+          rank: First choice
+          url: https://www.guruwalk.com/barcelona
+          what: >
+            Free walking tours, tip at the end what you thought it was worth.
+            Dozens run daily, with separate Gothic Quarter, Gaudí and Civil War
+            routes. Pick the guide by reviews rather than by the route.
+        - name: GetYourGuide
+          rank: When you need a ticket
+          url: https://www.getyourguide.com/barcelona-l45/
+          what: >
+            The one to use when the tour needs an entry ticket attached —
+            Sagrada Família, Park Güell, Casa Batlló. Free cancellation on most
+            of it, so booking early costs you nothing.

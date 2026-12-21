@@ -63,6 +63,21 @@
   font-variant-numeric: tabular-nums;
 }
 
+/* Colour coding. Each rail item carries an --accent from the token palette,
+   so the rail reads as groups at a glance and the current-item bar, the
+   highlight and the count all pick up the same colour. The accent repeats
+   what is already on the page: the five is the heart card, the reference
+   part is grove, the timetable is sunset, places are brand.
+   color-mix fades the resting bar from the same token rather than adding a
+   new colour — there is no token for a tinted rule. */
+.toc li {
+  --accent: var(--brand);
+  --accent-surface: var(--brand-surface);
+}
+.toc .toc-five { --accent: var(--heart);  --accent-surface: var(--heart-surface); }
+.toc .toc-itin { --accent: var(--sunset); --accent-surface: var(--sunset-surface); }
+.toc .toc-ref  { --accent: var(--grove);  --accent-surface: var(--grove-surface); }
+
 /* ---------- narrow: a horizontally scrollable strip ---------- */
 
 @media (max-width: 87.5rem) {
@@ -77,6 +92,10 @@
   }
 
   .toc-title { display: none; }
+
+  /* The part names are rail-only: in the strip they would read as two dead
+     chips among the links. */
+  .toc-part { display: none; }
 
   .toc ol {
     display: flex;
@@ -99,7 +118,8 @@
   }
 
   .toc a[aria-current="true"] {
-    border-bottom-color: var(--brand);
+    border-bottom-color: var(--accent);
+    color: var(--accent);
   }
 
   /* The filter bar is sticky at top:0 in main.css. Drop it below the strip
@@ -129,12 +149,28 @@
     overflow-y: auto;
   }
 
-  .toc a {
+  /* The masthead rule sits directly above the rail, and the hero's own top
+     padding is space-7 + space-5. Matching it lines the rail's first line up
+     with the country eyebrow instead of welding the title to that rule.
+     It is a margin, not padding, so the stuck position stays at top. */
+  .toc {
+    margin-top: calc(var(--space-7) + var(--space-5));
+  }
+
+  .toc a,
+  .toc .toc-part {
     padding-left: var(--space-3);
+    border-left: 2px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  }
+
+  .toc .toc-part {
+    border-left-color: var(--accent);
   }
 
   .toc a[aria-current="true"] {
-    border-left-color: var(--brand);
+    border-left-color: var(--accent);
+    background: var(--accent-surface);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
   }
 }
 
@@ -261,16 +297,16 @@
 /* Collapsed, the sections are an index, so they want list spacing and a rule
    between them rather than the var(--space-8) gap main.css gives an open one.
    A section that the reader opens gets that gap back. */
-.guide > details.section:not([open]) {
+.part > details.section:not([open]):not(.five) {
   margin-bottom: 0;
   border-bottom: 1px solid var(--rule);
 }
 
-.guide > details.section:first-of-type:not([open]) {
+.part > details.section:first-of-type:not([open]):not(.five) {
   border-top: 1px solid var(--rule);
 }
 
-.guide > details.section:not([open]) > summary {
+.part > details.section:not([open]):not(.five) > summary {
   padding: var(--space-4) 0;
 }
 
@@ -282,8 +318,101 @@
 
 /* Collapsed, a whole section heading is the click target, so it should look
    like one: a bigger chevron and a hover wash across the row. */
-.guide > details.section > summary > .fold-mark { font-size: 1.5rem; }
+.part > details.section > summary > .fold-mark { font-size: 1.5rem; }
 
 .fold > summary:hover {
   background: var(--surface-100);
 }
+
+/* ---------- the mark ---------- */
+
+/* The SVG mark rather than the night avatar PNGs: those are 1.2–1.4 MB each,
+   and CLAUDE.md keeps media binaries out of this repo. The SVG is 9 KB and
+   carries its own colours, so it reads on both surfaces. */
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* The mark is the full night illustration, so it needs more room than an
+   outline would: below about 2rem the two figures turn to mush. Circular,
+   which is how the artwork is framed everywhere else. */
+.mark {
+  width: 2rem;
+  height: 2rem;
+  flex: 0 0 auto;
+  border-radius: var(--radius-circle);
+}
+
+/* Footer: the mark on the left, the credit ranged right against it. */
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
+  flex-wrap: wrap;
+}
+
+.footer-mark {
+  width: 4rem;
+  height: 4rem;
+  flex: 0 0 auto;
+  margin: 0;
+  border-radius: var(--radius-circle);
+}
+
+.footer-text {
+  margin-left: auto;
+  text-align: right;
+}
+
+.footer-text p {
+  margin-left: auto;
+}
+
+/* ---------- parts ---------- */
+
+/* The guide is two parts: the places, and the reference material. Each is a
+   real <section> so the filter bar's stickiness ends with the part that owns
+   it, and so the heading order stays h1 > h2 > h3 > h4. */
+.part {
+  margin: 0 0 var(--space-9);
+}
+
+.part-title {
+  font-family: var(--serif);
+  font-size: clamp(1.25rem, 2.2vw, 1.5rem);
+  font-weight: 600;
+  font-variation-settings: "opsz" 36;
+  letter-spacing: 0.01em;
+  color: var(--ink-muted);
+  margin: 0 0 var(--space-5);
+  padding-bottom: var(--space-3);
+  border-bottom: 2px solid var(--rule-strong);
+}
+
+/* The rail groups its links under the same two part names. */
+.toc-part {
+  margin: var(--space-5) 0 var(--space-2);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.toc-part:first-child { margin-top: 0; }
+
+/* The five is a card rather than an index row, so it keeps the surface and
+   padding main.css gives it and sits out of the collapsed-section styling.
+   Its title is a heading inside a <summary> now, not a standalone h2. */
+.five > summary > .section-title {
+  font-size: 1.125rem;
+  font-variation-settings: "opsz" 24;
+  margin: 0;
+}
+
+.five > summary { margin-bottom: var(--space-2); }
+.five > summary:hover { background: none; }
+.five > summary:hover > .section-title { color: var(--brand); }
