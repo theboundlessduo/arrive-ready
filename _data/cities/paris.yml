@@ -1,0 +1,372 @@
+# Paris guide content.
+#
+# Built from our December 2022 trip notes. Prices are what was posted then, in
+# euros, and several are the pre-pass price — the Museum Pass column in our
+# notes is where the "covered by the pass" flags below come from.
+
+title: Paris
+country: France
+kind: city
+nights: 5-7
+tagline: Too much to see, so decide what you are not seeing
+updated: 2026-12-21
+visited: 2022-12
+
+lede: >
+  Paris does not fit. A week gets you a good fraction of it and no more, so the
+  useful planning is subtractive: pick the handful that matter to you, book those,
+  and let the rest go. The one decision that changes the arithmetic is the Museum
+  Pass, which is worked out below.
+
+parts:
+  visiting: Visiting Paris and Versailles
+  reference: Before you go
+
+filters: [Art, Architecture, History, Views, Rainy day, Free]
+
+top_five:
+  intro: If you only do five things, make them these.
+  items:
+    - Musée d'Orsay, which beats the Louvre for a single visit
+    - Sainte-Chapelle, on a sunny day and no other
+    - The Eiffel Tower, booked weeks out
+    - Père-Lachaise, entered from the top of the hill
+    - Montmartre and Sacré-Cœur, on foot or up the funicular
+
+sections:
+  - id: museums
+    title: Museums and monuments
+    intro: >
+      Most of these are on the Paris Museum Pass, and most of the ones that are
+      also let you walk past the ticket queue with it — that, rather than the
+      money, is usually what the pass buys. Several close on Monday or Tuesday,
+      and they are not the same day, so check before you build a morning around
+      one.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Musée d'Orsay
+        url: https://www.musee-orsay.fr/en
+        what: Impressionists, in a converted railway station
+        entry: Around €16, on the Museum Pass
+        entry_kind: ticket
+        best_for: [Art, Rainy day]
+        time: 3 h
+        pick: true
+        tip: >
+          If you only do one big museum, do this one — it is a manageable size
+          and the collection is the one most people actually came for. Free on
+          the first Sunday of the month, closed Mondays. English guided tours
+          ran about €6 extra.
+
+      - name: Louvre Museum
+        url: https://www.louvre.fr/en
+        what: The largest collection in the world, and it feels it
+        entry: Around €17, on the Museum Pass
+        entry_kind: ticket
+        best_for: [Art, History]
+        time: 4 h
+        tip: >
+          Book a slot; do not plan to see it all. The audio guide was about €5
+          and is worth it here more than anywhere else. Late opening on Friday
+          is the quietest window.
+
+      - name: Sainte-Chapelle
+        url: https://www.sainte-chapelle.fr/en
+        what: Upper chapel walled almost entirely in 13th-century stained glass
+        entry: Around €11.50, on the Museum Pass
+        entry_kind: ticket
+        best_for: [Architecture, History]
+        time: 1 h
+        pick: true
+        tip: >
+          Go on a sunny day or do not go. The whole thing is backlit glass and on
+          a grey afternoon it is a different, much lesser building.
+
+      - name: Eiffel Tower
+        url: https://www.toureiffel.paris/en
+        what: The tower, lifts to the second floor and the summit
+        entry: Around €27 to the top
+        entry_kind: ticket
+        best_for: [Views, First-timers]
+        time: 2-3 h
+        pick: true
+        tip: >
+          Book as far ahead as you can — this was the one thing on our list that
+          needed booking urgently rather than early, and slots go weeks out.
+
+      - name: Palace of Versailles
+        url: https://en.chateauversailles.fr/
+        what: The palace, the gardens and the Trianon estate, out of town
+        entry: Around €21.50, on the Museum Pass
+        entry_kind: ticket
+        best_for: [History, Gardens]
+        time: Full day
+        tip: >
+          The château opens at 09:00 but the Trianon estate not until noon, so
+          doing both in one day means starting at the palace. Give it the whole
+          day and book the entry slot.
+
+      - name: Musée de l'Orangerie
+        url: https://www.musee-orangerie.fr/en
+        what: Monet's water lilies in two oval rooms built for them
+        entry: Around €12.50, on the Museum Pass
+        entry_kind: ticket
+        best_for: [Art, Rainy day]
+        time: 1-2 h
+        tip: >
+          Small, so it slots into a half-day. Closed Tuesdays. We booked a
+          morning slot and it was the calmest gallery of the trip.
+
+      - name: Musée Rodin
+        url: https://www.musee-rodin.fr/en
+        what: Rodin's work in his own house, with the sculpture garden
+        entry: Around €14, on the Museum Pass
+        entry_kind: ticket
+        best_for: [Art, Gardens]
+        time: 2 h
+        tip: >
+          Free on the first Sunday of the month from October to March, and no
+          reservation needed to use that. The garden is half the visit.
+
+      - name: Arc de Triomphe
+        url: https://www.paris-arc-de-triomphe.fr/en
+        what: The arch, and the rooftop terrace over the twelve avenues
+        entry: Around €13, on the Museum Pass
+        entry_kind: ticket
+        best_for: [Views]
+        time: 1 h
+        tip: >
+          With the Museum Pass you go straight to the monument — no online
+          reservation at all. There is a lift if you ask for it.
+
+      - name: Panthéon
+        url: https://www.paris-pantheon.fr/en
+        what: Neoclassical mausoleum over the crypt of the Republic's dead
+        entry: Around €11.50, on the Museum Pass
+        entry_kind: ticket
+        best_for: [History, Architecture]
+        time: 1-2 h
+        tip: >
+          Pass holders walk to the ticket control; no internet reservation
+          needed. Open every day.
+
+      - name: Musée de l'Armée and Les Invalides
+        url: https://www.musee-armee.fr/en
+        what: Military museum and Napoleon's tomb under the dome
+        entry: Around €14, on the Museum Pass
+        entry_kind: ticket
+        best_for: [History]
+        time: 2-3 h
+        tip: >
+          The pass gets you in to the temporary exhibitions too, without the
+          ticket office. Late opening on Tuesday.
+
+      - name: Musée du quai Branly
+        url: https://www.quaibranly.fr/en
+        what: Non-European art and artefacts, by the river under the tower
+        entry: Around €12, on the Museum Pass
+        entry_kind: ticket
+        best_for: [Art, History]
+        time: 2 h
+        tip: >
+          Go up to the top-floor bar and restaurant — the view of the Eiffel
+          Tower from it is better than most paid viewpoints.
+
+      - name: Musée Marmottan Monet
+        what: The largest single Monet holding, in a townhouse out west
+        entry: Around €13.50
+        entry_kind: ticket
+        best_for: [Art]
+        time: 2 h
+        tip: >
+          Not on the Museum Pass. Late opening Thursday to 21:00.
+
+      - name: Petit Palais
+        what: City of Paris fine arts museum, free permanent collection
+        entry: Free
+        entry_kind: free
+        best_for: [Art, Rainy day]
+        time: 1-2 h
+        tip: >
+          The permanent collection costs nothing, which makes it the best wet
+          afternoon in the 8th. Closed Mondays.
+
+      - name: Atelier des Lumières
+        url: https://www.atelier-lumieres.com/en/home
+        what: Projected immersive art in a former foundry
+        entry: Around €16
+        entry_kind: ticket
+        best_for: [Art, Kids, Rainy day]
+        time: 1-2 h
+
+      - name: Catacombs of Paris
+        url: https://www.catacombes.paris.fr/en
+        what: Ossuary tunnels under the 14th, lined with the bones of six million
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [History]
+        time: 2 h
+        tip: >
+          131 steps down and 112 back up, with no lift. Worth knowing before you
+          bring anyone who will struggle with that.
+
+      - name: Musée Curie
+        url: https://musee.curie.fr/
+        what: The Curies' laboratory, kept as it was
+        entry: Free
+        entry_kind: free
+        best_for: [History, Rainy day]
+        time: 1 h
+        tip: >
+          Free, small, and open only Wednesday to Saturday afternoons — easy to
+          miss on that schedule.
+
+      - name: Musée du Parfum Fragonard
+        url: https://musee-parfum-paris.fragonard.com/en/
+        what: Perfume house museum near the Opéra
+        entry: Free
+        entry_kind: free
+        best_for: [Rainy day]
+        time: 1 h
+
+      - name: Grande Mosquée de Paris
+        url: https://www.grandemosqueedeparis.fr/
+        what: 1920s mosque with courtyards, a tearoom and a hammam
+        entry: Around €3
+        entry_kind: ticket
+        best_for: [Architecture]
+        time: 1 h
+
+  - id: free-paris
+    title: Paris for nothing
+    intro: >
+      A good share of the best of Paris has no ticket at all. On a week-long trip
+      these are what fill the gaps between booked slots, and several of them
+      outrank the paid attractions either side.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Père-Lachaise Cemetery
+        url: https://www.paris.fr/lieux/cimetiere-du-pere-lachaise-4080
+        what: The city's great cemetery — Morrison, Wilde, Chopin, Piaf
+        entry: Free
+        entry_kind: free
+        best_for: [History]
+        time: 2-3 h
+        pick: true
+        tip: >
+          Enter at the top of the hill so the whole walk is downhill. Take a map
+          at the gate, and use your phone to find the graves — the signposting
+          will not do it for you.
+
+      - name: Sacré-Cœur and Montmartre
+        url: https://www.sacre-coeur-montmartre.com/english/
+        what: The white basilica above the city, and the hill village around it
+        entry: Free to the basilica; ticket for the dome
+        entry_kind: free
+        best_for: [Views, Architecture]
+        time: 3 h
+        pick: true
+        tip: >
+          Montmartre is up a steep hill. Work out the funicular before you set
+          off rather than after. The basilica opens 06:30–22:30; the dome keeps
+          shorter hours.
+
+      - name: Notre-Dame
+        what: The cathedral, seen from outside
+        entry: Free
+        entry_kind: free
+        best_for: [Architecture, History]
+        time: 45 min
+        tip: >
+          Walk around to the back and cross Pont de l'Archevêché — that is the
+          view, not the one from the square in front.
+
+      - name: Jardin du Luxembourg
+        what: The Senate's garden, with the Medici fountain and a hundred statues
+        entry: Free
+        entry_kind: free
+        best_for: [Gardens, Kids, Picnics]
+        time: 1-2 h
+        tip: >
+          Opening and closing times move with the season — roughly 07:30 to
+          anywhere between 16:30 and 21:30. Shakespeare and Company is a short
+          walk away.
+
+      - name: Tuileries Garden and Place de la Concorde
+        what: The formal garden from the Louvre to the obelisk
+        entry: Free
+        entry_kind: free
+        best_for: [Gardens, First-timers]
+        time: 1 h
+
+      - name: Seine river cruise
+        what: An hour on the water past most of the monuments
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Views, Kids]
+        time: 1 h
+
+      - name: Montparnasse Tower observation deck
+        url: https://www.tourmontparnasse56.com/en/
+        what: Top-floor terrace on the lone skyscraper south of the river
+        entry: Around €17
+        entry_kind: ticket
+        best_for: [Views]
+        time: 1 h
+        tip: >
+          The honest case for it: this is the one view of Paris with the Eiffel
+          Tower in it. Open late, to 22:30 and later at weekends.
+
+      - name: Palais Garnier
+        url: https://www.operadeparis.fr/en/visits/palais-garnier
+        what: The old opera house, visitable outside performances
+        entry: Around €14
+        entry_kind: ticket
+        best_for: [Architecture]
+        time: 1-2 h
+        tip: >
+          Open on Mondays, which is useful when the museums are not. Check
+          whether your pass covers it — ours did not clearly.
+
+      - name: Champs-Élysées and Galeries Lafayette
+        what: The avenue, and the domed department store off Boulevard Haussmann
+        entry: Free
+        entry_kind: free
+        best_for: [Shopping, Browsing]
+        time: 2 h
+        tip: >
+          Go into Galeries Lafayette for the stained-glass dome even if you buy
+          nothing. The rooftop is free.
+
+practical:
+  title: Practical notes
+  notes:
+    - title: The Museum Pass is about queues as much as money
+      body: >
+        Most of the big monuments above are on it, and with several of them —
+        the Arc de Triomphe, the Panthéon, Les Invalides — the pass replaces the
+        online reservation entirely and you walk to the ticket control. On a
+        dense week that is worth more than the saving. It does not cover
+        Marmottan, Montparnasse or the Atelier des Lumières.
+    - title: Closing days differ and will catch you out
+      body: >
+        Orsay and the Petit Palais close Monday. The Orangerie closes Tuesday.
+        The Palais Garnier is open Monday. Build the week around the closures
+        first and the preferences second.
+    - title: First Sunday of the month is free at several
+      body: >
+        Orsay is free on the first Sunday every month; Rodin on the first Sunday
+        from October to March. No reservation is needed to use it, but bring
+        proof of any concession. Expect company.
+    - title: Book the tower and Versailles well ahead
+      body: >
+        Everything else on this page can be decided a few days out. These two
+        cannot, and in our notes the Eiffel Tower is the only line marked
+        urgent.
+    - title: Steps, in a city that does not advertise them
+      body: >
+        The Catacombs are 131 down and 112 up. Montmartre is a hill. Sacré-Cœur's
+        dome is a climb on top of that. Ask for the lift at the Arc de Triomphe —
+        there is one.

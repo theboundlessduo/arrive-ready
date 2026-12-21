@@ -1,0 +1,266 @@
+# Valencia guide content.
+#
+# Built from our December 2022 trip notes. Prices are what was posted then. The
+# Christmas-market entries are seasonal and flagged as such.
+
+title: Valencia
+country: Spain
+kind: city
+nights: 3-4
+tagline: Spain's third city, with a dry riverbed for a park
+updated: 2026-12-21
+visited: 2022-12
+
+lede: >
+  Valencia is flatter, cheaper and markedly less crowded than Barcelona, and the
+  old city is small enough to walk end to end. Its best idea is the Turia: a river
+  diverted after a flood, leaving nine kilometres of park curling through the
+  middle of town. We went at Christmas, which adds markets and an ice rink and
+  takes away the beach.
+
+parts:
+  visiting: Visiting Valencia
+  reference: Before you go
+
+filters: [Architecture, History, Kids, Food, Gardens, Free]
+
+top_five:
+  intro: If you only do five things, make them these.
+  items:
+    - The Central Market, in the morning while it is still trading
+    - La Lonja, the gothic silk exchange, which is free
+    - Walking or cycling the Turia riverbed park
+    - The City of Arts and Sciences, for the buildings if not the exhibits
+    - The El Carmen street art, with a map
+
+sections:
+  - id: old-city
+    title: In the old city
+    intro: >
+      Everything in this section is inside a twenty-minute walk. Several are free,
+      and two of the best — the market and La Lonja — face each other across the
+      same square, so they are one stop rather than two.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Mercat Central
+        what: Europe's largest fresh-produce market, under a modernista roof
+        entry: Free
+        entry_kind: free
+        best_for: [Food, Architecture, Browsing]
+        time: 1-2 h
+        pick: true
+        tip: >
+          Open Monday to Saturday 07:30–15:00 and shut on Sunday — it is a
+          working market, not an attraction, so go in the morning or not at all.
+
+      - name: La Lonja de la Seda
+        url: https://www.visitvalencia.com/en/what-to-do-valencia/valencian-culture/monuments-in-valencia/lonja-silk-exchange
+        what: UNESCO-listed gothic silk exchange with the twisted stone columns
+        entry: Free
+        entry_kind: free
+        best_for: [Architecture, History]
+        time: 1 h
+        pick: true
+        tip: >
+          Free, and across the square from the Central Market, so do the two
+          together. Open to 19:00 on weekdays but only to 14:00 on Sundays and
+          holidays.
+
+      - name: Valencia Cathedral, the Micalet and the Holy Grail
+        url: https://catedraldevalencia.es/en/
+        what: The cathedral, its bell tower, and a chalice claimed as the Grail
+        entry: Around €8, plus €2 for the tower
+        entry_kind: ticket
+        best_for: [History, Views, Architecture]
+        time: 2 h
+        pick: true
+        tip: >
+          The Holy Chalice really is kept here, in its own side chapel. Last
+          entry was an hour before the 17:30 close, and the Valencia Tourist Card
+          took 10% off.
+
+      - name: Iglesia de San Nicolás
+        what: Small church painted wall to ceiling in baroque frescoes
+        entry: Around €7
+        entry_kind: ticket
+        best_for: [Architecture, Art]
+        time: 45 min
+        tip: >
+          Sold locally as the "Sistine Chapel of Valencia", which oversells it,
+          but the painted ceiling is genuinely the reason to pay. Opens at 13:00
+          on Sundays.
+
+      - name: Plaza de la Virgen
+        what: The square behind the cathedral, with the Turia fountain
+        entry: Free
+        entry_kind: free
+        best_for: [First-timers, Evening]
+        time: 30 min
+        tip: >
+          The reclining figure in the fountain is the River Turia and the eight
+          women pouring water are its irrigation channels. It sits on a Roman
+          forum.
+
+      - name: Plaza de la Reina
+        what: The cathedral square, with a craft market of about 25 stalls
+        entry: Free
+        entry_kind: free
+        best_for: [Shopping, Browsing]
+        time: 1 h
+        tip: >
+          Handy rather than remarkable, but it is the obvious place to pick up
+          something to take home and it sits between the cathedral and the tower.
+
+      - name: El Carmen street art
+        what: Murals through the old quarter, including the House of Cats
+        entry: Free
+        entry_kind: free
+        best_for: [Art, Browsing]
+        time: 2 h
+        pick: true
+        tip: >
+          Use a street art map or you will miss most of it. The Casa dels Gats —
+          a tiny cat-sized house set into a wall on Carrer del Museu — is the one
+          people hunt for.
+
+      - name: Museo Nacional de Cerámica
+        what: Ceramics collection in a baroque palace with a carved alabaster door
+        entry: Around €3
+        entry_kind: ticket
+        best_for: [Art, Architecture, Rainy day]
+        time: 1-2 h
+        tip: >
+          Free on Saturday evenings and Sundays. Closed Mondays, and it shuts for
+          a long lunch between 14:00 and 16:00.
+
+      - name: Museo de Bellas Artes
+        what: Valencia's main art museum, in a former seminary
+        entry: Free
+        entry_kind: free
+        best_for: [Art, Rainy day]
+        time: 2 h
+        tip: >
+          Free entry every day, closed Mondays. The best wet-weather stop in the
+          city for the money, which is none.
+
+      - name: La Estrecha
+        what: Reputedly Europe's narrowest building, a little over a metre wide
+        entry: Free
+        entry_kind: free
+        best_for: [Browsing]
+        time: 10 min
+
+  - id: the-turia
+    title: The Turia and the new city
+    intro: >
+      The old riverbed runs from the edge of the old city out to the sea, and the
+      City of Arts and Sciences sits in the far end of it. It is flat the whole
+      way, which makes it the one part of Valencia best done on a bike.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Jardí del Túria
+        what: Nine kilometres of park in the diverted river's bed
+        entry: Free
+        entry_kind: free
+        best_for: [Gardens, Kids, Picnics]
+        time: 2-3 h
+        pick: true
+        tip: >
+          Walk a stretch or ride the whole thing. It links most of this page
+          together and never crosses a road.
+
+      - name: Ciutat de les Arts i les Ciències
+        url: https://www.cac.es/
+        what: Calatrava's white complex — science museum, aquarium, planetarium
+        entry: Ticket per building
+        entry_kind: ticket
+        best_for: [Architecture, Kids]
+        time: Half day
+        pick: true
+        tip: >
+          The buildings and the 13,500 square metres of water around them are
+          free to walk, and for many people that is the visit. Pay for the
+          Hemisfèric or the science museum only if you want the exhibits too.
+
+      - name: Gulliver Park
+        what: A giant climbable Gulliver, pegged down in the riverbed
+        entry: Free
+        entry_kind: free
+        best_for: [Kids]
+        time: 1 h
+        tip: >
+          Free, and a slide the size of a building. The best thing in Valencia
+          for anyone under about twelve.
+
+      - name: Jardí Botànic
+        url: http://www.jardibotanic.org/
+        what: The university's botanical garden and glasshouses, 4,500 species
+        entry: Around €2.50
+        entry_kind: ticket
+        best_for: [Gardens]
+        time: 1-2 h
+        tip: >
+          Winter hours were 10:00–18:00. Cheap, quiet, and a short walk from the
+          old city.
+
+      - name: Playa de la Malvarrosa
+        what: The city beach, at the far end of the tram line
+        entry: Free
+        entry_kind: free
+        best_for: [Beach]
+        time: Half day
+        tip: >
+          A walk rather than a swim in December, but the paella restaurants along
+          the front are open all year and that is the real reason to go.
+
+  - id: christmas
+    title: If you are here at Christmas
+    intro: >
+      Seasonal, and only worth a section because it changes the city noticeably.
+      These were all running when we visited in late December.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Plaza del Ayuntamiento
+        what: Town hall square, decorated, with an ice rink and food stalls
+        entry: Free to the square
+        entry_kind: free
+        best_for: [Kids, Evening]
+        time: 1-2 h
+        tip: >
+          Gets genuinely crowded in the evenings. The building itself is lit and
+          decorated and that part costs nothing.
+
+      - name: Nuevo Centro ice rink
+        what: Indoor rink in a shopping centre, mostly used by locals
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Kids, Rainy day]
+        time: 2 h
+        tip: >
+          Get off at Turia metro. Shopping in the centre sometimes came with a
+          free rink ticket.
+
+practical:
+  title: Practical notes
+  notes:
+    - title: The market and La Lonja are a morning, together
+      body: >
+        Both are on the same square and the market closes at 15:00 and all day
+        Sunday. If you get one morning in Valencia, this is what it is for.
+    - title: Much of the best of it is free
+      body: >
+        La Lonja, the Museo de Bellas Artes, the Turia park, Gulliver, the street
+        art and the outside of the City of Arts all cost nothing. The paid
+        tickets here are genuinely optional in a way they are not in Barcelona.
+    - title: Long lunches close things
+      body: >
+        Several museums shut between roughly 14:00 and 16:00 and most close on
+        Monday. Valencia keeps Spanish hours and does not flex them for visitors.
+    - title: It is flat, so consider a bike
+      body: >
+        The Turia riverbed runs the length of the city without a single road
+        crossing. Walking it is pleasant; riding it is better and turns the City
+        of Arts from a trip into a stop.

@@ -4,12 +4,22 @@
          alt="" width="256" height="256" aria-hidden="true">
     {{ site.title }}
   </a>
+  {%comment%}
+    One link, not one per guide. This listed every city, which reads fine at two
+    and is unusable at twenty - the masthead wraps onto three lines and pushes
+    the page down on a phone. Finding a guide is the index's job, where there is
+    room for search and filters; the masthead's job is just getting back there.
+
+    The current guide's own name is shown beside it so the header still says
+    where you are, which is what the per-city list was really providing.
+  {%endcomment%}
   <nav class="cities" aria-label="Guides">
-    {% assign guides = site.cities | sort: "city" %}
-    {% for guide in guides %}
-      {% assign data = site.data.cities[guide.city] %}
-      <a href="{{ guide.url | relative_url }}"{% if page.url == guide.url %} aria-current="page"{% endif %}>{{ data.title }}</a>
-    {% endfor %}
+    <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>All guides</a>
+    {% if page.collection == 'cities' %}
+      {% assign here = site.data.cities[page.city] %}
+      <span class="crumb" aria-hidden="true">/</span>
+      <span class="crumb-here">{{ here.title }}</span>
+    {% endif %}
   </nav>
   {%comment%} Both labels ship; main.css shows the one matching data-theme,
      which head.html sets before paint. See site/APPLYING.md in the brand repo.

@@ -1,0 +1,381 @@
+# Stockholm guide content.
+#
+# Built from our July 2024 trip notes. Prices are in Swedish kronor as posted
+# then, and the "on the pass" flags come from our own column tracking what the
+# Stockholm pass covered. The metro station verdicts are ours.
+
+title: Stockholm
+country: Sweden
+kind: city
+nights: 4-6
+tagline: Fourteen islands, one preserved warship, and the best metro in Europe
+updated: 2026-12-21
+visited: 2024-07
+
+lede: >
+  Stockholm is spread across islands, so the walking is longer than the map
+  suggests and the boats are transport rather than sightseeing. Two things here
+  are genuinely world-class and neither is obvious: the Vasa, a warship raised
+  whole from the harbour, and the metro, which is a public art gallery you travel
+  through on an ordinary ticket.
+
+parts:
+  visiting: Visiting Stockholm and around
+  reference: Before you go
+
+filters: [Art, History, Architecture, Views, Kids, Rainy day, Free]
+
+top_five:
+  intro: If you only do five things, make them these.
+  items:
+    - The Vasa Museum, for the ship itself
+    - Four or five of the art metro stations, on a normal travel ticket
+    - Gamla Stan, the old town, on foot
+    - City Hall, on the guided tour — the only way in
+    - Fotografiska, late, for the top-floor view
+
+sections:
+  - id: in-city
+    title: In Stockholm
+    intro: >
+      Museum tickets here run 140–250 SEK each, so the pass question matters. Two
+      places can only be seen on a guided tour and one of those releases tickets
+      a week ahead — those are the two to plan around. Everything else can be
+      decided on the day.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Vasa Museum
+        what: A 17th-century warship, raised intact, under one roof
+        entry: Around 220 SEK, on the pass
+        entry_kind: ticket
+        best_for: [History, Kids, Rainy day]
+        time: 2-3 h
+        pick: true
+        tip: >
+          The only preserved ship of its century anywhere, and it is the one
+          unmissable thing in Stockholm. Summer hours ran 08:30–18:00. The bistro
+          does a set menu with no vegetarian option, so eat elsewhere.
+
+      - name: Gamla Stan and Stortorget
+        what: The old town on its own island, and the painted houses on its square
+        entry: Free
+        entry_kind: free
+        best_for: [First-timers, History, Architecture]
+        time: 2-3 h
+        pick: true
+        tip: >
+          Always open and free. Worth seeing whether a walking tour is running —
+          the lanes make much more sense with someone explaining them.
+
+      - name: Stockholm City Hall
+        what: The Nobel banquet hall and the gold mosaic room
+        entry: Around 140 SEK
+        entry_kind: ticket
+        best_for: [Architecture, History]
+        time: 1 h
+        pick: true
+        tip: >
+          Guided tour only, 45 minutes, and tickets are released just one week in
+          advance — set a reminder. English tours ran every half hour from 09:30
+          to 16:00.
+
+      - name: Fotografiska
+        what: Photography museum on the Södermalm waterfront
+        entry: Around 219 SEK, on the pass
+        entry_kind: ticket
+        best_for: [Art, Views, Evening]
+        time: 2 h
+        pick: true
+        tip: >
+          Open 10:00 to 23:00 every day, which makes it the best late stop in the
+          city. Go up to the top-floor restaurant for the view back over the
+          centre — good bar, several vegetarian options.
+
+      - name: The Royal Palace (Kungliga Slottet)
+        what: The state rooms, the Treasury and the Three Crowns museum
+        entry: Around 250 SEK, on the pass
+        entry_kind: ticket
+        best_for: [History, Architecture]
+        time: 2-3 h
+        tip: >
+          One ticket covers the Royal Apartments, the Treasury and Museum Three
+          Crowns together. Free audio guides run through an app, so bring
+          headphones. English guided tours at 10:30 and 14:30.
+
+      - name: Nobel Prize Museum
+        what: The prize, its laureates and their objects, on Stortorget
+        entry: Around 140 SEK, on the pass
+        entry_kind: ticket
+        best_for: [History, Rainy day]
+        time: 1-2 h
+        tip: >
+          The daily guided tours are included in admission and are the best part
+          — 30 minutes, in English, several times a day. You cannot pre-book
+          them; there are 30 places per tour, so sign up at the entrance when you
+          arrive.
+
+      - name: ABBA The Museum
+        what: Interactive museum on the band, on Djurgården
+        entry: Around 299 SEK
+        entry_kind: ticket
+        best_for: [Kids, Rainy day]
+        time: 2 h
+        tip: >
+          Not on the pass, and the priciest ticket on this page. Book ahead and
+          pick a 30-minute entry slot. The bistro has little for vegetarians.
+
+      - name: Nationalmuseum
+        what: Sweden's national art and design collection
+        entry: Around 160 SEK, on the pass
+        entry_kind: ticket
+        best_for: [Art, Rainy day]
+        time: 2-3 h
+        tip: >
+          Tuesday to Sunday, 11:00–18:00. Strong on objects — porcelain, glass,
+          furniture — as much as on painting.
+
+      - name: Nordiska museet
+        what: Five centuries of Swedish domestic life, in a vast hall
+        entry: Around 170 SEK, on the pass
+        entry_kind: ticket
+        best_for: [History, Kids]
+        time: 2 h
+        tip: >
+          The audio guide effectively gives you a private tour and is worth
+          taking. Open to 20:00 on Wednesdays.
+
+      - name: Storkyrkan
+        what: The cathedral beside the palace, with the St George and the Dragon carving
+        entry: Around 100 SEK
+        entry_kind: ticket
+        best_for: [Architecture, History]
+        time: 45 min
+        tip: >
+          Go for the wooden St George and the Dragon and the Sun Dog painting —
+          the oldest image of Stockholm there is. Daily 09:00–18:00; the audio
+          guide was a token 20 SEK.
+
+      - name: Riddarholmen Church
+        what: The royal burial church, the city's only surviving medieval monastery
+        entry: Around 65 SEK, on the pass
+        entry_kind: ticket
+        best_for: [History]
+        time: 45 min
+        tip: >
+          Open May to September only, 10:00–17:00. Cheap, quick, and on the way
+          between Gamla Stan and City Hall.
+
+      - name: Östermalms Saluhall
+        what: Restored 19th-century food hall in the smart quarter
+        entry: Free
+        entry_kind: free
+        best_for: [Food, Architecture, Browsing]
+        time: 1 h
+        tip: >
+          Beautifully restored and frankly expensive — go to look at the building
+          and eat somewhere else. Shops run 09:30–19:00 on weekdays, to 17:00 on
+          Saturday.
+
+      - name: SkyView
+        what: Glass gondolas up the outside of the Globen arena
+        entry: Around 180 SEK
+        entry_kind: ticket
+        best_for: [Views, Kids]
+        time: 45 min
+        tip: >
+          A 20-minute ride, last booking 18:30 in summer, and weather-dependent —
+          it does not run in bad conditions. Skip it if the sky is grey.
+
+      - name: Under the Bridges boat tour
+        what: A two-and-a-quarter-hour loop through the locks and both waterways
+        entry: Around 365 SEK, on the pass
+        entry_kind: ticket
+        best_for: [Views]
+        time: 2-3 h
+
+  - id: metro-art
+    title: The metro as a gallery
+    intro: >
+      Ninety-odd stations on the Stockholm metro are decorated, many of them
+      ambitiously, and seeing them costs nothing beyond the travel ticket you
+      already hold. We went round them deliberately and these are our own
+      verdicts — including which ones are not worth the stop.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Kungsträdgården
+        what: Excavated cavern of painted rock, columns and planted ruins
+        entry: Travel ticket
+        entry_kind: free
+        best_for: [Art, Architecture]
+        time: 20 min
+        pick: true
+        tip: >
+          Must go. The most photographed station in the city and it earns it.
+
+      - name: T-Centralen
+        what: Blue vines painted across raw rock on the deep platforms
+        entry: Travel ticket
+        entry_kind: free
+        best_for: [Art]
+        time: 15 min
+        pick: true
+        tip: >
+          Must go — and you will pass through it anyway, since everything changes
+          here. The blue line platform is the one to look at.
+
+      - name: Solna Centrum
+        what: A kilometre of red sky over green forest along the platform walls
+        entry: Travel ticket
+        entry_kind: free
+        best_for: [Art]
+        time: 20 min
+        pick: true
+        tip: >
+          Must go. The red is a sunset and the green below it is spruce forest;
+          it is the most beautiful of the lot and does not photograph well, so go.
+
+      - name: Tekniska högskolan
+        what: Science and discovery, with Plato's five solids on the platform
+        entry: Travel ticket
+        entry_kind: free
+        best_for: [Art, Kids]
+        time: 20 min
+        pick: true
+        tip: >
+          Must go. The five regular polyhedra — fire, water, air, earth and
+          ether — are the thing to find.
+
+      - name: Östermalmstorg
+        what: Siri Derkert's line drawings etched across the station walls
+        entry: Travel ticket
+        entry_kind: free
+        best_for: [Art]
+        time: 15 min
+        tip: >
+          Highly recommended, specifically for the sketches.
+
+      - name: Tensta
+        what: Animal sculptures and stylised leaves on a white ground
+        entry: Travel ticket
+        entry_kind: free
+        best_for: [Art, Kids]
+        time: 15 min
+        tip: >
+          Highly recommended for the animal sculptures. The work is about
+          immigration and the neighbourhood it serves.
+
+      - name: Stadion
+        what: A rainbow arched over the rock of the Olympic stadium station
+        entry: Travel ticket
+        entry_kind: free
+        best_for: [Art]
+        time: 15 min
+        tip: >
+          Recommended. Quick, and on the way to Tekniska högskolan.
+
+      - name: Hötorget
+        what: Square white tiles from the 1950s, with neon added decades later
+        entry: Travel ticket
+        entry_kind: free
+        best_for: [Art]
+        time: 15 min
+        tip: >
+          Recommended. It was plain bathroom tiling for thirty years before the
+          lights arrived, which is most of the interest.
+
+      - name: Thorildsplan
+        what: Pixel-art tile work drawn from the streets above
+        entry: Travel ticket
+        entry_kind: free
+        best_for: [Art]
+        time: 15 min
+        tip: >
+          Recommended, and unusual in being above ground.
+
+      - name: Citybanan at Odenplan
+        what: Jagged lines of fluorescent light running down the tunnels
+        entry: Travel ticket
+        entry_kind: free
+        best_for: [Art]
+        time: 15 min
+        tip: >
+          Recommended. Newer than most and quite unlike the painted-cavern ones.
+
+      - name: Stations we would skip
+        what: Hallonbergen, Solna strand, Mörby Centrum and Bagarmossen
+        entry: Travel ticket
+        entry_kind: free
+        best_for: [Art]
+        time: 0
+        tip: >
+          Our honest verdict, so you do not spend an afternoon on them:
+          Hallonbergen (children's drawings) and Solna strand (a dark cave of
+          suspended cubes) are thin; Mörby Centrum's colour tiling is subdued;
+          Bagarmossen is decommissioned. Skippable, all four.
+
+  - id: out-of-town
+    title: Out of town
+    intro: >
+      Two obvious half or full days, both reached by boat or train on ordinary
+      tickets. Drottningholm is the one to do if you only do one.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Drottningholm Palace
+        what: The royal family's home, a UNESCO site on Lake Mälaren
+        entry: Around 160 SEK, on the pass
+        entry_kind: ticket
+        best_for: [History, Gardens]
+        time: Half day
+        pick: true
+        tip: >
+          Parts of the castle are ticketed separately from the main entry. Open
+          10:00–17:00. The on-site café has a few vegetarian options.
+
+      - name: The boat to Drottningholm
+        what: A cruise across Lake Mälaren, three departure piers in town
+        entry: Around 335 SEK, on the pass
+        entry_kind: ticket
+        best_for: [Views]
+        time: 1-2 h
+        tip: >
+          Book on the day of travel rather than ahead — that is how it is sold.
+          Going out by boat and back by metro is the better combination.
+
+      - name: Uppsala
+        what: University city an hour north, with the cathedral and castle
+        entry: Train fare
+        entry_kind: ticket
+        best_for: [History, Architecture]
+        time: Full day
+
+practical:
+  title: Practical notes
+  notes:
+    - title: The metro art is the best free thing in the city
+      body: >
+        A travel pass you were going to buy anyway turns ninety stations into a
+        gallery. Four of them are worth a deliberate trip; several are not, and
+        the section above says which. Allow an afternoon and ride between them.
+    - title: Two places are guided-tour-only, and one releases late
+      body: >
+        City Hall can only be seen on a 45-minute tour, and tickets appear just a
+        week ahead. The Royal Palace tours are at fixed times. Everything else can
+        be left to the day.
+    - title: Add up the pass against your own list
+      body: >
+        Most of the big museums here are on the Stockholm pass, but ABBA and City
+        Hall are not, and single tickets run 140–250 SEK. If your list is three
+        museums and a lot of walking, the pass will not pay.
+    - title: Vegetarians should not rely on museum cafés
+      body: >
+        The Vasa bistro runs a set menu with nothing vegetarian. Fotografiska,
+        the Nobel Museum and Drottningholm all do have options. Worth knowing
+        before building a day around a lunch stop.
+    - title: Everything is on a different island
+      body: >
+        Djurgården holds Vasa, ABBA and Nordiska; Gamla Stan holds the palace and
+        the cathedral; Södermalm holds Fotografiska. Group the day by island or
+        you will spend it in transit.

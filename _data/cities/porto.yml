@@ -1,0 +1,285 @@
+# Porto guide content.
+#
+# Built from our own January 2023 trip notes. Prices and hours are what we paid
+# and what was posted at the time; anything we did not see for ourselves is left
+# out rather than guessed. Where a note is our own verdict it says so plainly.
+
+title: Porto
+country: Portugal
+kind: city
+nights: 3-4
+tagline: Churches, bridges and port, in a city small enough to walk
+updated: 2026-12-21
+visited: 2023-01
+
+lede: >
+  Porto is compact, steep and almost entirely walkable, which makes it one of the
+  easier European cities to do properly in three days. Nearly everything below is
+  inside half an hour on foot of the river. We went in January: cold, often wet,
+  and far emptier than it would be in summer.
+
+parts:
+  visiting: Visiting Porto and across the river
+  reference: Before you go
+
+filters: [Views, Architecture, History, Rainy day, Food, Free]
+
+top_five:
+  intro: If you only do five things, make them these.
+  items:
+    - Walking across the Dom Luís I bridge, on the upper deck
+    - Livraria Lello, early, before the queue forms
+    - Palácio da Bolsa, on the English guided tour
+    - A port cellar in Vila Nova de Gaia, across the river
+    - São Bento station, which costs nothing and takes ten minutes
+
+sections:
+  - id: in-city
+    title: In Porto
+    intro: >
+      The old city is small. From the Clérigos tower to the river is fifteen
+      minutes downhill and rather longer back up — plan the day so the climbing
+      happens once. Several of the best things here are free, and the churches
+      are worth going into even if churches are not your thing: the tiled
+      exteriors are the point.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Dom Luís I bridge
+        what: Double-deck iron bridge over the Douro, with the tram across the top
+        entry: Free
+        entry_kind: free
+        best_for: [Views, Architecture, First-timers]
+        time: 30 min
+        pick: true
+        tip: >
+          Cross on the upper deck, not the lower one — the view is the whole
+          reason to do it. A tram runs across the top if the walk does not appeal.
+
+      - name: Livraria Lello
+        what: Neo-gothic bookshop with the much-photographed staircase
+        entry: Ticket, redeemable against a book
+        entry_kind: ticket
+        best_for: [Architecture, Browsing]
+        time: 45 min
+        pick: true
+        tip: >
+          Go at opening. The queue builds through the morning and the shop is
+          small enough that the crowd is the experience by midday.
+
+      - name: Palácio da Bolsa
+        url: https://palaciodabolsa.com/en/tourism/
+        what: The old stock exchange, seen only on a guided tour
+        entry: Around €10
+        entry_kind: ticket
+        best_for: [Architecture, History]
+        time: 1 h
+        pick: true
+        tip: >
+          You cannot wander it — entry is by guided tour only, and the
+          English-language groups are formed on arrival rather than booked. Go
+          early and expect to wait for one to fill.
+
+      - name: São Bento railway station
+        what: Working station whose entrance hall is tiled floor to ceiling
+        entry: Free
+        entry_kind: free
+        best_for: [Architecture, History, Rainy day]
+        time: 15 min
+        pick: true
+        tip: >
+          Ten minutes, no ticket, and it is on the way to everything else. One of
+          the best-value stops in the city.
+
+      - name: Igreja dos Clérigos and the tower
+        url: https://www.torredosclerigos.pt/en/
+        what: Baroque church with the tall bell tower over the old town
+        entry: Around €8
+        entry_kind: ticket
+        best_for: [Views, Architecture]
+        time: 1 h
+        tip: >
+          The Porto Card gave 50% off the combined tower and museum ticket when
+          we went, which is most of the card paid for in one stop.
+
+      - name: Porto Cathedral (Sé)
+        what: Fortress-like Romanesque cathedral on the hill above the river
+        entry: Free to the nave, ticket for the cloister
+        entry_kind: free
+        best_for: [Views, History]
+        time: 1 h
+        tip: >
+          Take the stairs up to the tower viewpoint. The terrace outside is free
+          and already gives you half the view.
+
+      - name: Igreja de São Francisco
+        what: Plain outside, carved and gilded within, with catacombs below
+        entry: Around €8
+        entry_kind: ticket
+        best_for: [Architecture, History]
+        time: 1 h
+        tip: >
+          The ticket covers the church, the catacombs, the crypt and the museum
+          together — worth knowing, because the church alone looks expensive for
+          what you can see from the door.
+
+      - name: Capela das Almas
+        what: Chapel whose entire exterior is covered in blue and white tiles
+        entry: Free
+        entry_kind: free
+        best_for: [Architecture]
+        time: 15 min
+        tip: >
+          The outside walls are the attraction. Look, photograph, move on — there
+          is little reason to go in.
+
+      - name: Igreja do Carmo and Igreja dos Carmelitas
+        what: Two churches built wall to wall, with a metre-wide house between them
+        entry: Free
+        entry_kind: free
+        best_for: [Architecture]
+        time: 20 min
+        tip: >
+          The point is the gap: the narrow house wedged between the two was built
+          to stop the orders sharing a wall.
+
+      - name: Igreja de Santo Ildefonso
+        what: Tiled church at the top of the Santa Catarina shopping street
+        entry: Free
+        entry_kind: free
+        best_for: [Architecture]
+        time: 15 min
+
+      - name: Igreja de Santa Clara
+        what: Modest exterior hiding one of the city's most heavily gilded interiors
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Architecture, History]
+        time: 30 min
+
+      - name: Mercado do Bolhão
+        url: https://mercadobolhao.pt/
+        what: The city's restored central market, produce downstairs and food above
+        entry: Free
+        entry_kind: free
+        best_for: [Food, Browsing]
+        time: 1 h
+        tip: >
+          Open Monday to Friday 8:00–20:00 and Saturday 8:00–18:00, closed
+          Sunday. Worth checking before you build a morning around it.
+
+      - name: Mercado Bom Sucesso
+        what: Covered food hall west of the centre, more canteen than market
+        entry: Free
+        entry_kind: free
+        best_for: [Food, Rainy day]
+        time: 1 h
+
+      - name: Ribeira riverfront
+        what: The arcaded quay below the old town, on the Porto bank
+        entry: Free
+        entry_kind: free
+        best_for: [Views, Evening]
+        time: 1-2 h
+        tip: >
+          Check whether anything is on before you go — the quay is used for
+          festivals and markets, and it is a different place when one is running.
+
+      - name: Miradouro da Vitória
+        what: Free viewpoint looking across the roofs to the river and Gaia
+        entry: Free
+        entry_kind: free
+        best_for: [Views]
+        time: 20 min
+        tip: >
+          If you only climb to one viewpoint, this is the one. The others worth
+          the detour are Passeio das Virtudes, Miradouro da Ribeira for sunset,
+          and the street beside the cathedral.
+
+      - name: Spiritus
+        url: https://www.spiritusporto.com/en
+        what: Projected immersive show on the city and its wine
+        entry: Around €9
+        entry_kind: ticket
+        best_for: [Rainy day, Kids]
+        time: 1 h
+
+      - name: Museu de Serralves
+        url: https://www.serralves.pt/en/visitar-serralves/
+        what: Contemporary art museum in a park, out in the western suburbs
+        entry: Around €13
+        entry_kind: ticket
+        best_for: [Art, Gardens]
+        time: 2-3 h
+        tip: >
+          Our honest verdict: skippable on a short trip. It is a half-hour each
+          way from the centre and the collection did not justify the journey
+          against what else Porto was offering that day.
+
+      - name: Free walking tour of the old town
+        what: Two to three hours on foot, taking in Aliados and Café Majestic
+        entry: Free, tip at the end
+        entry_kind: free
+        best_for: [First-timers, History]
+        time: 3 h
+        tip: >
+          Do it on day one. Porto's layout is confusing until someone walks you
+          through it, and after that the rest of the trip is easier.
+
+  - id: across-the-river
+    title: Across the river in Gaia
+    intro: >
+      Vila Nova de Gaia is a separate city on the south bank and where all the
+      port actually is — the lodges sit there for historical tax reasons, not
+      scenic ones. It is a ten-minute walk across the bridge, so treat it as an
+      afternoon rather than a day trip.
+    metric: time
+    metric_label: Time
+    places:
+      - name: A port lodge tour and tasting
+        what: Cellar tour and a tasting flight at one of the Gaia houses
+        entry: Ticket, varies by house
+        entry_kind: ticket
+        best_for: [Food, History]
+        time: 1-2 h
+        pick: true
+        tip: >
+          Taylor's is the one we did. Book ahead in season; several of the
+          bigger houses sell out their English tours by mid-morning.
+
+      - name: The Gaia waterfront
+        what: The quay opposite Ribeira, looking back at the old town
+        entry: Free
+        entry_kind: free
+        best_for: [Views, Evening]
+        time: 1 h
+        tip: >
+          The best view of Porto is from Gaia, not from Porto. Come over at dusk.
+
+      - name: Six Bridges river cruise
+        what: Fifty-minute boat loop under all six Douro bridges
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Views, Kids]
+        time: 1 h
+        tip: >
+          Book it rather than turning up. Fifty minutes is about right — the
+          longer cruises cover the same water twice.
+
+  - id: out-of-town
+    title: Out of town
+    intro: >
+      Porto's coast is on the metro, which makes the beach an easy half-day even
+      in winter when swimming is out of the question.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Matosinhos beach
+        what: Wide sandy beach at the end of the metro line, with the fish restaurants
+        entry: Free
+        entry_kind: free
+        best_for: [Beach, Food]
+        time: Half day
+        tip: >
+          Go for the grilled fish as much as the sand. In January it is a windy
+          walk rather than a beach day.

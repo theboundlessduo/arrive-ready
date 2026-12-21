@@ -1,0 +1,215 @@
+# Oslo guide content.
+#
+# Built from two trips, October 2022 and September 2023. Prices are in Norwegian
+# kroner as posted when we went. The Oslo Pass arithmetic below is our own, from
+# the second trip, when we totted it up before buying.
+
+title: Oslo
+country: Norway
+kind: city
+nights: 2-3
+tagline: Small, walkable, expensive — and the pass usually pays
+updated: 2026-12-21
+visited: 2023-09
+
+lede: >
+  Oslo's centre is small enough to cross on foot in half an hour, and most of what
+  you came for sits inside that circle or one short tram ride out. The real
+  planning question is not what to see but whether to buy the Oslo Pass, so that
+  is worked out below with the numbers we actually paid.
+
+parts:
+  visiting: Visiting Oslo and the fjord
+  reference: Before you go
+
+filters: [Views, Architecture, History, Art, Rainy day, Free]
+
+top_five:
+  intro: If you only do five things, make them these.
+  items:
+    - Vigeland Sculpture Park, which is free and open around the clock
+    - The Opera House, walked up and over the roof
+    - The Fram Museum, for the polar ship itself
+    - Oslo City Hall, for the murals, also free
+    - An hour out on the fjord
+
+sections:
+  - id: in-city
+    title: In Oslo
+    intro: >
+      Almost everything here is a walk from Karl Johans gate. Several of the best
+      stops cost nothing at all, which matters in a city where a museum ticket is
+      routinely 140–180 NOK. Where a guided tour is the only way in, we have said
+      so — it catches people out.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Vigeland Sculpture Park
+        what: Two hundred Vigeland sculptures in open parkland at Frogner
+        entry: Free
+        entry_kind: free
+        best_for: [Architecture, Kids, Gardens]
+        time: 2 h
+        pick: true
+        tip: >
+          Free, unfenced and open twenty-four hours a day, so it fits any gap in
+          the day. Pair it with Frogner Park around it rather than making a
+          separate trip.
+
+      - name: Oslo Opera House and the Barcode district
+        url: https://operaen.no/en/
+        what: Marble opera house whose roof you can walk up, beside the new towers
+        entry: Free to walk the roof; around 120 NOK for the tour
+        entry_kind: free
+        best_for: [Architecture, Views]
+        time: 1-2 h
+        pick: true
+        tip: >
+          Walking the roof costs nothing and is the main event. The fifty-minute
+          guided tour goes inside; English tours ran Monday to Saturday at 13:00
+          and 14:00, Sundays at 14:00 and 15:00. Book it — we did.
+
+      - name: Oslo City Hall (Rådhuset)
+        url: https://www.oslo.kommune.no/radhuset/
+        what: The Nobel Peace Prize hall, with murals over every interior wall
+        entry: Free
+        entry_kind: free
+        best_for: [Art, History, Rainy day]
+        time: 1 h
+        pick: true
+        tip: >
+          Free, open 09:00–16:00 daily, and the painted corridors are the reason
+          to go rather than the building. Badly undersold by most itineraries.
+
+      - name: Fram Museum
+        what: The polar ship Fram, kept whole, with the decks open to walk
+        entry: Around 140 NOK
+        entry_kind: ticket
+        best_for: [History, Kids]
+        time: 2 h
+        pick: true
+        tip: >
+          You go aboard the actual ship, which is what makes this better than the
+          museums around it. Open 10:00–17:00 when we went.
+
+      - name: Nobel Peace Center
+        url: https://www.nobelpeacecenter.org/en/visit
+        what: Exhibition on the peace prize and its laureates
+        entry: Around 140 NOK
+        entry_kind: ticket
+        best_for: [History, Rainy day]
+        time: 1-2 h
+        tip: >
+          There are short English tours through the day — a thirty-minute run at
+          the prize itself, and one on the current laureate. The Nobel Peace Walk
+          needs a reservation separately.
+
+      - name: Munch Museum
+        what: The Munch collection in the tall waterfront block beside the opera
+        entry: Around 160 NOK
+        entry_kind: ticket
+        best_for: [Art, Rainy day]
+        time: 2-3 h
+        tip: >
+          Open late — we used an evening slot, which is the quietest time and
+          costs nothing extra.
+
+      - name: National Museum
+        what: Norway's main collection, including the best-known Scream
+        entry: Around 180 NOK
+        entry_kind: ticket
+        best_for: [Art, Rainy day]
+        time: 2-3 h
+
+      - name: Vigeland Museum
+        what: The sculptor's studio and casts, across the road from the park
+        entry: Around 100 NOK
+        entry_kind: ticket
+        best_for: [Art]
+        time: 1 h
+        tip: >
+          Only worth adding if the park left you wanting more. The park is the
+          better half and it is free.
+
+      - name: Oslo Cathedral
+        what: City cathedral with a painted barrel ceiling
+        entry: Free
+        entry_kind: free
+        best_for: [Architecture, History]
+        time: 30 min
+        tip: >
+          The ceiling is the thing — Old and New Testament scenes across the
+          whole vault. Hours are odd: open 10:00–16:00 most days but 16:00 to
+          late on Friday.
+
+      - name: Aker Brygge and Tjuvholmen
+        what: Converted shipyard quays, now bars, galleries and a small beach
+        entry: Free
+        entry_kind: free
+        best_for: [Evening, Views]
+        time: 1-2 h
+
+      - name: Karl Johans gate
+        what: The main street, running from the station up to the palace
+        entry: Free
+        entry_kind: free
+        best_for: [Shopping, First-timers]
+        time: 1 h
+
+      - name: The Royal Palace
+        what: The palace and its park at the top of Karl Johans gate
+        entry: Free to the grounds
+        entry_kind: free
+        best_for: [History]
+        time: 45 min
+        tip: >
+          The grounds and the changing of the guard are the free part; the
+          interior only opens to tours in summer.
+
+  - id: out-on-the-water
+    title: Out on the water
+    intro: >
+      The fjord starts at the end of the tram line, and the public ferries to the
+      islands are ordinary public transport — covered by a travel pass, not sold
+      as an excursion. That is the cheapest good hour in Oslo.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Oslofjord by public ferry
+        what: The island ferries from Aker brygge, on the normal transit ticket
+        entry: Covered by a transit pass
+        entry_kind: free
+        best_for: [Views, Kids]
+        time: 1-2 h
+        pick: true
+        tip: >
+          Take the public ferry rather than a sightseeing cruise. Same water, a
+          fraction of the price, and it is already on your travel pass.
+
+practical:
+  title: Practical notes
+  notes:
+    - title: Do the Oslo Pass arithmetic before you buy
+      body: >
+        This is the one calculation worth doing. On our second trip the
+        seventy-two hour pass was 895 NOK a person, and the entries we actually
+        wanted — Munch, the National Museum, the Opera tour, Fram, the Vigeland
+        Museum — came to rather more than that, before any transport. The pass
+        won. It will not always: if your list leans on City Hall, Vigeland park
+        and walking, all of which are free, you may never reach the break-even.
+        Add up your own list first.
+    - title: Several places are guided-tour-only
+      body: >
+        The Opera House interior and parts of the palace cannot be wandered. If
+        you want inside, you are booking a tour slot, and the English-language
+        ones are limited to a handful a day.
+    - title: The free things are not the cheap option
+      body: >
+        Vigeland Park, City Hall, the Opera roof and the fjord ferry are among
+        the best half-dozen things in the city and three of them cost nothing.
+        Build the day around those and buy tickets for the gaps.
+    - title: Hours shift with the season
+      body: >
+        We went in October and September. Opening hours, ferry frequency and the
+        palace tours all shorten outside summer — check the official page before
+        committing a morning.

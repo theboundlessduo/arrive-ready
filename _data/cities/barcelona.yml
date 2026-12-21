@@ -4,6 +4,12 @@
 
 title: Barcelona
 country: Spain
+# kind drives the index grouping and filters: city, island or region.
+# Defaults to city when left out.
+kind: city
+# What the guide is sized for, in nights. The index filters on this, so keep
+# it a plain number or a range like "2-3".
+nights: 3-5
 tagline: What we actually send friends and family before they land
 updated: 2026-12-20
 # Set to true when the guide is written from living there, not from visiting.

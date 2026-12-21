@@ -1,0 +1,167 @@
+# Seville guide content.
+#
+# Built from our December 2024 trip notes, which were kept as booked time slots.
+# The booking lead times below are the useful part and are our own.
+
+title: Seville
+country: Spain
+kind: city
+nights: 3-4
+tagline: Book the Alcázar and Las Setas before anything else
+updated: 2026-12-21
+visited: 2024-12
+
+lede: >
+  Seville's centre is compact and the great buildings sit within a few minutes of
+  each other, which makes it an easy city to walk and a hard one to get into: the
+  three headline sights all use timed entry and one of them sells out two months
+  ahead. Get the tickets, then the rest is wandering.
+
+parts:
+  visiting: Visiting Seville
+  reference: Before you go
+
+filters: [Architecture, History, Views, Gardens, Food, Free]
+
+top_five:
+  intro: If you only do five things, make them these.
+  items:
+    - The Real Alcázar, booked well ahead
+    - The cathedral and the Giralda, with a rooftop tour
+    - Plaza de España, which costs nothing
+    - Las Setas at dusk, booked earlier still
+    - A walking tour on the first morning
+
+sections:
+  - id: in-city
+    title: In Seville
+    intro: >
+      Three of these need booking and the rest do not. We did the city in two and
+      a half days by holding timed slots for the Alcázar and the cathedral and
+      filling around them on foot. Almost everything is inside the old town.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Real Alcázar
+        url: https://www.alcazarsevilla.org/
+        what: Moorish and Mudéjar royal palace, with the gardens behind it
+        entry: Ticket, timed entry
+        entry_kind: ticket
+        best_for: [Architecture, History, Gardens]
+        time: 3 h
+        pick: true
+        tip: >
+          Book in advance — this is the one thing in Seville that will otherwise
+          defeat you. Give it the gardens as well as the palace; we held an
+          11:00 slot and used four hours including them.
+
+      - name: Seville Cathedral and the Giralda
+        url: https://www.catedraldesevilla.es/
+        what: The largest gothic cathedral in the world, and its Moorish bell tower
+        entry: Ticket, timed entry
+        entry_kind: ticket
+        best_for: [Architecture, History, Views]
+        time: 2-3 h
+        pick: true
+        tip: >
+          Buy at least two of the guided tours on top of entry — the rooftops and
+          the stained glass are both separate and both better than the main
+          floor. The Giralda is a ramp rather than stairs, so it is an easier
+          climb than it looks.
+
+      - name: Las Setas de Sevilla
+        url: https://www.setasdesevilla.com/en/
+        what: The timber lattice over Plaza de la Encarnación, with a walkway on top
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Views, Architecture, Evening]
+        time: 1-2 h
+        pick: true
+        tip: >
+          Our notes say book two months ahead, which surprised us too. Go at dusk
+          — the walkway is the best view in the city and the light show runs after
+          dark.
+
+      - name: Plaza de España and Parque de María Luisa
+        what: The 1929 exhibition plaza, its canal and tiled alcoves, in the park
+        entry: Free
+        entry_kind: free
+        best_for: [Architecture, Gardens, Kids]
+        time: 2 h
+        pick: true
+        tip: >
+          Free, open and one of the finest squares in Europe. Late afternoon,
+          then walk back through the park.
+
+      - name: Casa de Pilatos
+        what: Andalusian palace mixing Mudéjar tilework and Italian Renaissance
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Architecture, History]
+        time: 1-2 h
+        tip: >
+          Much quieter than the Alcázar and in some rooms just as good. A sensible
+          substitute if the Alcázar is sold out.
+
+      - name: Mercado de Triana
+        what: Market hall across the river, on the site of the old castle
+        entry: Free
+        entry_kind: free
+        best_for: [Food, Browsing]
+        time: 1 h
+        tip: >
+          Combine with a walk through Triana itself. Morning, like every Spanish
+          market.
+
+      - name: Walking tour of the old town
+        what: A couple of hours through Santa Cruz and the cathedral quarter
+        entry: Free or low-cost, tip at the end
+        entry_kind: free
+        best_for: [First-timers, History]
+        time: 2 h
+        tip: >
+          We took a 10:30 tour on the first full day and it made the rest of the
+          trip easier. The lanes of Santa Cruz are deliberately confusing.
+
+      - name: Centro Andaluz de Arte Contemporáneo
+        what: Contemporary art in a Carthusian monastery on La Cartuja
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Art, Rainy day]
+        time: 2 h
+
+      - name: La Noria de Sevilla
+        what: Big wheel across the river with a view back over the city
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Views, Kids]
+        time: 45 min
+
+      - name: Evening river cruise
+        what: An hour on the Guadalquivir past Triana and the Torre del Oro
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Views, Evening]
+        time: 1 h
+
+practical:
+  title: Practical notes
+  notes:
+    - title: Booking lead times are the whole plan
+      body: >
+        Las Setas wanted about two months in our experience and the Real Alcázar
+        needs real advance booking too. The cathedral's extra guided tours sell
+        separately from entry. Sort these before flights if you can.
+    - title: Buy more than the basic cathedral ticket
+      body: >
+        The rooftop tour and the stained-glass tour are each bought on top of
+        admission, and both are better than walking the nave. Buy at least two.
+    - title: Córdoba is a train ride, not a day trip
+      body: >
+        Trains run in well under an hour. We went on to stay a night rather than
+        going back and forth, and that is the better shape — there is a separate
+        guide for it.
+    - title: December is a good month here
+      body: >
+        Mild, bright, and far thinner crowds than spring. The gardens are still
+        worth walking and the queues are shorter, though hours are shorter too.

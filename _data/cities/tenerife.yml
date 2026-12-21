@@ -1,0 +1,262 @@
+# Tenerife guide content.
+#
+# Built from our December 2023 trip notes. This is an island, not a city, so the
+# sections are by region and a hire car is assumed — see the practical notes.
+
+title: Tenerife
+country: Spain
+kind: island
+nights: 5-7
+tagline: A volcano, a cloud forest and a water park, on one island
+updated: 2026-12-21
+visited: 2023-12
+
+lede: >
+  Tenerife is three or four quite different places pretending to be one island:
+  a resort south, a historic north, a laurel cloud forest in the north-east, and
+  a 3,700-metre volcano in the middle with its own climate. Doing more than one of
+  them means a car. We went in December, which is warm at sea level and genuinely
+  cold on the mountain.
+
+parts:
+  visiting: Around the island
+  reference: Before you go
+
+filters: [Views, Hikes, Kids, History, Beach, Free]
+
+top_five:
+  intro: If you only do five things, make them these.
+  items:
+    - Teide, and the road across the caldera to reach it
+    - Stargazing high on the mountain after dark
+    - The Anaga cloud forest, on foot
+    - La Laguna's old town, which is a UNESCO site
+    - Siam Park, if anyone in the party is under twenty
+
+sections:
+  - id: teide
+    title: Teide and the middle of the island
+    intro: >
+      The mountain has its own weather and sits above the cloud layer, so it can be
+      clear up there and grey at the coast, or the reverse. It is cold at altitude
+      whatever the forecast says at sea level. Everything here needs warm clothes
+      and your own water.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Teide National Park and the caldera road
+        what: Spain's highest peak, in a lava caldera you drive across
+        entry: Free to the park
+        entry_kind: free
+        best_for: [Views, Hikes]
+        time: Full day
+        pick: true
+        tip: >
+          The drive up through the cloud layer is half the experience. Take food
+          and water — there is very little up there — and warm clothes and proper
+          shoes regardless of what the coast is doing.
+
+      - name: The Teide Observatory
+        what: Guided visit to the solar observatory on the mountain
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [History, Kids]
+        time: 2 h
+        pick: true
+        tip: >
+          We held a 15:00 slot. Our own notes are emphatic: carry food and water,
+          and bring warm clothes and shoes. It is high, exposed and cold.
+
+      - name: Stargazing on Teide
+        what: Night sky from above the cloud layer, with almost no light pollution
+        entry: Free, or ticket with a guide
+        entry_kind: free
+        best_for: [Views]
+        time: 2-3 h
+        pick: true
+        tip: >
+          One of the best skies in Europe and the reason to stay up the mountain
+          after dark rather than driving down at sunset. Dress for winter.
+
+      - name: Masca valley
+        what: A village in a gorge, reached by a mountain road of switchbacks
+        entry: Free
+        entry_kind: free
+        best_for: [Views]
+        time: Half day
+        tip: >
+          The road is the attraction and it is not for nervous drivers or anyone
+          prone to car sickness.
+
+      - name: Masca gorge trail
+        what: A steep descent through the barranco towards the sea
+        entry: Ticket, booking required
+        entry_kind: ticket
+        best_for: [Hikes]
+        time: Full day
+        tip: >
+          Must be booked in advance, and in the winter months it opens only at
+          weekends. Boots with a good tread are required and people without them
+          are turned away. It is a there-and-back route with a steep first and
+          last half-kilometre — reckon on most of a day.
+
+  - id: north
+    title: The north and the Anaga forest
+    intro: >
+      The old capital, the botanical gardens and the laurel forest are all up
+      here, and it is noticeably greener and wetter than the south. This is the
+      part of the island that looks least like a holiday brochure and is the most
+      interesting for it.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Anaga Rural Park
+        what: Ancient laurel cloud forest on the island's north-eastern tip
+        entry: Free
+        entry_kind: free
+        best_for: [Hikes, Views]
+        time: Full day
+        pick: true
+        tip: >
+          Our own packing list for this, which we would repeat: sturdy shoes for
+          the forest and flip-flops or sandals for the beach afterwards, layered
+          clothing, sun cream, food and a water bottle. Casa Santiago and the
+          Mirador Risco Amogoje are the viewpoints to aim at, and the beaches
+          below are the reward.
+
+      - name: La Laguna old town
+        what: The UNESCO-listed former capital, laid out on a grid
+        entry: Free to walk
+        entry_kind: free
+        best_for: [History, Architecture]
+        time: Half day
+        pick: true
+        tip: >
+          Wander the old streets off Plaza de la Concepción. The cathedral, the
+          Adelantado square, the House of the Captain General and the market are
+          all within a few minutes of each other, so this is one stop rather than
+          several.
+
+      - name: Museum of History and Anthropology
+        what: Island history, in a 16th-century house in La Laguna
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [History, Rainy day]
+        time: 1-2 h
+
+      - name: La Orotava and its market
+        what: Hill town of carved wooden balconies above Puerto de la Cruz
+        entry: Free
+        entry_kind: free
+        best_for: [History, Architecture]
+        time: Half day
+        tip: >
+          Do the market in the morning and the old town after. It is steep —
+          park at the top and walk down.
+
+      - name: Jardín Botánico
+        what: Eighteenth-century botanical garden in Puerto de la Cruz
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Gardens]
+        time: 1-2 h
+        tip: >
+          Pairs naturally with Playa Bollullo, which is a short drive away.
+
+      - name: Lago Martiánez
+        url: https://lagomartianez.es/en/
+        what: César Manrique's seawater lido complex on the Puerto seafront
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Kids, Beach]
+        time: Half day
+
+      - name: Playa Bollullo
+        what: Black sand beach below the cliffs east of Puerto de la Cruz
+        entry: Free
+        entry_kind: free
+        best_for: [Beach]
+        time: Half day
+
+      - name: Cueva del Viento
+        url: https://cuevadelviento.net/en/home/
+        what: Guided visit into a volcanic lava tube, one of the world's longest
+        entry: Ticket, booking required
+        entry_kind: ticket
+        best_for: [History, Kids]
+        time: 2-3 h
+        tip: >
+          Book ahead; we had a 09:00 slot. Numbers per tour are limited, so this
+          is not a turn-up option.
+
+      - name: Garachico and Punta de Teno
+        what: A town rebuilt after a lava flow, and the island's north-west point
+        entry: Free
+        entry_kind: free
+        best_for: [Views, Beach]
+        time: Half day
+        tip: >
+          The volcanic rock pools at Garachico are the swim. Access to Punta de
+          Teno is restricted to buses at busy times — check before driving out.
+
+      - name: Mercado Municipal Nuestra Señora de África
+        url: https://la-recova.com/
+        what: Santa Cruz's main market, around a colonial-style courtyard
+        entry: Free
+        entry_kind: free
+        best_for: [Food, Browsing]
+        time: 1 h
+        tip: >
+          Opens at 06:00 and closes at 14:00, 07:00 on Sundays. Early, or not at
+          all.
+
+      - name: Auditorio de Tenerife
+        what: Calatrava's wave-roofed concert hall on the Santa Cruz waterfront
+        entry: Free outside; ticket for tours and concerts
+        entry_kind: free
+        best_for: [Architecture]
+        time: 1 h
+
+  - id: south
+    title: The south
+    intro: >
+      Where the resorts and the reliable sunshine are. There is one genuinely
+      excellent thing down here and a lot of coastline.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Siam Park
+        what: Large Thai-themed water park above Costa Adeje
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Kids]
+        time: Full day
+        pick: true
+        tip: >
+          Consistently rated among the best water parks anywhere, and it will
+          take a whole day. Book online and get there at opening.
+
+practical:
+  title: Practical notes
+  notes:
+    - title: You need a car for most of this
+      body: >
+        The south-to-north drive is well over an hour and Anaga, Masca and Teide
+        are not realistically reachable without your own transport. There are
+        tourist bus routes, and the island bus operator publishes them, but they
+        will not get you to a viewpoint at dawn.
+    - title: The mountain is a different climate
+      body: >
+        Teide sits above the clouds at nearly 3,700 metres. It can be shirtsleeves
+        at the coast and near freezing at the top on the same afternoon. Warm
+        layers, proper shoes, sun cream and your own water, every time.
+    - title: Three things must be booked
+      body: >
+        The Masca gorge trail, Cueva del Viento and the observatory all have
+        limited places. The gorge trail additionally runs only at weekends in
+        winter and enforces a footwear requirement at the start.
+    - title: North and south are different holidays
+      body: >
+        The south is reliable sun and resorts; the north is green, wetter,
+        historic and cooler. Staying in both — as we did, Costa Adeje then Puerto
+        de la Cruz — avoids spending the week in the car.

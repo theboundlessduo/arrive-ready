@@ -1,0 +1,143 @@
+# Cordoba guide content.
+#
+# Built from our December 2024 trip notes, continuing from Seville. The notes
+# were kept as a timed plan and most entries were ticked off, so the hours and
+# prices here are what we saw. Verify current prices before you book.
+
+title: Córdoba
+country: Spain
+kind: city
+nights: 1-2
+tagline: One great building, and a walkable old town around it
+updated: 2026-12-21
+visited: 2024-12
+
+lede: >
+  Córdoba is a one-night city and none the worse for it. The Mezquita is among
+  the best buildings in Spain and everything else here is a short walk from it, so
+  an afternoon, an evening and a morning covers the old town properly. We came by
+  train from Seville, which takes under an hour.
+
+parts:
+  visiting: Visiting Córdoba
+  reference: Before you go
+
+filters: [Architecture, History, Views, Free]
+
+top_five:
+  intro: If you only do five things, make them these.
+  items:
+    - The Mezquita-Catedral, first thing in the morning
+    - The Judería, on foot and without a route
+    - The Alcázar de los Reyes Cristianos and its gardens
+    - Calleja de las Flores, early, before the crowd
+    - The Roman bridge, walked at dusk
+
+sections:
+  - id: in-city
+    title: In Córdoba
+    intro: >
+      Everything here sits inside twenty minutes on foot. We did it in a single
+      full day by taking the Mezquita at opening and working outwards; the timings
+      below are roughly the order that worked.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Mezquita-Catedral
+        url: https://mezquita-catedraldecordoba.es/
+        what: The great mosque, with a cathedral built inside its forest of arches
+        entry: Around €13
+        entry_kind: ticket
+        best_for: [Architecture, History]
+        time: 2-3 h
+        pick: true
+        tip: >
+          Book the earliest slot you can — we went in at 09:30 and had the arcades
+          to ourselves for the first half hour, which is the whole experience.
+          Posted hours were 10:00–19:00 for general entry.
+
+      - name: Judería and the synagogue
+        what: The old Jewish quarter, including the 14th-century synagogue
+        entry: Free
+        entry_kind: free
+        best_for: [History, Architecture]
+        time: 2 h
+        pick: true
+        tip: >
+          Wander it rather than routing it — the lanes are the attraction. The
+          synagogue is free and keeps short hours, closing around 15:00.
+
+      - name: Alcázar de los Reyes Cristianos
+        what: Fortress and gardens with Roman mosaics and terraced water channels
+        entry: Around €5
+        entry_kind: ticket
+        best_for: [History, Gardens, Views]
+        time: 1-2 h
+        pick: true
+        tip: >
+          Cheap for what it is, and the gardens are the better half. Open from
+          08:15 on weekdays with shorter weekend hours; we held a 13:15 slot.
+
+      - name: Capilla Mudéjar de San Bartolomé
+        what: Small 14th-century Mudéjar chapel in the university quarter
+        entry: Around €2
+        entry_kind: ticket
+        best_for: [Architecture]
+        time: 45 min
+        tip: >
+          Easy to miss and worth the two euros. Tuesday to Sunday, 10:30–13:30
+          only — a narrow window, so slot it deliberately.
+
+      - name: Casa Andalusí
+        what: A 12th-century house kept as a small museum, with a paper workshop
+        entry: Around €4
+        entry_kind: ticket
+        best_for: [History, Architecture]
+        time: 45 min
+        tip: >
+          Quiet, quick and in the Judería, so it fits between other things.
+          Open 10:00–19:30.
+
+      - name: Calleja de las Flores
+        what: A short flower-hung alley framing the Mezquita's bell tower
+        entry: Free
+        entry_kind: free
+        best_for: [Architecture]
+        time: 15 min
+        tip: >
+          Always open and always busy. Go early if you want the photograph
+          everyone comes for.
+
+      - name: Roman bridge and the Torre de la Calahorra
+        what: The bridge over the Guadalquivir, with the tower museum at its far end
+        entry: Free to the bridge; ticket for the tower
+        entry_kind: free
+        best_for: [Views, History, Evening]
+        time: 1 h
+        pick: true
+        tip: >
+          Walk it at dusk, out to the tower and back — the view of the Mezquita
+          from the far bank is the one to leave with.
+
+practical:
+  title: Practical notes
+  notes:
+    - title: One night is the right length
+      body: >
+        Coming from Seville, the train takes under an hour. An afternoon, an
+        evening and a morning does Córdoba properly; two full days would be
+        stretching it.
+    - title: Go into the Mezquita at opening
+      body: >
+        It is the one thing here that is transformed by being early. Later in the
+        day the arcades are full and the effect of the repeating arches is lost.
+    - title: Two places keep very short hours
+      body: >
+        The Mudéjar chapel is mornings only, Tuesday to Sunday, and the synagogue
+        shuts in the early afternoon. Both are small; both need slotting in
+        deliberately rather than being fitted around.
+    - title: Prices here were low, but check them
+      body: >
+        Two to five euros covered most of the smaller sites when we went. These
+        are the kind of municipal prices that change quietly, so confirm on the
+        official page before relying on them.

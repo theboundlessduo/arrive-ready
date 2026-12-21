@@ -204,3 +204,52 @@ something reads them.
 - **`head.html` / `footer.html` drift** — hand-copied from the brand repo and
   not pulled by `sync-brand.sh`. The footer has diverged a long way. Re-read the
   brand copies whenever the design system moves.
+
+---
+
+## 6. The rest of the OneNote backlog
+
+Nine guides were built from the starred pages in **Personal › EU Travel**. These
+are what is left, and why each is still waiting.
+
+### Ready to build, needs a decision on voice
+
+| Page | What is there | What is missing |
+|---|---|---|
+| 2023-Aug Brussels | A five-day plan, TripAdvisor ranks, a genuinely good "must try" list (chocolates, Place Sainte-Catherine, Mont des Arts at sunset) | The day plan itself is ChatGPT output — generic one-line descriptions. The "must try" list is yours and is the usable half |
+| 2023-Mar Málaga | A three-day plan with named restaurants | Same: generated, and every comment is a stock phrase |
+| 2025-June Prague | A detailed timed itinerary, real reservations, named vegetarian restaurants, gelato stops | The page contains the ChatGPT prompt that produced it. The reservations, restaurants and the castle tour pricing are real; the descriptions are not |
+| 2023-May Budapest | Food, drink and the spa rules — which are specific and genuinely useful (swim cap obligatory, bring a lock, slippers obligatory) | No sights at all. Would be a food-and-baths guide, not a city guide |
+
+### Region-shaped, needs the schema exercised further
+
+| Page | Note |
+|---|---|
+| 2024-May Croatia | Split, Zagreb, Krka and Plitvice. **The attraction data is ChatGPT output and is wrong** — every price is quoted in CZK for a country on the euro. The Krka walking notes are first-hand and excellent and should survive; the rest should not be published |
+| 2024-Nov Morocco | Not yet read in detail |
+| 2023-Dec Taiwan | Not yet read in detail |
+| 2026-Sept Austria and Slovenia | The largest page of the set. Not yet read in detail |
+
+### Cannot be built
+
+| Page | Why |
+|---|---|
+| 2023-July Austrian Alps | The page is a title and one BBC weather link. There is nothing to work from |
+
+### The judgement call these all need
+
+Where a page is a generated plan, the places are still real and you still went.
+What is missing is **your verdict** — the "skip this", "go at opening", "the view
+is better from the other bank" that make the Barcelona guide worth reading.
+
+Three options, and it is worth picking one deliberately:
+
+1. **Publish facts only.** Name, official link, price, hours; no opinion. Honest,
+   but thin, and not really what the site promises.
+2. **Add your verdicts first.** Quickest path: a voice note or a few lines per
+   city, then the guide gets written around them. This is what produced the best
+   entries in the nine already built.
+3. **Leave them until you go back.** Entirely reasonable for the thin ones.
+
+Barcelona, Porto, Oslo, Stockholm, Paris and Milan all had enough of your own
+notes to carry a voice. Brussels, Málaga and Croatia do not, yet.

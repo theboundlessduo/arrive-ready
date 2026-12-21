@@ -1,0 +1,169 @@
+# Copenhagen guide content.
+#
+# Built from our July 2024 trip notes — three days, on the way to Stockholm.
+# Prices are in Danish kroner as posted then. Short trip, so this guide is
+# honestly thinner than the others: it is what we managed, not the whole city.
+
+title: Copenhagen
+country: Denmark
+kind: city
+nights: 2-3
+tagline: Three days, done mostly on foot and one canal boat
+updated: 2026-12-21
+visited: 2024-07
+
+lede: >
+  We had three days here before going on to Stockholm, which is enough for the
+  centre and not much else. Everything below is within walking distance of the
+  old town or one short metro ride. The city card is worth checking against your
+  list — it covered some of what we did and not all of it.
+
+parts:
+  visiting: Visiting Copenhagen
+  reference: Before you go
+
+filters: [Art, Architecture, History, Food, Rainy day, Free]
+
+top_five:
+  intro: If you only do five things, make them these.
+  items:
+    - The canal tour from Nyhavn, which orients the whole city
+    - Rosenborg Castle, for the crown jewels in the basement
+    - Ny Carlsberg Glyptotek, for the winter garden alone
+    - Torvehallerne, for lunch rather than sightseeing
+    - The Royal Opera House, on the English tour
+
+sections:
+  - id: in-city
+    title: In Copenhagen
+    intro: >
+      Most museums here close at 17:00 or 18:00 and several do not open until
+      10:00, which makes the usable day shorter than it looks. We found two full
+      days covered this comfortably with a canal trip on the third.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Canal tour from Nyhavn
+        url: https://www.stromma.com/en-dk/copenhagen/
+        what: An hour on the water past the opera house and the Little Mermaid
+        entry: Around 169 DKK
+        entry_kind: ticket
+        best_for: [Views, Kids, First-timers]
+        time: 1 h
+        pick: true
+        tip: >
+          Do it early in the trip rather than late — it lays out how the city
+          fits together and several things you will walk to later are explained
+          from the boat. Needs buying rather than turning up.
+
+      - name: Rosenborg Castle and the King's Garden
+        url: https://www.kongernessamling.dk/en/rosenborg/
+        what: Renaissance castle holding the Danish crown jewels
+        entry: Around 125 DKK, on the city card
+        entry_kind: ticket
+        best_for: [History, Gardens]
+        time: 2 h
+        pick: true
+        tip: >
+          The regalia in the basement are the reason to come. The King's Garden
+          around it is free and open to everyone, so the grounds work even if you
+          skip the interior. Guided tours cost extra and must be bought.
+
+      - name: Ny Carlsberg Glyptotek
+        url: https://www.glyptoteket.com/
+        what: Antiquities and French sculpture around a planted winter garden
+        entry: Around 125 DKK
+        entry_kind: ticket
+        best_for: [Art, Architecture, Rainy day]
+        time: 2-3 h
+        pick: true
+        tip: >
+          The domed winter garden in the middle is worth the ticket on its own.
+          Closes at 17:00, so this is a morning or early afternoon.
+
+      - name: Royal Opera House
+        url: https://kglteater.dk/en/
+        what: The opera house across the harbour, on a guided tour
+        entry: Around 150 DKK
+        entry_kind: ticket
+        best_for: [Architecture]
+        time: 1 h
+        pick: true
+        tip: >
+          English guided tours have to be bought ahead — they are not sold at the
+          door. Worth it for the foyer and the auditorium.
+
+      - name: SMK — National Gallery of Denmark
+        what: Denmark's main art collection, old masters to modern
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Art, Rainy day]
+        time: 2-3 h
+        tip: >
+          Open 10:00–18:00. Big enough to need a plan; the Danish Golden Age
+          rooms are the ones not to miss.
+
+      - name: Amalienborg Palace
+        url: https://www.kongernessamling.dk/en/amalienborg/
+        what: The royal residence — four palaces around an octagonal square
+        entry: Around 95 DKK
+        entry_kind: ticket
+        best_for: [History]
+        time: 1-2 h
+        tip: >
+          The square and the guard change cost nothing. Open 10:00–17:00 if you
+          want to go inside.
+
+      - name: Designmuseum Denmark
+        url: https://designmuseum.dk/en/
+        what: Danish chairs, ceramics and graphics, in a rococo hospital
+        entry: Around 115 DKK, on the city card
+        entry_kind: ticket
+        best_for: [Art, Architecture, Rainy day]
+        time: 2 h
+        tip: >
+          Covered by the city card, which makes it the easiest thing to add if
+          you have one. Open 10:00–18:00.
+
+      - name: Torvehallerne
+        url: https://torvehallernekbh.dk/
+        what: Two glass market halls of food stalls and produce
+        entry: Free to enter
+        entry_kind: free
+        best_for: [Food, Browsing]
+        time: 1 h
+        pick: true
+        tip: >
+          Free to walk in, roughly 10:00–18:00. Treat it as where you have lunch
+          rather than a sight in itself — that is what it is good at.
+
+      - name: Nyhavn
+        what: The painted harbour frontage, and the boats moored along it
+        entry: Free
+        entry_kind: free
+        best_for: [First-timers, Evening]
+        time: 1 h
+        tip: >
+          You will come here for the boat anyway. Eat somewhere else — the
+          waterfront prices are what you would expect.
+
+practical:
+  title: Practical notes
+  notes:
+    - title: This guide is three days, not a city
+      body: >
+        We were passing through on the way to Stockholm. What is here we did and
+        can vouch for; plenty of Copenhagen is missing, including Tivoli,
+        Christiania and the beaches. It will grow when we go back.
+    - title: Check the city card against your own list
+      body: >
+        Rosenborg and the Designmuseum were covered for us; the opera tour, the
+        Glyptotek and the canal boat were not. Count your list before buying.
+    - title: Two things must be bought ahead
+      body: >
+        The English opera house tour and the canal boat both need buying rather
+        than turning up. Everything else we walked into.
+    - title: The museum day ends early
+      body: >
+        Most close at 17:00 or 18:00 and open at 10:00. Put the outdoor things —
+        Nyhavn, the King's Garden, the harbour walk — at the ends of the day.

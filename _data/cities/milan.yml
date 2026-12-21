@@ -1,0 +1,244 @@
+# Milan guide content.
+#
+# Built from our August 2022 trip notes, which were kept as a timed plan with
+# costs per person — so the prices below are what we actually paid, and the
+# booking notes are ours.
+
+title: Milan
+country: Italy
+kind: city
+nights: 2-3
+tagline: Two days, if you book the Last Supper the moment you decide to come
+updated: 2026-12-21
+visited: 2022-08
+
+lede: >
+  Milan gets written off as the business city you change trains in, which is
+  roughly half fair: the sights are fewer than Rome or Florence but they are
+  concentrated, and two full days covers them comfortably. One thing dominates the
+  planning — The Last Supper has a fixed number of timed slots a day and they go
+  months out.
+
+parts:
+  visiting: Visiting Milan
+  reference: Before you go
+
+filters: [Art, Architecture, History, Views, Rainy day, Free]
+
+top_five:
+  intro: If you only do five things, make them these.
+  items:
+    - The Last Supper, booked the day you decide to come
+    - The Duomo, including the roof terraces
+    - San Maurizio al Monastero Maggiore, which is free and nearly empty
+    - The Monumental Cemetery, also free
+    - An evening in the Navigli
+
+sections:
+  - id: in-city
+    title: In Milan
+    intro: >
+      Nearly all of this is inside the tram network and much of it inside one
+      metro line. Several of the churches are free and two of them are better than
+      things people queue for. Where a ticket needs booking ahead we have said so.
+    metric: time
+    metric_label: Time
+    places:
+      - name: The Last Supper (Il Cenacolo)
+        url: https://cenacolovinciano.org/en/
+        what: Leonardo's mural, in the refectory it was painted on
+        entry: Around €15
+        entry_kind: ticket
+        best_for: [Art, History]
+        time: 1 h
+        pick: true
+        tip: >
+          Book the instant you have dates — this is the single hardest ticket in
+          the city. ID is required and checked against the booking. Viewing is a
+          strict timed slot. Check the site daily if it looks sold out; returns
+          do appear. There is a free official museum app worth downloading first.
+
+      - name: Duomo di Milano
+        url: https://www.duomomilano.it/en/
+        what: The cathedral, and the walkable roof terraces among the spires
+        entry: Around €20 with the roof
+        entry_kind: ticket
+        best_for: [Architecture, Views, First-timers]
+        time: 2-3 h
+        pick: true
+        tip: >
+          Knees and shoulders must be covered — they do turn people away. The
+          roof entrance is outside the cathedral, but you come down by stairs
+          into the inside, which is not obvious and catches people out.
+
+      - name: San Maurizio al Monastero Maggiore
+        what: Plain street frontage, every interior surface frescoed
+        entry: Free
+        entry_kind: free
+        best_for: [Art, Architecture]
+        time: 45 min
+        pick: true
+        tip: >
+          Free, and the best thing in Milan that nobody queues for. The church is
+          split in two by a partition wall, which is why it feels stranger than
+          it looks from outside. Wednesday to Sunday, 10:00–17:30.
+
+      - name: Monumental Cemetery
+        what: Open-air sculpture on a civic scale, in a working cemetery
+        entry: Free
+        entry_kind: free
+        best_for: [Art, History]
+        time: 1-2 h
+        pick: true
+        tip: >
+          Free and genuinely remarkable — closer to a sculpture park than a
+          graveyard. Tuesday to Sunday, 08:00–18:00. Trams 3, 4, 7 and 11 stop
+          outside.
+
+      - name: Sforza Castle (Castello Sforzesco)
+        url: https://www.milanocastello.it/en
+        what: The Sforza fortress, its courtyards, and the museums inside
+        entry: Free to the grounds, around €5 for the museums
+        entry_kind: free
+        best_for: [History, Kids]
+        time: 2-3 h
+        tip: >
+          The grounds are free and open 07:00–19:30, which makes it a good place
+          to start or end a day. The museums keep shorter hours, Tuesday to
+          Sunday 10:00–17:30, and the ticket office shuts at 16:30.
+
+      - name: Pinacoteca di Brera
+        what: Milan's principal art collection, in the Brera academy
+        entry: Around €15
+        entry_kind: ticket
+        best_for: [Art, Rainy day]
+        time: 2 h
+        tip: >
+          Open to 19:15 with last entry at 18:00, so it works as a late
+          afternoon after something else. Closed Mondays.
+
+      - name: Museo Nazionale Scienza e Tecnologia Leonardo da Vinci
+        url: https://www.museoscienza.org/en
+        what: Italy's largest science museum, with the Leonardo galleries
+        entry: Around €10, plus €1 for the guided tour
+        entry_kind: ticket
+        best_for: [Kids, History, Rainy day]
+        time: 3 h
+        tip: >
+          Big enough to eat an afternoon. The guided tour we took was about an
+          hour and twenty minutes and worth the extra euro.
+
+      - name: Teatro alla Scala and its museum
+        url: https://www.museoscala.org/en/
+        what: The opera house museum, with a look into the auditorium
+        entry: Around €10
+        entry_kind: ticket
+        best_for: [History, Architecture]
+        time: 1 h
+        tip: >
+          Bring headphones and download the guide before you go in. Whether you
+          see the auditorium depends on rehearsals that day.
+
+      - name: Galleria Vittorio Emanuele II
+        what: The glass-roofed arcade between the Duomo and La Scala
+        entry: Free
+        entry_kind: free
+        best_for: [Architecture, Shopping]
+        time: 30 min
+        tip: >
+          You will walk through it anyway — it connects the two things you came
+          for. Look up.
+
+      - name: Basilica di Sant'Ambrogio
+        url: http://www.basilicasantambrogio.it/
+        what: Eleventh-century basilica, one of Milan's oldest churches
+        entry: Free
+        entry_kind: free
+        best_for: [Architecture, History]
+        time: 45 min
+        tip: >
+          Hours are split — 10:00–12:00 and 14:30–18:00 on weekdays, and Sunday
+          afternoons only. Check nothing liturgical is on if you want to look
+          around properly.
+
+      - name: Basilica di San Lorenzo Maggiore
+        url: http://www.sanlorenzomaggiore.com/
+        what: Early Christian basilica with the Roman colonnade outside
+        entry: Free
+        entry_kind: free
+        best_for: [History, Architecture]
+        time: 45 min
+        tip: >
+          Also split hours, roughly 08:00–12:30 and 15:00–18:30, with different
+          times at the weekend.
+
+      - name: Columns of San Lorenzo
+        what: Sixteen Roman columns on the square in front of the basilica
+        entry: Free
+        entry_kind: free
+        best_for: [Evening, History]
+        time: 30 min
+        tip: >
+          Buy a gelato, sit on the steps and watch the square. That is the
+          entire recommendation and it is a good one.
+
+      - name: Parco Sempione and the Arco della Pace
+        what: The park behind the castle, with the arch at the far end
+        entry: Free
+        entry_kind: free
+        best_for: [Gardens, Picnics, Kids]
+        time: 1 h
+
+      - name: Leonardo3 Museum
+        what: Working models built from Leonardo's drawings
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Kids, History, Rainy day]
+        time: 1-2 h
+
+  - id: evening
+    title: Evenings
+    intro: >
+      Milan's evening happens in two or three districts and not much anywhere
+      else. August, when we went, empties the city of Milanese and leaves the
+      canals to visitors.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Navigli
+        what: The surviving canals, lined with bars for the length of both banks
+        entry: Free
+        entry_kind: free
+        best_for: [Evening, Food]
+        time: 2-3 h
+        pick: true
+        tip: >
+          This is where to end a day. The lights on the water are the point;
+          aperitivo here is a long sit rather than a drink.
+
+practical:
+  title: Practical notes
+  notes:
+    - title: The Last Supper is the whole plan
+      body: >
+        Everything else in Milan can be arranged around whatever slot you get, so
+        book that first and build the trip backwards from it. ID is required and
+        matched to the booking.
+    - title: Get the multi-day transit ticket
+      body: >
+        We used a three-day ticket and it paid for itself easily — the sights are
+        spread across three metro lines and the trams are frequent. It is a flat
+        fare, bought once.
+    - title: Dress code at the Duomo is enforced
+      body: >
+        Knees and shoulders covered. In August that needs planning rather than
+        just intending.
+    - title: Churches close for lunch, museums close on Monday
+      body: >
+        Sant'Ambrogio and San Lorenzo both shut for several hours in the middle
+        of the day, on different schedules. Brera and the Monumental Cemetery are
+        shut Mondays. Check before building a morning.
+    - title: August is quiet, and that cuts both ways
+      body: >
+        Fewer Milanese, shorter queues, and a fair number of restaurants closed
+        for the holidays. The city belongs to visitors that month.

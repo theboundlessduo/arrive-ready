@@ -416,3 +416,97 @@
 .five > summary { margin-bottom: var(--space-2); }
 .five > summary:hover { background: none; }
 .five > summary:hover > .section-title { color: var(--brand); }
+
+/* ---------- the index: finding one guide among many ---------- */
+
+/* Built by guides.js and revealed by dropping [hidden], so there is never a
+   dead search box on a page without JavaScript. */
+.guide-find {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-5);
+  margin: var(--space-6) 0 var(--space-5);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--rule);
+}
+
+.guide-chips { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
+
+.guide-chips-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+/* main.css styles .chip for the dark filter bar, where the surface is almost
+   black. On the page's own background those colours read as a mistake, so the
+   index restates them from tokens. Same component, different ground. */
+.guide-find .chip {
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--ink-muted);
+}
+.guide-find .chip:hover { border-color: var(--ink-muted); color: var(--ink); }
+.guide-find .chip[aria-pressed="true"] {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: var(--surface-000);
+}
+
+.guide-search { display: flex; align-items: center; gap: var(--space-2); }
+
+.guide-search input {
+  font: inherit;
+  font-size: 0.9375rem;
+  padding: var(--space-2) var(--space-3);
+  min-width: 14ch;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--surface-000);
+  color: var(--ink);
+}
+.guide-search input::placeholder { color: var(--ink-faint); }
+.guide-search input:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+.guide-count {
+  margin: 0 0 0 auto;
+  font-size: 0.875rem;
+  color: var(--ink-muted);
+}
+
+.guide-group { margin-bottom: var(--space-8); }
+.guide-group .part-title { margin-bottom: var(--space-2); }
+
+.guide-group-note {
+  max-width: var(--measure);
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--ink-muted);
+}
+
+/* A country heading sits above its own list, so the list's top rule would
+   double up with the heading's spacing. */
+.guide-country {
+  margin: var(--space-6) 0 0;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+.guide-country + .guide-list { margin-top: var(--space-3); }
+
+/* The masthead shows where you are now that it no longer lists every guide. */
+.crumb { color: var(--ink-faint); }
+.crumb-here { color: var(--ink-muted); }
+
+@media (max-width: 40rem) {
+  /* The count leads on a phone instead of being pushed to a line of its own. */
+  .guide-count { margin-left: 0; }
+  .guide-search input { min-width: 0; flex: 1 1 auto; }
+  .guide-search { width: 100%; }
+}
