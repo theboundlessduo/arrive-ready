@@ -1,6 +1,10 @@
 #!/usr/bin/env bash
 # Pull the current BoundlessDuo brand files into a site repo.
 # Run from the ROOT of the site repo:  bash scripts/sync-brand.sh
+#
+# NOTE: site/head.html and site/footer.html are NOT pulled. They are starting
+# points that each site then edits, so copy them by hand on first setup and
+# re-read them when the brand changes.
 set -euo pipefail
 
 RAW="https://raw.githubusercontent.com/theboundlessduo/boundlessduo-brand/main"
@@ -11,7 +15,7 @@ curl -fsSL "$RAW/tokens.css"    -o assets/css/tokens.css
 curl -fsSL "$RAW/site/main.css" -o assets/css/main.css
 
 for f in favicon-32.png apple-touch-icon-180.png boundlessduo-mark.svg \
-         og-night-1200x630.png boundlessduo-avatar-night-256.jpg; do
+         og-night-1200x630.jpg boundlessduo-avatar-night-256.jpg; do
   curl -fsSL "$RAW/logo/$f" -o "assets/img/$f"
 done
 

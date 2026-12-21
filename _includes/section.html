@@ -1,11 +1,7 @@
 {% comment %} Renders one section of places. Expects `include.section`. {% endcomment %}
 {% assign s = include.section %}
 <details class="section fold" id="{{ s.id }}">
-  <summary>
-    <h3 class="section-title">{{ s.title }}</h3>
-    <span class="fold-count">{{ s.places.size }}</span>
-    <span class="fold-mark" aria-hidden="true">&#9662;</span>
-  </summary>
+  {% include fold-summary.html title=s.title count=s.places.size %}
   <p class="section-intro">{{ s.intro }}</p>
 
   <ol class="places" data-metric="{{ s.metric }}">

@@ -6,7 +6,7 @@
 {% capture tags %}{{ p.entry_kind }}{% for t in p.best_for %} {{ t | downcase | replace: ' ', '-' }}{% endfor %}{% endcapture %}
 <li class="place" data-tags="{{ tags | strip }}">
   <h4 class="place-name">
-    {% if p.url %}<a href="{{ p.url }}" rel="noopener">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}
+    {% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}
     {% if p.pick %}<span class="pick" title="One of our five">our five</span>{% endif %}
   </h4>
   <p class="cell cell-entry{% if p.entry_kind == 'free' %} is-free{% endif %}">

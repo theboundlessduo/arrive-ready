@@ -24,17 +24,30 @@ collections:
 defaults:
   - scope:
       path: ""
+    values:
+      image: /assets/img/og-night-1200x630.jpg
+  - scope:
+      path: ""
       type: cities
     values:
       layout: city
+
+# GitHub Pages only loads plugins named HERE. The Gemfile's :jekyll_plugins
+# group works for a local `bundle exec jekyll build` and nothing else, which is
+# why sitemap.xml 404d and shared links had no title or picture on the live
+# site while both worked perfectly in local preview.
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# jekyll-seo-tag builds the description, canonical, Open Graph and Twitter
+# card. head.html keeps its own <title> and calls {% seo title=false %}.
+lang: en-GB
 
 markdown: kramdown
 kramdown:
   input: GFM
   smart_quotes: ["apos", "apos", "quot", "quot"]
-
-sass:
-  style: compressed
 
 exclude:
   - Gemfile

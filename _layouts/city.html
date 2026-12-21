@@ -101,11 +101,7 @@ layout: default
 
     {% if city.top_five %}
     <details class="section five fold" id="five" open>
-      <summary>
-        <h3 class="section-title">{{ city.top_five.intro }}</h3>
-        <span class="fold-count">{{ city.top_five.items.size }}</span>
-        <span class="fold-mark" aria-hidden="true">&#9662;</span>
-      </summary>
+      {% include fold-summary.html title=city.top_five.intro count=city.top_five.items.size %}
       <ol>
         {% for item in city.top_five.items %}<li>{{ item }}</li>{% endfor %}
       </ol>
@@ -118,11 +114,7 @@ layout: default
 
     {% if city.itinerary %}
     <details class="section fold" id="itinerary">
-      <summary>
-        <h3 class="section-title">{{ city.itinerary.title }}</h3>
-        <span class="fold-count">{{ city.itinerary.rows.size }}</span>
-        <span class="fold-mark" aria-hidden="true">&#9662;</span>
-      </summary>
+      {% include fold-summary.html title=city.itinerary.title count=city.itinerary.rows.size %}
       <p class="section-intro">{{ city.itinerary.intro }}</p>
       <ol class="schedule">
         {% for row in city.itinerary.rows %}
@@ -145,11 +137,7 @@ layout: default
 
     {% if city.practical %}
     <details class="section notes fold" id="practical">
-      <summary>
-        <h3 class="section-title">{{ city.practical.title }}</h3>
-        <span class="fold-count">{{ city.practical.notes.size }}</span>
-        <span class="fold-mark" aria-hidden="true">&#9662;</span>
-      </summary>
+      {% include fold-summary.html title=city.practical.title count=city.practical.notes.size %}
       <dl class="note-list">
         {% for note in city.practical.notes %}
           <div class="note">
@@ -163,25 +151,17 @@ layout: default
 
     {% if city.links %}
     <details class="section notes fold" id="links">
-      <summary>
-        <h3 class="section-title">{{ city.links.title }}</h3>
-        <span class="fold-count">{{ city.links.groups.size }}</span>
-        <span class="fold-mark" aria-hidden="true">&#9662;</span>
-      </summary>
+      {% include fold-summary.html title=city.links.title count=city.links.groups.size %}
       {% if city.links.intro %}<p class="section-intro">{{ city.links.intro }}</p>{% endif %}
       {% for group in city.links.groups %}
         <details class="fold fold-sub" id="{{ group.id }}">
-          <summary>
-            <h4 class="group-title">{{ group.title }}</h4>
-            <span class="fold-count">{{ group.options.size }}</span>
-            <span class="fold-mark" aria-hidden="true">&#9662;</span>
-          </summary>
+          {% include fold-summary.html title=group.title count=group.options.size sub=true %}
           {% if group.intro %}<p class="group-intro">{{ group.intro }}</p>{% endif %}
           <dl class="note-list">
             {% for opt in group.options %}
               <div class="note">
                 <dt>
-                  {% if opt.url %}<a href="{{ opt.url }}" rel="noopener">{{ opt.name }}</a>
+                  {% if opt.url %}<a href="{{ opt.url }}">{{ opt.name }}</a>
                   {% else %}{{ opt.name }}{% endif %}
                   {% if opt.rank %}<span class="rank">{{ opt.rank }}</span>{% endif %}
                 </dt>

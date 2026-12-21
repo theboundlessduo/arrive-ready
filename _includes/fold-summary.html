@@ -1,0 +1,17 @@
+{% comment %}
+  The clickable header of a <details> fold: title, count badge, caret.
+
+  Expects include.title and include.count. Pass sub=true for a group nested
+  inside a section, which drops the heading a level. Keeping this in one place
+  is the point: when the page grew a part level every heading had to move down,
+  and six hand-copied summaries is exactly how one gets missed.
+{% endcomment %}
+<summary>
+  {% if include.sub %}
+    <h4 class="group-title">{{ include.title }}</h4>
+  {% else %}
+    <h3 class="section-title">{{ include.title }}</h3>
+  {% endif %}
+  <span class="fold-count">{{ include.count }}</span>
+  <span class="fold-mark" aria-hidden="true">&#9662;</span>
+</summary>

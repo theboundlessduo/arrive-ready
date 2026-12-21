@@ -1,7 +1,5 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if page.title %}{{ page.title }} — {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
-<meta name="description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
 
 <!-- Theme before paint, so there is no flash of the wrong one. -->
 <script>
@@ -14,9 +12,14 @@
   })();
 </script>
 
+{% comment %}
+  Fraunces for display, Inter for body. JetBrains Mono is deliberately NOT
+  loaded: --font-mono falls back to the system mono stack, which is
+  indistinguishable at the sizes we use it and saves a webfont request.
+{% endcomment %}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="{{ '/assets/css/tokens.css' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
@@ -24,4 +27,23 @@
 <link rel="icon" href="{{ '/assets/img/favicon-32.png' | relative_url }}" sizes="32x32">
 <link rel="icon" href="{{ '/assets/img/boundlessduo-mark.svg' | relative_url }}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon-180.png' | relative_url }}">
-<meta property="og:image" content="{{ '/assets/img/og-night-1200x630.png' | absolute_url }}">
+
+{% comment %}
+  The <title> stays hand-rolled: jekyll-seo-tag hardcodes " | " as its
+  separator (TITLE_SEPARATOR in the gem, not configurable), and the house
+  style is an em dash. `title=false` tells it to skip the tag it would emit
+  and leave everything else - description, canonical, Open Graph, Twitter
+  card, JSON-LD - to the plugin.
+
+  The consuming site MUST list the plugin in _config.yml; the Gemfile alone
+  is not enough, GitHub Pages only loads what _config.yml names, and this
+  tag is a build error when the plugin is missing:
+
+    plugins:
+      - jekyll-seo-tag
+
+  The social image is set site-wide through `defaults`, NOT a top-level
+  `image:` key - seo-tag reads page.image and ignores site.image.
+{% endcomment %}
+<title>{% if page.title %}{{ page.title }} — {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+{% seo title=false %}
