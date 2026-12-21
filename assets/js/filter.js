@@ -51,14 +51,27 @@
     sections.forEach(function (section) {
       var list = section.querySelector('.places');
       if (!list) return;
-      var any = Array.prototype.some.call(
-        list.querySelectorAll('.place'),
-        function (p) { return !p.hidden; }
-      );
+      var all = Array.prototype.slice.call(list.querySelectorAll('.place'));
+      var left = all.filter(function (p) { return !p.hidden; }).length;
+      var any = left > 0;
+
       var head = list.querySelector('.places-head');
       if (head) head.hidden = !any;
       var empty = section.querySelector('.no-matches');
       if (empty) empty.hidden = any;
+
+      // Filtering and folding are two ways to hide the same row, so keep them
+      // from contradicting each other: the counts follow the filter, and a
+      // section holding matches opens itself rather than hiding them again.
+      var n = on.length ? left : all.length;
+      var badge = section.querySelector(':scope > summary > .fold-count');
+      if (badge) badge.textContent = n;
+      var tocCount = document.querySelector(
+        '.toc a[href="#' + section.id + '"] .toc-count'
+      );
+      if (tocCount) tocCount.textContent = n;
+
+      if (on.length && any && section.tagName === 'DETAILS') section.open = true;
     });
 
     if (count) {

@@ -29,7 +29,7 @@
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--ink-faint);
+  color: var(--ink-muted);
 }
 
 .toc ol {
@@ -58,7 +58,7 @@
 }
 
 .toc-count {
-  color: var(--ink-faint);
+  color: var(--ink-muted);
   font-weight: 400;
   font-variant-numeric: tabular-nums;
 }
@@ -138,12 +138,13 @@
   }
 }
 
-/* ---------- foldable reference sections ---------- */
+/* ---------- folding ---------- */
 
-/* Only the reference sections fold: Practical notes and the hour-by-hour.
-   The place sections never fold — the filter bar is the single mechanism
-   that hides places, and a second one would make "why did this vanish?"
-   ambiguous. */
+/* Every section folds and every section ships closed, so the guide opens as
+   an index: six headings with a count each. The groups inside Useful links
+   fold within them and ship closed too.
+   Filtering and folding can both hide a place, so filter.js opens any section
+   holding a match rather than letting the two contradict each other. */
 
 .fold > summary {
   list-style: none;
@@ -191,4 +192,98 @@
    in the wide layout, which leaves main.css's value untouched. */
 .section {
   scroll-margin-top: calc(var(--toc-h, 0px) + 5rem);
+}
+
+/* ---------- useful links ---------- */
+
+/* A second <dd> in a note is the aside under a link. .note dd sets margin 0,
+   so the two would otherwise touch. The aside is set apart by size alone
+   (.t-body-sm): --ink-soft is an alias of --ink-muted, so a colour step down
+   would need --ink-faint, which misses AA contrast on the light surface. */
+.note dd + dd { margin-top: var(--space-2); }
+
+/* The count beside a section or group heading. filter.js rewrites it, so it
+   always says how many rows are actually there, not how many exist. */
+.fold-count {
+  flex: 0 0 auto;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- link groups inside Useful links ---------- */
+
+.fold-sub {
+  border-top: 1px solid var(--rule);
+  margin: 0;
+}
+
+.fold-sub:last-of-type { border-bottom: 1px solid var(--rule); }
+
+.fold-sub > summary { padding: var(--space-4) 0; }
+
+.group-title {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  font-variation-settings: "opsz" 24;
+  margin: 0;
+}
+
+.fold-sub > summary:hover > .group-title { color: var(--brand); }
+
+.group-intro {
+  max-width: var(--measure);
+  margin: 0 0 var(--space-4);
+  color: var(--ink-soft);
+}
+
+/* Inside a group the note list is already bounded by the group's own rules. */
+.fold-sub .note-list { border-top: 0; }
+.fold-sub .note:last-child { border-bottom: 0; }
+.fold-sub > *:last-child { margin-bottom: var(--space-4); }
+
+/* "Easiest", "What we take", "Cheapest" — the ranking beside each option. */
+.rank {
+  margin-left: var(--space-2);
+  padding: 0.1em 0.5em;
+  border-radius: var(--radius-sm);
+  background: var(--brand-surface);
+  color: var(--brand-strong);
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  vertical-align: 0.1em;
+}
+
+/* Collapsed, the sections are an index, so they want list spacing and a rule
+   between them rather than the var(--space-8) gap main.css gives an open one.
+   A section that the reader opens gets that gap back. */
+.guide > details.section:not([open]) {
+  margin-bottom: 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.guide > details.section:first-of-type:not([open]) {
+  border-top: 1px solid var(--rule);
+}
+
+.guide > details.section:not([open]) > summary {
+  padding: var(--space-4) 0;
+}
+
+/* Groups are anchor targets too, so they need the same clearance from the
+   sticky bars that .section gets. */
+.fold-sub {
+  scroll-margin-top: calc(var(--toc-h, 0px) + 5rem);
+}
+
+/* Collapsed, a whole section heading is the click target, so it should look
+   like one: a bigger chevron and a hover wash across the row. */
+.guide > details.section > summary > .fold-mark { font-size: 1.5rem; }
+
+.fold > summary:hover {
+  background: var(--surface-100);
 }

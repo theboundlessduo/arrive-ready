@@ -559,3 +559,155 @@ itinerary:
     museum with audio guide, the <em>Montserrat Portes Endins</em> audiovisual
     room, and the Museum of Montserrat. When we last ran this day it was €18 a
     person with the cable car at €12 — check current prices when you book.
+
+links:
+  title: Useful links
+  intro: >
+    The sites and apps we actually open, grouped by the question you are asking.
+    Each group is ranked: the first option is the one to take if you want to stop
+    thinking about it, the second is what we use once we know our way around.
+  groups:
+    - id: from-the-airport
+      title: Getting in from the airport
+      intro: >
+        El Prat has two terminals ten minutes apart on a free shuttle, and almost
+        everything into town runs from both. None of it needs booking ahead, so
+        decide once you have your bag.
+      options:
+        - name: The taxi rank
+          rank: Easiest
+          what: >
+            Walk out of arrivals and join the rank — it is staffed, it moves, and
+            there is no app or booking involved. Budget roughly €35 – 45 on the
+            meter to the centre including the airport supplement.
+        - name: Aerobús
+          rank: What we take
+          url: https://aerobusbarcelona.es/en/
+          what: >
+            The express coach run by Monbus, every few minutes around the clock,
+            about 35 minutes to Plaça Catalunya with stops at Plaça Espanya and
+            Sepúlveda on the way.
+          note: >
+            A1 serves Terminal 1 and A2 serves Terminal 2 — they are not
+            interchangeable, so check your terminal on the boarding pass before
+            you queue. Around €7 – 8 one way and noticeably less as a return, which
+            is worth buying if you are coming back the same way.
+        - name: R2 Nord train
+          rank: Cheapest
+          url: https://rodalies.gencat.cat/en/inici
+          what: >
+            About 25 minutes to Barcelona Sants and Passeig de Gràcia for roughly
+            €5. Terminal 2 only — from Terminal 1 you ride the free shuttle first,
+            which eats the time it saves.
+        - name: Metro L9 Sud
+          rank: Only if it suits you
+          url: https://www.tmb.cat/en/barcelona/metro/-/lineametro/L9S
+          what: >
+            Serves both terminals, but it needs a change to reach the centre and a
+            separate airport ticket that the normal travel card does not cover.
+            Worth it only if you are staying near the line.
+    - id: trains-out
+      title: Trains out of the city
+      intro: >
+        Barcelona Sants is the main station — every high-speed service, every
+        regional line and the airport train. For anywhere in the centre, Passeig
+        de Gràcia is usually the easier stop and most of the same trains call
+        there.
+      options:
+        - name: Renfe
+          rank: Long distance
+          url: https://www.renfe.com/es/en
+          what: >
+            Madrid, Seville, Valencia and the French border. Book on the operator,
+            not an aggregator; the site has an English version and the app is
+            better once you have an account.
+          note: >
+            Long-distance seats usually open around 90 days out, sometimes only
+            60, and the window drops to roughly 30 days either side of the
+            timetable changes in the second weeks of June and December. Renfe also
+            releases trains in blocks, so a date showing nothing is far more often
+            not yet on sale than sold out — look again in a week rather than
+            paying a premium.
+        - name: Rodalies de Catalunya
+          rank: Day trips
+          url: https://rodalies.gencat.cat/en/inici
+          what: >
+            The regional network, and what gets you to Sitges, Girona and the
+            coast. No booking, no seat numbers — turn up, tap in, sit down.
+    - id: getting-around
+      title: Getting around the city
+      intro: >
+        The metro covers more than you would expect and runs late, so most days
+        you will not need a car at all. Buy a multi-journey card rather than
+        singles.
+      options:
+        - name: TMB
+          rank: Metro and bus
+          url: https://www.tmb.cat/en/barcelona-fares-metro-bus
+          what: >
+            Fares, maps and the journey planner from the operator itself. The
+            T-casual card is the one most visitors want — ten journeys, shareable
+            across the group on the same trip.
+    - id: taxis
+      title: Taxis and ride-hailing
+      intro: >
+        Barcelona taxis are metered, plentiful and genuinely cheap by northern
+        European standards, so there is rarely a reason to reach past them.
+      options:
+        - name: Free Now
+          rank: First choice
+          url: https://free-now.com/
+          what: >
+            Hails a licensed Barcelona taxi on the official meter — nothing to
+            negotiate and no surge pricing.
+        - name: Cabify
+          rank: Second
+          url: https://cabify.com/es
+          what: >
+            Mostly private-hire cars with the fare fixed up front, and licensed
+            taxis too since early 2026.
+          note: >
+            Private-hire rules inside the city were tightened through 2026 and the
+            reporting disagreed on how far it went, so treat an in-city trip on
+            Cabify, Uber or Bolt as something to confirm in the app on the day
+            rather than a plan to rely on.
+    - id: food-delivery
+      title: Food delivery
+      intro: >
+        Both deliver groceries and pharmacy items as well as restaurant food,
+        which is the part visitors tend not to know. Worth having both — the
+        restaurant missing from one is often on the other.
+      options:
+        - name: Glovo
+          rank: First choice
+          url: https://glovoapp.com/
+          what: >
+            The default here by a wide margin, around half the Spanish market and
+            reported higher still in the big Catalan cities.
+        - name: Uber Eats
+          rank: Second
+          url: https://www.ubereats.com/
+          what: >
+            A solid fallback, and the one to try when Glovo shows nothing. Just
+            Eat is third and no longer close.
+    - id: swimming
+      title: Can I swim today
+      intro: >
+        Lifeguards and flags run with the bathing season, mid-June to the end of
+        September; outside it nobody is posting a status. Our own rule, which is
+        on no official page: skip the city water for a day or two after heavy
+        rain, because the storm drains end up in the same sea.
+      options:
+        - name: Barcelona beaches, beach by beach
+          rank: In the city
+          url: https://www.barcelona.cat/en/what-to-do-in-bcn/bathing-and-beaches
+          what: >
+            The city's own page — the flag for each beach, green swim, yellow
+            care, red out, with water quality and how full it is. The same flags
+            are on the digital panels at Barceloneta, Bogatell and Mar Bella.
+        - name: Catalan Water Agency
+          rank: Day-trip beaches
+          url: https://aca.gencat.cat/ca/laigua/estat-del-medi-hidric/qualitat-de-les-aiguees-de-bany/
+          what: >
+            Sampling results for the whole coast, north and south, plus the inland
+            swimming spots. Catalan only, but the tables read easily enough.

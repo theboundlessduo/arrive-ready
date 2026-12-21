@@ -1,7 +1,11 @@
 {% comment %} Renders one section of places. Expects `include.section`. {% endcomment %}
 {% assign s = include.section %}
-<section class="section" id="{{ s.id }}">
-  <h2 class="section-title">{{ s.title }}</h2>
+<details class="section fold" id="{{ s.id }}">
+  <summary>
+    <h2 class="section-title">{{ s.title }}</h2>
+    <span class="fold-count">{{ s.places.size }}</span>
+    <span class="fold-mark" aria-hidden="true">&#9662;</span>
+  </summary>
   <p class="section-intro">{{ s.intro }}</p>
 
   <ol class="places" data-metric="{{ s.metric }}">
@@ -16,4 +20,4 @@
     {% endfor %}
   </ol>
   <p class="no-matches" hidden>Nothing in this section matches those filters.</p>
-</section>
+</details>

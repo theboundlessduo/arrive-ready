@@ -28,6 +28,7 @@ layout: default
       {% endfor %}
       {% if city.practical %}<li><a href="#practical">{{ city.practical.title }}</a></li>{% endif %}
       {% if city.itinerary %}<li><a href="#itinerary">{{ city.itinerary.title }}</a></li>{% endif %}
+      {% if city.links %}<li><a href="#links">{{ city.links.title }}</a></li>{% endif %}
     </ol>
   </nav>
 
@@ -81,9 +82,10 @@ layout: default
   {% endfor %}
 
   {% if city.practical %}
-  <details class="section notes fold" id="practical" open>
+  <details class="section notes fold" id="practical">
     <summary>
       <h2 class="section-title">{{ city.practical.title }}</h2>
+      <span class="fold-count">{{ city.practical.notes.size }}</span>
       <span class="fold-mark" aria-hidden="true">&#9662;</span>
     </summary>
     <dl class="note-list">
@@ -98,9 +100,10 @@ layout: default
   {% endif %}
 
   {% if city.itinerary %}
-  <details class="section fold" id="itinerary" open>
+  <details class="section fold" id="itinerary">
     <summary>
       <h2 class="section-title">{{ city.itinerary.title }}</h2>
+      <span class="fold-count">{{ city.itinerary.rows.size }}</span>
       <span class="fold-mark" aria-hidden="true">&#9662;</span>
     </summary>
     <p class="section-intro">{{ city.itinerary.intro }}</p>
@@ -113,6 +116,40 @@ layout: default
       {% endfor %}
     </ol>
     {% if city.itinerary.note %}<p class="schedule-note">{{ city.itinerary.note }}</p>{% endif %}
+  </details>
+  {% endif %}
+
+  {% if city.links %}
+  <details class="section notes fold" id="links">
+    <summary>
+      <h2 class="section-title">{{ city.links.title }}</h2>
+      <span class="fold-count">{{ city.links.groups.size }}</span>
+      <span class="fold-mark" aria-hidden="true">&#9662;</span>
+    </summary>
+    {% if city.links.intro %}<p class="section-intro">{{ city.links.intro }}</p>{% endif %}
+    {% for group in city.links.groups %}
+      <details class="fold fold-sub" id="{{ group.id }}">
+        <summary>
+          <h3 class="group-title">{{ group.title }}</h3>
+          <span class="fold-count">{{ group.options.size }}</span>
+          <span class="fold-mark" aria-hidden="true">&#9662;</span>
+        </summary>
+        {% if group.intro %}<p class="group-intro">{{ group.intro }}</p>{% endif %}
+        <dl class="note-list">
+          {% for opt in group.options %}
+            <div class="note">
+              <dt>
+                {% if opt.url %}<a href="{{ opt.url }}" rel="noopener">{{ opt.name }}</a>
+                {% else %}{{ opt.name }}{% endif %}
+                {% if opt.rank %}<span class="rank">{{ opt.rank }}</span>{% endif %}
+              </dt>
+              <dd>{{ opt.what }}</dd>
+              {% if opt.note %}<dd class="t-body-sm">{{ opt.note }}</dd>{% endif %}
+            </div>
+          {% endfor %}
+        </dl>
+      </details>
+    {% endfor %}
   </details>
   {% endif %}
 

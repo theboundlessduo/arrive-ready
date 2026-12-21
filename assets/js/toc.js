@@ -1,6 +1,7 @@
 /* Section rail: scrollspy, and keeping anchor jumps clear of the sticky bars.
    Progressive enhancement — without JS the rail is still a working list of
-   anchor links, and the foldable sections are still open. */
+   anchor links and <details> still opens on click; what is lost is the
+   scrollspy and the auto-opening of a section an anchor points into. */
 (function () {
   var toc = document.querySelector('.toc');
   if (!toc) return;
@@ -74,9 +75,22 @@
     if (!hash) return;
     var el = document.getElementById(decodeURIComponent(hash.slice(1)));
     if (!el) return;
-    var d = el.closest('details');
-    if (d && !d.open) d.open = true;
-    if (el.tagName === 'DETAILS' && !el.open) el.open = true;
+    var opened = false;
+    if (el.tagName === 'DETAILS' && !el.open) { el.open = true; opened = true; }
+    // Groups nest inside sections, so walk the whole ancestor chain: opening
+    // only the nearest one still leaves the target inside something closed.
+    var d = el.parentElement && el.parentElement.closest('details');
+    while (d) {
+      if (!d.open) { d.open = true; opened = true; }
+      d = d.parentElement && d.parentElement.closest('details');
+    }
+    // The browser jumps to the anchor before any of this runs, so opening a
+    // fold above the target pushes it off screen. Re-aim once it is laid out.
+    if (opened) {
+      requestAnimationFrame(function () {
+        el.scrollIntoView({ block: 'start' });
+      });
+    }
   }
 
   links.forEach(function (a) {
