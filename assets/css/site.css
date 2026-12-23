@@ -78,6 +78,13 @@
 .toc .toc-itin { --accent: var(--sunset); --accent-surface: var(--sunset-surface); }
 .toc .toc-ref  { --accent: var(--grove);  --accent-surface: var(--grove-surface); }
 
+/* The food part has no accent of its own. The palette ships four
+   colour/surface pairs - brand, heart, sunset, grove - and all four are spoken
+   for above, so a fifth group would mean inventing a value, which this repo
+   does not do. It keeps the default brand accent and is told apart by its part
+   heading instead. Give it a pair in the brand repo and it can have one here. */
+
+
 /* ---------- narrow: a horizontally scrollable strip ---------- */
 
 @media (max-width: 87.5rem) {

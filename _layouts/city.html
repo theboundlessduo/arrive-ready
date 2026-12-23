@@ -2,14 +2,31 @@
 layout: default
 ---
 {% assign city = site.data.cities[page.city] %}
+{%comment%} `empty` is a Liquid literal and cannot be shadowed, so the
+   stand-in for "no food sections" needs a name of its own. {%endcomment%}
+{% assign no_sections = "" | split: "," %}
 
-{% comment %} Totals and the filter vocabulary, both derived from the data. {% endcomment %}
+{% comment %}
+  `food` is optional and holds the same shape as `sections`: a list of sections
+  of places. A city without it renders exactly as before.
+{% endcomment %}
+{% if city.food %}{% assign food_sections = city.food %}{% else %}{% assign food_sections = no_sections %}{% endif %}
+{% assign food_total = 0 %}
+{% for s in food_sections %}{% assign food_total = food_total | plus: s.places.size %}{% endfor %}
+
+{% comment %}
+  Totals and the filter vocabulary, both derived from the data. Only the
+  visiting part is counted: the filter bar lives there and cannot reach the
+  food part, so a total spanning both would claim matches it never shows.
+{% endcomment %}
 {% assign all_tags = "" | split: "" %}
 {% assign total = 0 %}
+{% assign meals_here = 0 %}
 {% for s in city.sections %}
   {% assign total = total | plus: s.places.size %}
   {% for p in s.places %}
     {% assign all_tags = all_tags | concat: p.best_for %}
+    {% if p.entry_kind == "meal" %}{% assign meals_here = meals_here | plus: 1 %}{% endif %}
   {% endfor %}
 {% endfor %}
 {% if city.filters %}
@@ -19,14 +36,20 @@ layout: default
 {% endif %}
 
 {% comment %}
-  The guide is two parts, and every city gets the same two without saying so:
-  "Visiting" holds the places, the filter bar and the itinerary; "Before you go"
-  holds the reference material. Titles are overridable per city via `parts:`.
+  The guide is up to three parts, and a city gets them without saying so:
+  "Visiting" holds the places, the filter bar and the itinerary; "Eating" holds
+  the food, and only appears for a city that has any; "Before you go" holds the
+  reference material. Titles are overridable per city via `parts:`.
 {% endcomment %}
 {% if city.parts.visiting %}
   {% assign visiting_title = city.parts.visiting %}
 {% else %}
   {% assign visiting_title = "Visiting " | append: city.title | append: " and around" %}
+{% endif %}
+{% if city.parts.food %}
+  {% assign food_title = city.parts.food %}
+{% else %}
+  {% assign food_title = "Eating in " | append: city.title %}
 {% endif %}
 {% assign reference_title = city.parts.reference | default: "Before you go" %}
 
@@ -44,6 +67,13 @@ layout: default
       {% endfor %}
       {% if city.itinerary %}<li class="toc-itin"><a href="#itinerary">{{ city.itinerary.title }}</a></li>{% endif %}
 
+      {% if food_sections.size > 0 %}
+        <li class="toc-part toc-food">{{ food_title }}</li>
+        {% for s in food_sections %}
+          <li class="toc-food"><a href="#{{ s.id }}">{{ s.title }} <span class="toc-count">{{ s.places.size }}</span></a></li>
+        {% endfor %}
+      {% endif %}
+
       {% if city.practical or city.links %}
         <li class="toc-part toc-ref">{{ reference_title }}</li>
         {% if city.practical %}<li class="toc-ref"><a href="#practical">{{ city.practical.title }}</a></li>{% endif %}
@@ -58,6 +88,12 @@ layout: default
     <p class="hero-where">{{ city.country }}</p>
     <h1>{{ city.title }}</h1>
     <p class="hero-lede">{{ city.lede }}</p>
+    {%comment%}
+      One row per section of places, but the food counts as a single row for
+      the whole part. Listed section by section it was three rows - two, two
+      and six - for ten places, which is the sort of detail a glance summary
+      is meant to spare you. The part is the fact; the split is on the page.
+    {%endcomment%}
     <dl class="tally">
       {% for s in city.sections %}
         <div>
@@ -65,6 +101,12 @@ layout: default
           <dd>{{ s.places.size }}</dd>
         </div>
       {% endfor %}
+      {% if food_total > 0 %}
+        <div>
+          <dt>{{ food_title }}</dt>
+          <dd>{{ food_total }}</dd>
+        </div>
+      {% endif %}
     </dl>
     <p class="hero-note">
       {% if city.how_to_read %}{{ city.how_to_read }}<br>{% endif %}
@@ -81,7 +123,8 @@ layout: default
       The filter bar lives inside this part on purpose. It only ever filters
       places, and a sticky element stops at its containing block, so it unsticks
       by itself at the end of the part instead of hovering over the reference
-      material it cannot filter.
+      material it cannot filter. filter.js scopes itself to this part for the
+      same reason.
     {% endcomment %}
     <div class="filters" id="filters" data-total="{{ total }}">
       <div class="filters-inner">
@@ -89,7 +132,12 @@ layout: default
         <div class="chips" role="group" aria-label="Filter places">
           <button type="button" class="chip" data-filter="free">Free</button>
           <button type="button" class="chip" data-filter="ticket">Ticketed</button>
-          <button type="button" class="chip" data-filter="meal">Food</button>
+          {%comment%} A chip that can never match anything is worse than no
+             chip: it reads as "no food here" rather than "food is elsewhere".
+             Only a city that still keeps meals among its places gets one. {%endcomment%}
+          {% if meals_here > 0 %}
+            <button type="button" class="chip" data-filter="meal">Food</button>
+          {% endif %}
           <span class="chip-rule" aria-hidden="true"></span>
           {% for tag in tags %}
             <button type="button" class="chip" data-filter="{{ tag | downcase | replace: ' ', '-' }}">{{ tag }}</button>
@@ -129,7 +177,24 @@ layout: default
     {% endif %}
   </section>
 
-  {% comment %} ---------- part two: the reference ---------- {% endcomment %}
+  {% comment %}
+    ---------- part two: eating ----------
+    Its own part rather than a section among the sights, because deciding where
+    to eat is a different errand from deciding what to see, and it is the one
+    you come back to mid-trip. No filter bar: the chips here would be a tag
+    vocabulary of their own, and four plus six places do not need filtering.
+  {% endcomment %}
+
+  {% if food_sections.size > 0 %}
+  <section class="part" id="eating" aria-labelledby="food-title">
+    <h2 class="part-title" id="food-title">{{ food_title }}</h2>
+    {% for section in food_sections %}
+      {% include section.html section=section %}
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  {% comment %} ---------- part three: the reference ---------- {% endcomment %}
 
   {% if city.practical or city.links %}
   <section class="part" id="before-you-go" aria-labelledby="reference-title">

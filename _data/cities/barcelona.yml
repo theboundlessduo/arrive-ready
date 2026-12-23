@@ -11,7 +11,7 @@ kind: city
 # it a plain number or a range like "2-3".
 nights: 3-5
 tagline: What we actually send friends and family before they land
-updated: 2026-12-20
+updated: 2026-12-23
 # Set to true when the guide is written from living there, not from visiting.
 we_live_here: true
 
@@ -25,6 +25,7 @@ lede: >
 # "Visiting <title> and around" and "Before you go".
 parts:
   visiting: Visiting Barcelona and around
+  food: Eating in Barcelona
   reference: Before you go
 
 filters: [Kids, Beach, Architecture, History, Views, Rainy day]
@@ -124,6 +125,65 @@ sections:
         tip: >
           Only the monumental zone needs a ticket. The rest is open and good for
           running about.
+
+      # The five parks below came off our own shortlist of play areas for a
+      # three-to-seven-year-old rather than from a visit to each, so they carry
+      # `status` - the site promises to say which is which. Strike that line on
+      # any we have actually taken the kids to.
+      - name: Parc de les Glòries
+        what: A big modern playground of climbing frames and slides on the remade Glòries site
+        entry: Free
+        entry_kind: free
+        best_for: [Kids, Picnics]
+        time: 1–2 h
+        status: Still on our own list
+        tip: >
+          The newest of the large play areas and the one with the most to climb.
+          Glòries (L1), and the flea market is the same stop.
+
+      - name: Parc de la Pegaso
+        what: Destination play zone built round El Pop, an octopus of slides
+        entry: Free
+        entry_kind: free
+        best_for: [Kids, Picnics]
+        time: 1–2 h
+        status: Still on our own list
+        tip: >
+          Paths and a water channel wrap the play zone, so there is somewhere to
+          walk while they climb. Next to La Sagrera, in Sant Andreu.
+
+      - name: Parc del Clot
+        what: Old railway yard turned park, with a play area, pond and ball courts
+        entry: Free
+        entry_kind: free
+        best_for: [Kids]
+        time: 1 h
+        status: Still on our own list
+        tip: >
+          Walk-through scale rather than a day out, and open around the clock.
+          Clot (L1, L2), so it pairs with Glòries.
+
+      - name: Parc de Cervantes
+        what: Wide lawns and a rose garden on the Diagonal, with a playground
+        entry: Free
+        entry_kind: free
+        best_for: [Kids, Picnics]
+        time: 1–2 h
+        status: Still on our own list
+        tip: >
+          The calmest of these and the one to pick for a picnic rather than a
+          climb. Out at the Les Corts end of the Diagonal.
+
+      - name: Parc de Can Batlló
+        what: Reclaimed factory ground in La Bordeta, with new play areas and community gardens
+        entry: Free
+        entry_kind: free
+        best_for: [Kids]
+        time: 1–2 h
+        status: Still on our own list
+        tip: >
+          The site is still being redeveloped in stages, so check what has opened
+          before you cross the city for it.
 
       - name: Platja de Bogatell
         url: https://maps.app.goo.gl/oHGCnh4JvRcLNrVy7
@@ -298,9 +358,10 @@ sections:
         best_for: [Kids, Gardens]
         time: 1.5–2 h
         tip: >
-          Around €2.23, and free on Wednesdays and Sundays. Mundet (L3) then 11
-          minutes uphill. Check the maze has reopened after its cypress
-          replanting. There are picnic tables outside the gate.
+          Closed as of December 2026 for the cypress replanting, with no
+          reopening date published - check before you plan around it. When it
+          is open: around €2.23, free on Wednesdays and Sundays, Mundet (L3)
+          then 11 minutes uphill, and picnic tables outside the gate.
 
       - name: Tibidabo amusement park
         url: https://www.tibidabo.cat/en
@@ -334,6 +395,19 @@ sections:
         tip: >
           Sits in Port Vell, so pair it with the harbour rather than a museum.
 
+      - name: CosmoCaixa
+        url: https://cosmocaixa.org/en
+        what: Science museum with a flooded Amazon rainforest under glass
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Kids, Rainy day]
+        time: 2–3 h
+        status: Still on our own list
+        tip: >
+          The rainforest room is kept humid, so dress in layers you can shed.
+          Workshops and the planetarium are booked separately from entry, and it
+          is an uphill walk from the station up in Sarrià-Sant Gervasi.
+
       - name: IDEAL Centre d'Arts Digitals
         what: Immersive digital-art shows in a converted cinema
         entry: Ticket
@@ -350,6 +424,19 @@ sections:
         time: 1 h
         tip: Best as a filler between two bigger things.
 
+      - name: Museum of Illusions
+        url: https://maps.app.goo.gl/kjcS1KyjktxCr5o47
+        what: Rooms of optical tricks built to be stood in and photographed
+        entry: Ticket
+        entry_kind: ticket
+        best_for: [Kids, Rainy day]
+        time: 1–1.5 h
+        status: Still on our own list
+        tip: >
+          In the Gothic Quarter, and sold most often as a combined ticket with
+          the Big Fun Museum rather than on its own, so compare the two prices
+          before you book. An hour is enough.
+
       - name: One-hour harbour cruise
         what: The city from the water
         entry: Ticket
@@ -359,42 +446,6 @@ sections:
         tip: >
           No walking and everyone sits down. A good reset mid-way through a
           walking day.
-
-      - name: Desoriente
-        url: https://maps.app.goo.gl/WvL8a7ttoGeVCEcH6
-        what: Asian vegan, near Bogatell
-        entry: Meal
-        entry_kind: meal
-        best_for: [Vegan]
-        time: 1–2 h
-        tip: A menu that takes a few risks.
-
-      - name: Da Nanni
-        url: https://maps.app.goo.gl/qvu6teE49pMRShF99
-        what: Pizza, near Bogatell
-        entry: Meal
-        entry_kind: meal
-        best_for: [Vegetarian]
-        time: 1–2 h
-        tip: Genuinely good pizza, with several solid vegetarian options.
-
-      - name: Blu Bar
-        url: https://maps.app.goo.gl/d4mbSSjKE3Ec78Vc8
-        what: Mexican-inspired vegan, near Bogatell
-        entry: Meal
-        entry_kind: meal
-        best_for: [Vegan, Evening]
-        time: 1–2 h
-        tip: Also a good rooftop spot for an evening drink.
-
-      - name: Gelateria Luigi
-        url: https://maps.app.goo.gl/gdbCGqz6Cnwhxzsh9
-        what: Gelato, near Bogatell
-        entry: Meal
-        entry_kind: meal
-        best_for: [Kids]
-        time: 30 min
-        tip: Where the day ends.
 
   - id: day-trips
     title: Day trips
@@ -500,6 +551,134 @@ sections:
         best_for: [Coast, Luxury]
         nights: "2"
         tip: Easiest by car along the coast.
+
+food:
+  - id: eating-out
+    title: Places we go back to
+    intro: >
+      Short on purpose. These are the handful we walk to rather than the best
+      restaurants in Barcelona, which is a list we are not qualified to write
+      and which changes faster than this page does.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Desoriente
+        url: https://maps.app.goo.gl/WvL8a7ttoGeVCEcH6
+        what: Asian vegan, near Bogatell
+        entry: Meal
+        entry_kind: meal
+        best_for: [Vegan]
+        time: 1–2 h
+        tip: A menu that takes a few risks.
+
+      - name: Blu Bar
+        url: https://maps.app.goo.gl/d4mbSSjKE3Ec78Vc8
+        what: Mexican-inspired vegan, near Bogatell
+        entry: Meal
+        entry_kind: meal
+        best_for: [Vegan, Evening]
+        time: 1–2 h
+        tip: Also a good rooftop spot for an evening drink.
+
+  - id: gelato
+    title: Gelato
+    intro: >
+      Its own list because it is its own errand. Nobody walks across Barcelona
+      for dinner on a hot afternoon, and everybody walks across it for this.
+    metric: time
+    metric_label: Time
+    places:
+      # Gelateria Luigi was our stop until December 2026, when it was listed as
+      # temporarily closed. These two are open.
+      - name: Gelaaati Di Marco
+        url: https://maps.app.goo.gl/qDSmkzFgzqGmMFMx5
+        what: Gelato in the Gothic Quarter
+        entry: Meal
+        entry_kind: meal
+        best_for: [Kids]
+        time: 30 min
+        tip: The stop that ends a day of walking the old city.
+
+      - name: Bilmonte
+        url: https://maps.app.goo.gl/r4z8QVTzJDrMctv18
+        what: Gelato in the Eixample
+        entry: Meal
+        entry_kind: meal
+        best_for: [Kids]
+        time: 30 min
+        tip: A few streets west of Passeig de Gràcia.
+
+  - id: chains
+    title: Chains we rely on
+    intro: >
+      Not a discovery between them, and that is the point. These are the fallback
+      when nobody can agree, a child is hungry now, or the place we wanted is
+      full. Each has several branches across the city, so there is usually one
+      near wherever the day has left you.
+    metric: time
+    metric_label: Time
+    places:
+      - name: Da Nanni
+        url: https://maps.app.goo.gl/qvu6teE49pMRShF99
+        what: Pizza
+        entry: Meal
+        entry_kind: meal
+        best_for: [Vegetarian, Kids]
+        time: 1–2 h
+        tip: >
+          Genuinely good pizza, with several solid vegetarian options. The
+          Bogatell branch is the one we use.
+
+      - name: Honest Greens
+        url: https://www.honestgreens.com/en
+        what: Counter-service bowls, grains and roast vegetables
+        entry: Meal
+        entry_kind: meal
+        best_for: [Vegetarian, Quick]
+        time: 1 h
+        tip: >
+          You can see the food before you order it, which settles a fussy eater
+          faster than a menu does.
+
+      - name: Ginos
+        url: https://www.ginos.es/
+        what: Sit-down Italian, the full pasta-and-pizza card
+        entry: Meal
+        entry_kind: meal
+        best_for: [Kids]
+        time: 1–2 h
+        tip: High chairs and a children's menu without asking.
+
+      - name: La Tagliatella
+        url: https://www.latagliatella.es/
+        what: Italian with table service and a long menu
+        entry: Meal
+        entry_kind: meal
+        best_for: [Vegetarian, Kids]
+        time: 1–2 h
+        tip: >
+          The one to pick when you want to sit down properly rather than eat off
+          a tray.
+
+      - name: Umaimon Sapporo Ramen
+        url: https://maps.app.goo.gl/9X9PDaCuXQaPoeqq9
+        what: Ramen in the Gothic Quarter
+        entry: Meal
+        entry_kind: meal
+        best_for: [Quick]
+        time: 1 h
+        tip: A bowl of noodles is an easy sell after a long walk.
+
+      - name: Umaimon Takumi
+        url: https://maps.app.goo.gl/YoYXHvsSPuQSTthp7
+        what: Tonkotsu ramen at Glòries
+        entry: Meal
+        entry_kind: meal
+        best_for: [Quick]
+        time: 1 h
+        tip: >
+          Same group as the Sapporo branch and right by the Glòries play area
+          and flea market.
 
 practical:
   title: Practical notes

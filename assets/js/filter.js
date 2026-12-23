@@ -8,9 +8,16 @@
   if (!bar) return;
 
   var ENTRY = ['free', 'ticket', 'meal'];
+  // Scoped to the part the bar sits in, not the whole document. The guide now
+  // has a second part of places - the food - that the bar cannot reach: it is
+  // sticky inside its own containing block, so it has scrolled away long
+  // before that part arrives. Filtering places it cannot show, and counting
+  // them in its total, would both be lies the reader can see.
+  var part = bar.closest('.part') || document;
+
   var chips = Array.prototype.slice.call(bar.querySelectorAll('.chip'));
-  var places = Array.prototype.slice.call(document.querySelectorAll('.place'));
-  var sections = Array.prototype.slice.call(document.querySelectorAll('.section'));
+  var places = Array.prototype.slice.call(part.querySelectorAll('.place'));
+  var sections = Array.prototype.slice.call(part.querySelectorAll('.section'));
   var count = bar.querySelector('.filters-count');
 
   chips.forEach(function (chip) {
