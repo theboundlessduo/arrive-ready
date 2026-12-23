@@ -1,0 +1,239 @@
+/* BoundlessDuo — the readingbook collection.
+   Some Assembly Required and anything else read in one sitting.
+
+   Loads THIRD, after tokens.css and main.css. Every rule is scoped to
+   [data-collection="readingbook"], so this file cannot reach a guide page
+   even if a site links it everywhere.
+
+   The idea: a guide page is a timetable, and this is the opposite of a
+   timetable. What makes something feel like a book is not a container drawn
+   around it - it is the typesetting. So there is no page-shaped panel here,
+   no card, no border. Paper runs to the edge of the screen and the setting
+   does the work: one column at a book measure, paragraphs marked by an
+   indent instead of a gap, justified with hyphens once there is room to
+   justify honestly, an opening initial, and a break between passages that is
+   three asterisks rather than a horizontal rule.
+
+   Colour, type, spacing: tokens.css. No raw hex, no raw pixel value.
+*/
+
+[data-collection="readingbook"] .essay {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: var(--space-8) 0 var(--space-9);
+}
+
+/* ---------- the opening ---------- */
+
+[data-collection="readingbook"] .essay-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 6vw, 3.25rem);
+  line-height: 1.05;
+  font-weight: 600;
+  font-variation-settings: "opsz" 72;
+  letter-spacing: -0.015em;
+  margin: 0 0 var(--space-3);
+}
+
+/* Sentence case, in the text face, no tracking. An essay's dateline is a
+   dateline; dressing it as a tracked-out eyebrow is a costume. */
+[data-collection="readingbook"] .essay-dateline {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--ink-muted);
+  margin: 0 0 var(--space-7);
+}
+
+[data-collection="readingbook"] .essay-standfirst {
+  font-family: var(--font-sans);
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  margin: 0 0 var(--space-7);
+}
+
+/* ---------- running text ---------- */
+
+/* Everything below is scoped to .essay-body, the wrapper around the rendered
+   markdown, NOT to .essay. The title, dateline and standfirst are furniture:
+   they are paragraphs too, so a rule aimed at .essay p indents the standfirst
+   and hangs the opening initial off the dateline rather than off the prose.
+   Give Jekyll content its own wrapper and the ambiguity disappears:
+
+     <article class="essay">
+       <h1 class="essay-title">...</h1>
+       <p class="essay-dateline">...</p>
+       <p class="essay-standfirst">...</p>
+       <div class="essay-body">{{ content }}</div>
+     </article>
+*/
+
+/* A book marks a new paragraph with an indent, not with air. Air between
+   paragraphs is a screen convention, and it is what makes long prose on the
+   web read as a sequence of blocks rather than as continuous thought. */
+[data-collection="readingbook"] .essay-body p {
+  margin: 0;
+  text-indent: var(--space-5);
+}
+
+/* The first paragraph of anything is not a continuation, so it is not
+   indented: not the opening, and not the one after a heading or a break. */
+[data-collection="readingbook"] .essay-body > p:first-of-type,
+[data-collection="readingbook"] .essay-body h2 + p,
+[data-collection="readingbook"] .essay-body h3 + p,
+[data-collection="readingbook"] .essay-body hr + p,
+[data-collection="readingbook"] .essay-body blockquote + p,
+[data-collection="readingbook"] .essay-body figure + p {
+  text-indent: 0;
+}
+
+/* The initial. The collection's one piece of colour, and the only place
+   dusk appears as large type. Sized in em so it tracks the body face. */
+[data-collection="readingbook"] .essay-body > p:first-of-type::first-letter {
+  float: left;
+  font-family: var(--font-display);
+  font-size: 3.4em;
+  line-height: 1;
+  font-weight: 600;
+  font-variation-settings: "opsz" 144;
+  color: var(--accent);
+  padding: 0 0.09em 0 0;
+  margin: 0;
+}
+
+/* Justify only where the measure is wide enough for hyphenation to resolve
+   the gaps. Below that, ragged right - a justified narrow column is rivers. */
+@media (min-width: 48rem) {
+  [data-collection="readingbook"] .essay-body p {
+    text-align: justify;
+    hyphens: auto;
+  }
+}
+
+/* ---------- headings inside the essay ---------- */
+
+/* Quiet. The body is already set in the display face, so a large display
+   heading would be more of the same; what separates a heading here is space
+   around it, not size. */
+[data-collection="readingbook"] .essay-body h2 {
+  font-family: var(--font-display);
+  font-size: 1.3125rem;
+  line-height: 1.3;
+  font-weight: 600;
+  font-variation-settings: "opsz" 24;
+  margin: var(--space-7) 0 var(--space-3);
+}
+
+[data-collection="readingbook"] .essay-body h3 {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.4;
+  font-weight: 600;
+  margin: var(--space-6) 0 var(--space-2);
+}
+
+/* ---------- the break between passages ---------- */
+
+/* Three asterisks, centred, where markdown's --- would have drawn a rule.
+   A rule says "new section"; an asterism says "same thought, later" - which
+   is what a scene break in an essay actually is. Spelled with real asterisks
+   rather than U+2042 because the asterism glyph is missing from a lot of
+   faces and renders as a box when it is. */
+[data-collection="readingbook"] .essay-body hr {
+  border: 0;
+  height: auto;
+  margin: var(--space-7) 0;
+  text-align: center;
+  color: var(--ink-muted);
+}
+[data-collection="readingbook"] .essay-body hr::before {
+  content: "*\00a0\00a0\00a0*\00a0\00a0\00a0*";
+  font-family: var(--font-display);
+  font-size: 1rem;
+  letter-spacing: 0.1em;
+}
+
+/* ---------- quotes and figures ---------- */
+
+[data-collection="readingbook"] .essay-body blockquote {
+  margin: var(--space-6) 0;
+  padding-left: var(--space-5);
+  border-left: 2px solid var(--accent);
+  font-style: italic;
+  color: var(--ink-muted);
+}
+[data-collection="readingbook"] .essay-body blockquote p { text-indent: 0; text-align: left; }
+
+[data-collection="readingbook"] .essay-body figure { margin: var(--space-6) 0; }
+[data-collection="readingbook"] .essay-body figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-lg);
+}
+[data-collection="readingbook"] .essay-body figcaption {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--ink-muted);
+  margin-top: var(--space-2);
+}
+
+/* ---------- the shelf: index of essays ---------- */
+
+[data-collection="readingbook"] .shelf {
+  list-style: none;
+  max-width: var(--measure);
+  margin: var(--space-7) auto var(--space-9);
+  padding: 0;
+}
+
+[data-collection="readingbook"] .shelf li + li {
+  border-top: 1px solid var(--border);
+  margin-top: var(--space-6);
+  padding-top: var(--space-6);
+}
+
+[data-collection="readingbook"] .shelf-title {
+  font-family: var(--font-display);
+  font-size: 1.625rem;
+  line-height: 1.2;
+  font-weight: 600;
+  font-variation-settings: "opsz" 48;
+  margin: 0 0 var(--space-2);
+}
+[data-collection="readingbook"] .shelf-title a {
+  color: var(--ink);
+  text-decoration: none;
+}
+[data-collection="readingbook"] .shelf-title a:hover { color: var(--accent); }
+
+/* The pull. An essay index earns a click by showing a sentence of the essay,
+   not by promising one - so this is the opening line, set as it is set in the
+   essay, and the link underneath says what it does. */
+[data-collection="readingbook"] .shelf-pull {
+  font-family: var(--font-display);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  font-variation-settings: "opsz" 18;
+  color: var(--ink-muted);
+  margin: 0 0 var(--space-3);
+}
+
+[data-collection="readingbook"] .shelf-meta {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  color: var(--ink-muted);
+  margin: 0 0 var(--space-2);
+}
+
+[data-collection="readingbook"] .read-on {
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration-color: var(--border);
+  text-underline-offset: 3px;
+}
+[data-collection="readingbook"] .read-on:hover { text-decoration-color: var(--accent); }

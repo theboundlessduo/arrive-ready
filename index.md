@@ -17,16 +17,18 @@ title: Plan less, see more
     FINDING A GUIDE.
 
     A flat list works at two guides and falls apart at twenty: every entry looks
-    equally relevant, so none of them are. Three things sort that out, in order
-    of how much work they do.
+    equally relevant, so none of them are. Two things sort that out.
 
-    1. The split below, lived-in versus visited. This is the most useful cut
-       because it is about how much the guide KNOWS, which is what a reader is
-       really judging. A guide written from living somewhere carries practical
-       notes and opinions a week-long trip cannot.
-    2. Grouping the visited ones by country, so the five Spanish guides sit
-       together instead of scattering through an alphabet.
-    3. Search and filters, for readers who already know where they are going.
+    1. Grouping by country, so the five Spanish guides sit together instead of
+       scattering through an alphabet. Each country group carries one accent
+       from the design system, cycling through the five pairs, so the page
+       reads as groups at a glance rather than as one long ruled list.
+    2. Search and filters, for readers who already know where they are going.
+
+    There used to be a lived-in / visited split above this. It is gone: it
+    asked the reader to care about our biography before it would show them a
+    city, and the guides already say which they are on their own pages. The
+    country grouping is the cut that helps someone find a guide.
 
     The search and filter controls are rendered by guides.js and are absent
     without JavaScript - deliberately, because the full list below is already
@@ -35,65 +37,39 @@ title: Plan less, see more
 
   <div class="guide-find" data-guide-find hidden></div>
 
-  {% assign guides = site.cities | sort: "city" %}
-
-  {%comment%} Lived in: the deep guides. {%endcomment%}
-  {% assign lived = "" | split: "" %}
-  {% assign visited = "" | split: "" %}
-  {% for guide in guides %}
+  {%comment%} Group by country without needing a plugin: build "country|slug"
+     pairs, sort, then print a heading whenever the country changes. {%endcomment%}
+  {% assign by_country = "" | split: "" %}
+  {% for guide in site.cities %}
     {% assign data = site.data.cities[guide.city] %}
-    {% if data.we_live_here %}
-      {% assign lived = lived | push: guide %}
-    {% else %}
-      {% assign visited = visited | push: guide %}
-    {% endif %}
+    {% assign pair = data.country | append: "|" | append: guide.city %}
+    {% assign by_country = by_country | push: pair %}
   {% endfor %}
+  {% assign by_country = by_country | sort %}
 
-  {% if lived.size > 0 %}
-    <section class="guide-group" aria-labelledby="lived-title">
-      <h2 class="part-title" id="lived-title">Where we have lived</h2>
-      <p class="guide-group-note">Months of ordinary days, not a long weekend.
-      These carry the practical notes too.</p>
-      <ul class="guide-list">
-        {% for guide in lived %}{% include guide-card.html guide=guide %}{% endfor %}
-      </ul>
-    </section>
-  {% endif %}
-
-  {% if visited.size > 0 %}
-    <section class="guide-group" aria-labelledby="visited-title">
-      <h2 class="part-title" id="visited-title">Where we have travelled</h2>
-      <p class="guide-group-note">Built from our own trip notes — what we booked,
-      what it cost, what we would do differently.</p>
-
-      {%comment%} Group by country without needing a plugin: sort, then print a
-         heading whenever the country changes. {%endcomment%}
-      {% assign by_country = "" | split: "" %}
-      {% for guide in visited %}
-        {% assign data = site.data.cities[guide.city] %}
-        {% assign pair = data.country | append: "|" | append: guide.city %}
-        {% assign by_country = by_country | push: pair %}
-      {% endfor %}
-      {% assign by_country = by_country | sort %}
-
-      {% assign current = "" %}
-      {% for pair in by_country %}
-        {% assign bits = pair | split: "|" %}
-        {% assign country = bits[0] %}
-        {% assign slug = bits[1] %}
-        {% if country != current %}
-          {% unless forloop.first %}</ul>{% endunless %}
-          <h3 class="guide-country">{{ country }}</h3>
-          <ul class="guide-list">
-          {% assign current = country %}
-        {% endif %}
-        {% for guide in visited %}
-          {% if guide.city == slug %}{% include guide-card.html guide=guide %}{% endif %}
-        {% endfor %}
-        {% if forloop.last %}</ul>{% endif %}
-      {% endfor %}
-    </section>
-  {% endif %}
+  {% assign current = "" %}
+  {% assign group_index = 0 %}
+  {% for pair in by_country %}
+    {% assign bits = pair | split: "|" %}
+    {% assign country = bits[0] %}
+    {% assign slug = bits[1] %}
+    {% if country != current %}
+      {% unless forloop.first %}</ul>{% endunless %}
+      {%comment%} Five accent pairs, cycled. Seven countries at the moment, so
+         the cycle repeats before it runs out - but 7 over 5 never puts the
+         same accent on two adjacent groups, which is the only thing the
+         colour has to do. {%endcomment%}
+      {% assign tone = group_index | modulo: 5 %}
+      <h3 class="guide-country" data-tone="{{ tone }}">{{ country }}</h3>
+      <ul class="guide-list" data-tone="{{ tone }}">
+      {% assign current = country %}
+      {% assign group_index = group_index | plus: 1 %}
+    {% endif %}
+    {% for guide in site.cities %}
+      {% if guide.city == slug %}{% include guide-card.html guide=guide %}{% endif %}
+    {% endfor %}
+    {% if forloop.last %}</ul>{% endif %}
+  {% endfor %}
 
   <p class="no-matches" data-guide-empty hidden>No guide matches that. Try a
   country, or clear the filters.</p>

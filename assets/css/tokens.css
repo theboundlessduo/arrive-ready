@@ -1,51 +1,88 @@
 /* BoundlessDuo — generated from tokens.json */
 
 :root, [data-theme="light"] {
-  --surface-000: #faf7f2;
-  --surface-100: #ffffff;
-  --surface-200: #f0ebe2;
-  --border: #e0d8cb;
+  --surface-000: #f1ebe0;
+  --surface-100: #f9f5ed;
+  --surface-200: #e7dfd1;
+  --border: #d6cab6;
   --ink: #15213b;
   --ink-muted: #566071;
-  --ink-faint: #8a9099;
+  --ink-faint: #767c86;
   --brand: #23406e;
   --brand-strong: #15213b;
-  --brand-surface: #e9eff7;
+  --brand-surface: #e2e8f2;
   --heart: #a62f3a;
-  --heart-surface: #fbecec;
-  --sunset: #a4502a;
-  --sunset-surface: #fbf0e6;
+  --heart-surface: #f5e3e1;
+  --sunset: #9a4825;
+  --sunset-surface: #f6e8d8;
   --grove: #2d5b53;
-  --grove-surface: #e7f0ed;
+  --grove-surface: #dfe9e4;
+  --dusk: #5b3f8c;
+  --dusk-surface: #e9e2f2;
   --moon: #cfe0ee;
   --focus: #23406e;
+  --on-accent: #f1ebe0;
+  --bar-bg: #1b2a49;
+  --bar-ink: #f1ebe0;
+  --bar-ink-muted: #a9b6c7;
+  --bar-line: #35486d;
   --shadow-sm: 0 1px 2px rgba(21, 33, 59, 0.06);
   --shadow-md: 0 4px 16px rgba(21, 33, 59, 0.10);
   --shadow-lift: 0 12px 32px rgba(21, 33, 59, 0.14);
 }
 
 [data-theme="dark"] {
-  --surface-000: #0c1830;
-  --surface-100: #14223f;
-  --surface-200: #1d3058;
-  --border: #2a3d66;
-  --ink: #e9f1f8;
-  --ink-muted: #a8bdd3;
-  --ink-faint: #7e92ab;
-  --brand: #9cc0e6;
-  --brand-strong: #dceaf7;
-  --brand-surface: #1b2e55;
-  --heart: #ef8089;
-  --heart-surface: #3a1d26;
-  --sunset: #e8a470;
-  --sunset-surface: #3a2a1d;
-  --grove: #86b8ac;
-  --grove-surface: #1c322e;
+  --surface-000: #191714;
+  --surface-100: #221f1b;
+  --surface-200: #2b2722;
+  --border: #3a352e;
+  --ink: #f2ede6;
+  --ink-muted: #b4aba0;
+  --ink-faint: #6b655d;
+  --brand: #74b4f7;
+  --brand-strong: #a9cdfa;
+  --brand-surface: #1b2c44;
+  --heart: #ff5a4e;
+  --heart-surface: #3c1b18;
+  --sunset: #ffc24d;
+  --sunset-surface: #3a2a11;
+  --grove: #3fb39a;
+  --grove-surface: #143024;
+  --dusk: #b98af0;
+  --dusk-surface: #2a1e3b;
   --moon: #dfecf6;
-  --focus: #9cc0e6;
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
-  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.5);
-  --shadow-lift: 0 12px 32px rgba(0, 0, 0, 0.6);
+  --focus: #74b4f7;
+  --on-accent: #191714;
+  --bar-bg: #302b24;
+  --bar-ink: #f2ede6;
+  --bar-ink-muted: #b4aba0;
+  --bar-line: #544c41;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.6);
+  --shadow-lift: 0 16px 40px rgba(0, 0, 0, 0.7);
+}
+
+/* Collections. A second axis, independent of theme: data-theme says what time
+   of day it is, data-collection says which kind of writing is on the page.
+   No attribute means travel, so a consumer that knows nothing about
+   collections keeps today's behaviour exactly. */
+
+:root, [data-collection="travel"] {
+  --accent: var(--heart);
+  --accent-surface: var(--heart-surface);
+  --font-body: var(--font-sans);
+  --body-size: 17px;
+  --body-leading: 1.7;
+  --measure: 68ch;
+}
+
+[data-collection="readingbook"] {
+  --accent: var(--dusk);
+  --accent-surface: var(--dusk-surface);
+  --font-body: var(--font-display);
+  --body-size: 19px;
+  --body-leading: 1.75;
+  --measure: 64ch;
 }
 
 :root {
@@ -107,6 +144,14 @@
   font-style: italic;
   font-variation-settings: 'opsz' 24;
 }
+.t-voice {
+  font-family: var(--font-display);
+  font-size: 18px;
+  line-height: 1.55;
+  font-weight: 400;
+  font-style: italic;
+  font-variation-settings: 'opsz' 18;
+}
 .t-lead {
   font-family: var(--font-sans);
   font-size: 20px;
@@ -114,9 +159,9 @@
   font-weight: 400;
 }
 .t-body {
-  font-family: var(--font-sans);
-  font-size: 17px;
-  line-height: 1.7;
+  font-family: var(--font-body);
+  font-size: var(--body-size);
+  line-height: var(--body-leading);
   font-weight: 400;
 }
 .t-body-sm {
@@ -137,6 +182,7 @@
   line-height: 1.2;
   font-weight: 600;
   letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 .t-button {
   font-family: var(--font-sans);

@@ -166,12 +166,6 @@
       if (head && head.classList.contains('guide-country')) head.hidden = !any;
     });
 
-    [].forEach.call(document.querySelectorAll('.guide-group'), function (sec) {
-      var any = [].slice.call(sec.querySelectorAll('.guide-item'))
-                  .some(function (li) { return !li.hidden; });
-      sec.hidden = !any;
-    });
-
     if (empty) empty.hidden = shown !== 0;
     count.textContent = shown === items.length
       ? items.length + ' guides'

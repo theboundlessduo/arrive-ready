@@ -14,6 +14,10 @@ mkdir -p assets/css assets/img
 curl -fsSL "$RAW/tokens.css"    -o assets/css/tokens.css
 curl -fsSL "$RAW/site/main.css" -o assets/css/main.css
 
+# Only the readingbook collection needs this one. Harmless to pull either way:
+# every rule in it is scoped to [data-collection="readingbook"].
+curl -fsSL "$RAW/site/reading.css" -o assets/css/reading.css
+
 for f in favicon-32.png apple-touch-icon-180.png boundlessduo-mark.svg \
          og-night-1200x630.jpg boundlessduo-avatar-night-256.jpg; do
   curl -fsSL "$RAW/logo/$f" -o "assets/img/$f"

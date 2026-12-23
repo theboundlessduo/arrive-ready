@@ -13,6 +13,10 @@ New-Item -ItemType Directory -Force -Path assets/css, assets/img | Out-Null
 Invoke-WebRequest "$raw/tokens.css"    -OutFile assets/css/tokens.css
 Invoke-WebRequest "$raw/site/main.css" -OutFile assets/css/main.css
 
+# Only the readingbook collection needs this one. Harmless to pull either way:
+# every rule in it is scoped to [data-collection="readingbook"].
+Invoke-WebRequest "$raw/site/reading.css" -OutFile assets/css/reading.css
+
 foreach ($f in @("favicon-32.png","apple-touch-icon-180.png","boundlessduo-mark.svg",
                  "og-night-1200x630.jpg","boundlessduo-avatar-night-256.jpg")) {
   Invoke-WebRequest "$raw/logo/$f" -OutFile "assets/img/$f"

@@ -1,7 +1,9 @@
 /* BoundlessDuo — city guides.
    Layout: a European rail timetable. Hairlines, tabular figures.
    Colour, type, spacing: assets/css/tokens.css, generated from the
-   BoundlessDuo design system. Nothing below invents a value.
+   BoundlessDuo design system. Nothing below invents a value - including the
+   filter bar, which used to be the one documented exception and is now the
+   --bar-* tokens. There is no raw hex in this file.
 
    Load order in _includes/head.html:
      1. Google Fonts   2. tokens.css   3. this file
@@ -15,25 +17,18 @@
   --rule-strong: var(--ink);
   --ink-soft:    var(--ink-muted);
   --muted:       var(--ink-muted);
-  --panot:       #a8bdd3;              /* muted text on the dark filter bar */
   --signal:      var(--brand);
-  --ochre:       var(--heart);         /* marks things that cost nothing */
+  --ochre:       var(--accent);        /* marks things that cost nothing */
   --serif:       var(--font-display);
   --sans:        var(--font-sans);
 
-  /* The filter bar is dark in BOTH themes, so it needs its own pair. */
-  --bar-bg:  #15213b;
-  --bar-ink: #faf7f2;
-
-  --measure: 68ch;
   --gutter: clamp(1.25rem, 4vw, 3rem);
 }
 
-[data-theme="dark"] {
-  --panot:   #a8bdd3;
-  --bar-bg:  #1b2e55;
-  --bar-ink: #e9f1f8;
-}
+/* --measure, and the bar's four colours, are tokens now. The bar still reads
+   as one dark plane in both themes; in dark it sits only 1.09:1 off the page,
+   so --bar-line draws the edge that makes it a plane rather than a smudge.
+   No [data-theme="dark"] block here any more: tokens.css carries all of it. */
 
 *, *::before, *::after { box-sizing: border-box; }
 
@@ -43,9 +38,9 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--sans);
-  font-size: 1.0625rem;
-  line-height: 1.7;
+  font-family: var(--font-body);
+  font-size: var(--body-size);
+  line-height: var(--body-leading);
   font-variant-numeric: tabular-nums;
 }
 
@@ -178,7 +173,7 @@ main { padding: 0 var(--gutter); }
 /* ---------- our five: the page's single accent panel ---------- */
 
 .five {
-  background: var(--heart-surface);
+  background: var(--accent-surface);
   border-radius: var(--radius-lg);
   padding: var(--space-5) var(--space-6);
   margin: 0 0 var(--space-7);
@@ -201,6 +196,8 @@ main { padding: 0 var(--gutter); }
   z-index: 5;
   background: var(--bar-bg);
   color: var(--bar-ink);
+  border-top: 1px solid var(--bar-line);
+  border-bottom: 1px solid var(--bar-line);
   margin: 0 calc(-1 * var(--gutter)) var(--space-7);
   padding: var(--space-3) var(--gutter);
 }
@@ -217,31 +214,31 @@ main { padding: 0 var(--gutter); }
   font-family: var(--serif);
   font-size: 1rem;
   font-variation-settings: "opsz" 24;
-  color: var(--panot);
+  color: var(--bar-ink-muted);
 }
 .chips { display: flex; flex-wrap: wrap; gap: var(--space-1) 6px; }
 .chip {
   font: inherit;
-  font-size: 0.875rem;
-  font-weight: 500;
+  font-size: 0.8125rem;
+  font-weight: 600;
   line-height: 1;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
   padding: var(--space-2) var(--space-3);
-  border: 1px solid #3a5a8c;
+  border: 1px solid var(--bar-line);
   border-radius: var(--radius-pill);
   background: transparent;
   color: var(--bar-ink);
   cursor: pointer;
 }
-.chip:hover { border-color: var(--panot); }
+.chip:hover { border-color: var(--bar-ink-muted); }
 .chip[aria-pressed="true"] {
   background: var(--ochre);
   border-color: var(--ochre);
-  color: var(--surface-000);
-  font-weight: 600;
+  color: var(--on-accent);
 }
-[data-theme="dark"] .chip[aria-pressed="true"] { color: #0c1830; }
-.chip-rule { width: 1px; height: 1.25rem; background: #3a5a8c; margin: 0 var(--space-1); }
-.filters-count { margin: 0; font-size: 0.8125rem; color: var(--panot); }
+.chip-rule { width: 1px; height: 1.25rem; background: var(--bar-line); margin: 0 var(--space-1); }
+.filters-count { margin: 0; font-size: 0.8125rem; color: var(--bar-ink-muted); }
 
 /* ---------- sections ---------- */
 
@@ -270,8 +267,13 @@ main { padding: 0 var(--gutter); }
   align-items: baseline;
 }
 
+/* Caps earn their place here and nowhere else in this file: a column header
+   on a 220-row table has to read as furniture, not as content. Eyebrows over
+   headings are sentence case - see the style guide, rule 4.2.7. */
 .places-head {
   font-size: 0.8125rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   color: var(--muted);
   padding-bottom: var(--space-2);
   border-bottom: 2px solid var(--rule-strong);
@@ -287,15 +289,15 @@ main { padding: 0 var(--gutter); }
   display: inline-block;
   font-size: 0.6875rem;
   font-weight: 600;
-  letter-spacing: 0.02em;
-  color: var(--surface-000);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--on-accent);
   background: var(--ochre);
   padding: 2px 6px;
   border-radius: var(--radius-sm);
   margin-left: var(--space-1);
   vertical-align: 0.15em;
 }
-[data-theme="dark"] .pick { color: #0c1830; }
 
 .cell { margin: 0; font-size: 0.9375rem; color: var(--ink-soft); }
 .cell-label { display: none; }
@@ -318,13 +320,25 @@ main { padding: 0 var(--gutter); }
   color: var(--ink-soft);
 }
 
+/* The one rich thing on the page. Everything else in a row is mechanical -
+   name, price, hours, a tag - and reads as data. The tip is the sentence that
+   could only have been written by someone who actually went, so it is the
+   only text in the table set in the display face. It sits on the row's second
+   line behind an accent rule, so it never competes with the name for the
+   scanning eye; it rewards stopping, which is the whole point. 18px keeps
+   Fraunces above its own small-size threshold. */
 .place-tip {
   grid-column: 1 / -1;
-  margin: var(--space-2) 0 0;
-  padding-left: var(--space-3);
-  border-left: 2px solid var(--signal);
+  margin: var(--space-3) 0 0;
+  padding-left: var(--space-4);
+  border-left: 2px solid var(--accent);
   max-width: var(--measure);
-  font-size: 0.9375rem;
+  font-family: var(--serif);
+  font-size: 1.125rem;
+  line-height: 1.55;
+  font-style: italic;
+  font-variation-settings: "opsz" 18;
+  color: var(--ink);
 }
 
 .place-status {
