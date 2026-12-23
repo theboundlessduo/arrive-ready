@@ -204,6 +204,22 @@ something reads them.
 - **`head.html` / `footer.html` drift** — hand-copied from the brand repo and
   not pulled by `sync-brand.sh`. The footer has diverged a long way. Re-read the
   brand copies whenever the design system moves.
+- **`theboundlessduo.github.io` — decide whether to create the user site.**
+  It does not exist. The root 404s, so there is nothing serving
+  `/assets/css/tokens.css`, and both sites are project sites under it:
+  `/arrive-ready/` and `/some-assembly-required/`. The brand repo's
+  `site/APPLYING.md` is written as though the user site exists and describes
+  sharing one stylesheet across both by absolute path — that plan cannot work
+  as written. For now each site keeps **its own copies**, refreshed by
+  `scripts/sync-brand.sh`, which is why the sync script pulls `reading.css`
+  even here, where nothing uses it.
+
+  Creating the user site would buy one shared, cached copy of the CSS, a real
+  landing page at the root, and a cleaner story if either site ever takes a
+  custom domain. It would cost a third repo to keep in step, and it is the
+  only way the absolute-path scheme in `APPLYING.md` becomes true. Until it is
+  decided, `APPLYING.md` describes a layout that does not exist — worth
+  correcting there either way.
 
 ---
 
